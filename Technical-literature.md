@@ -1,6 +1,6 @@
 # Documents
 
-| Title | Edition | Date | Author | File |
+| Title | Edition | Date | Author | Download |
 | --- | --- | --- | --- | --- |
 | 1981 Z80 Microcomputer Data Book | | 1981-03 | Mostek | [PDF](https://zxe.io/depot/documents/1981%20Z80%20Microcomputer%20Data%20Book%20%281981-03%29%28Mostek%29%28en%29.pdf) |
 | 1982/83 Z80 Designers Guide | | 1982-06 | Mostek | [PDF](https://zxe.io/depot/documents/1982-83%20Z80%20Designers%20Guide%20%281982-06%29%28Mostek%29%28en%29.pdf) |
@@ -8,9 +8,9 @@
 | MEMPTR, Эзотерический Регистр Zilog Z80 | (ru) | 2006-03-29 | boo_boo; Kladov, Vladimir | [TXT](https://zxe.io/depot/documents/MEMPTR,%20Эзотерический%20Регистр%20Zilog%20Z80%20%282006-03-29%29%28boo_boo%20-%20Kladov,%20Vladimir%29%28ru%29%5B%21%5D.txt) |
 | MK3880 Central Processig Unit | | 1979 | Mostek | [PDF](https://zxe.io/depot/documents/MK3880%20Central%20Processig%20Unit%20%281979%29%28Mostek%29%28en%29.pdf) |
 | Product Evaluation of the Zilog Z80-CTC | | 1979-06-12 | ICE | [PDF](https://zxe.io/depot/documents/Product%20Evaluation%20of%20the%20Zilog%20Z80-CTC%20%281979-06-12%29%28ICE%29%28PE%20125%29%28%2310379-K%29%28en%29.pdf) |
-| Undocumented Z80 Documented, The | v0.4 | 2001-09 | Young, Sean | [PDF](https://zxe.io/depot/documents/Undocumented%20Z80%20Documented,%20The%20v0.4%20%282001-09%29%28Young,%20Sean%29%28en%29%5B%21%5D.pdf), [TEX](https://zxe.io/depot/documents/Undocumented%20Z80%20Documented,%20The%20v0.4%20%282001-09%29%28Young,%20Sean%29%28en%29%5B%21%5D.tex) |
-| Undocumented Z80 Documented, The | v0.6 | 2003-11-20 | Young, Sean | [PDF](https://zxe.io/depot/documents/Undocumented%20Z80%20Documented,%20The%20v0.6%20%282003-11-20%29%28Young,%20Sean%29%28en%29%5B%21%5D.pdf), [TEX](https://zxe.io/depot/documents/Undocumented%20Z80%20Documented,%20The%20v0.6%20%282003-11-20%29%28Young,%20Sean%29%28en%29%5B%21%5D.tex) |
-| Undocumented Z80 Documented, The | v0.9 | 2005-06-14 | Young, Sean | [PDF](https://zxe.io/depot/documents/Undocumented%20Z80%20Documented,%20The%20v0.9%20%282005-06-14%29%28Young,%20Sean%29%28en%29%5B%21%5D.pdf), [TEX](https://zxe.io/depot/documents/Undocumented%20Z80%20Documented,%20The%20v0.9%20%282005-06-14%29%28Young,%20Sean%29%28en%29%5B%21%5D.tex) |
+| Undocumented Z80 Documented, The | v0.4 | 2001-09 | Young, Sean | [PDF](https://zxe.io/depot/documents/Undocumented%20Z80%20Documented,%20The%20v0.4%20%282001-09%29%28Young,%20Sean%29%28en%29%5B%21%5D.pdf) [TEX](https://zxe.io/depot/documents/Undocumented%20Z80%20Documented,%20The%20v0.4%20%282001-09%29%28Young,%20Sean%29%28en%29%5B%21%5D.tex) |
+| Undocumented Z80 Documented, The | v0.6 | 2003-11-20 | Young, Sean | [PDF](https://zxe.io/depot/documents/Undocumented%20Z80%20Documented,%20The%20v0.6%20%282003-11-20%29%28Young,%20Sean%29%28en%29%5B%21%5D.pdf) [TEX](https://zxe.io/depot/documents/Undocumented%20Z80%20Documented,%20The%20v0.6%20%282003-11-20%29%28Young,%20Sean%29%28en%29%5B%21%5D.tex) |
+| Undocumented Z80 Documented, The | v0.9 | 2005-06-14 | Young, Sean | [PDF](https://zxe.io/depot/documents/Undocumented%20Z80%20Documented,%20The%20v0.9%20%282005-06-14%29%28Young,%20Sean%29%28en%29%5B%21%5D.pdf) [TEX](https://zxe.io/depot/documents/Undocumented%20Z80%20Documented,%20The%20v0.9%20%282005-06-14%29%28Young,%20Sean%29%28en%29%5B%21%5D.tex) |
 | Undocumented Z80 Documented, The | v0.91 | 2005-09-18 | Young, Sean | [PDF](https://zxe.io/depot/documents/Undocumented%20Z80%20Documented,%20The%20v0.91%20%282005-09-18%29%28Young,%20Sean%29%28en%29%5B%21%5D.pdf) |
 | Z80 Family Program Interrupt Structure, The | | 1978-05 | Zilog | [PDF](https://zxe.io/depot/documents/Z80%20Family%20Program%20Interrupt%20Structure,%20The%20%281978-05%29%28Zilog%29%28en%29.pdf) |
 | Z80 Microcomputer System Micro-Reference Manual | | 1978-02 | Mostek | [PDF](https://zxe.io/depot/documents/Z80%20Microcomputer%20System%20Micro-Reference%20Manual%20%281978-02%29%28Mostek%29%28%23MK78516%29%28en%29.pdf) |
