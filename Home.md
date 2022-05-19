@@ -1,2 +1,2 @@
-[[Technical documents]]  
+[[Technical literature]]  
 [[Tests]]  
