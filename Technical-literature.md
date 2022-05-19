@@ -1,4 +1,4 @@
-# Books and documents
+# Documents
 
 | Title | Edition | Date | Author | File |
 | --- | --- | --- | --- | --- |
