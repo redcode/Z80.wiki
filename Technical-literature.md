@@ -3,7 +3,7 @@
 | Title | Edition | Date | Author | File |
 | --- | --- | --- | --- | --- |
 | 1981 Z80 Microcomputer Data Book | | 1981-03 | Mostek | [PDF](https://zxe.io/depot/documents/1981%20Z80%20Microcomputer%20Data%20Book%20%281981-03%29%28Mostek%29%28en%29.pdf) |
-| 1982-83 Z80 Designers Guide | | 1982-06 | Mostek | [PDF](https://zxe.io/depot/documents/1982-83%20Z80%20Designers%20Guide%20%281982-06%29%28Mostek%29%28en%29.pdf) |
+| 1982/83 Z80 Designers Guide | | 1982-06 | Mostek | [PDF](https://zxe.io/depot/documents/1982-83%20Z80%20Designers%20Guide%20%281982-06%29%28Mostek%29%28en%29.pdf) |
 | MEMPTR, Esoteric Register of the Zilog Z80 CPU | (en) | 2006-03-29 | boo_boo; Kladov, Vladimir | [TXT](https://zxe.io/depot/documents/MEMPTR,%20Esoteric%20Register%20of%20the%20Zilog%20Z80%20CPU%20%282006-03-29%29%28boo_boo%20-%20Kladov,%20Vladimir%29%28en%29%5B%21%5D.txt) |
 | MEMPTR, Эзотерический Регистр Zilog Z80 | (ru) | 2006-03-29 | boo_boo; Kladov, Vladimir | [TXT](https://zxe.io/depot/documents/MEMPTR,%20Эзотерический%20Регистр%20Zilog%20Z80%20%282006-03-29%29%28boo_boo%20-%20Kladov,%20Vladimir%29%28ru%29%5B%21%5D.txt) |
 | MK3880 Central Processig Unit | | 1979 | Mostek | [PDF](https://zxe.io/depot/documents/MK3880%20Central%20Processig%20Unit%20%281979%29%28Mostek%29%28en%29.pdf) |
