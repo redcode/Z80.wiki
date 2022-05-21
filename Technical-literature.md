@@ -78,4 +78,4 @@
 | --- | --- | --- | --- | --- | --- |
 | US4332008   | Memory refresh and architecture. | 1979-11-09 | 1982-05-25 | Zilog | [PDF](https://zxe.io/depot/patents/US4332008.pdf) |
 | US4486827   | Special RESET.                   | 1982-01-18 | 1984-12-04 | Zilog | [PDF](https://zxe.io/depot/patents/US4486827.pdf) |
-| US6502181B1 | Zilog EZ80 CPU.                  | 1999-09-17 | 2002-12-31 | Zilog | [PDF](https://zxe.io/depot/patents/US6502181B1.pdf) |
+| US6502181B1 | Zilog eZ80 CPU.                  | 1999-09-17 | 2002-12-31 | Zilog | [PDF](https://zxe.io/depot/patents/US6502181B1.pdf) |
