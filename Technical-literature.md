@@ -1,3 +1,15 @@
+# Articles
+
+| Title | Date | Author |
+| --- | --- | --- |
+| [Down to the silicon: How the Z80's Registers Are Implemented](http://www.righto.com/2014/10/how-z80s-registers-are-implemented-down.html)                | 2014-10 | Shirriff, Ken |
+| [Interrupt Behaviour of the Z80 CPU](http://z80.info/interrup.htm)                                                                                        |         | Flammenkamp, Achim |
+| [Reverse-Engineering the Z-80: The Silicon for Two Interesting Gates Explained](http://www.righto.com/2013/09/understanding-z-80-processor-one-gate.html) | 2013-09 | Shirriff, Ken |
+| [The Z-80 Has a 4-Bit ALU. Here's How It Works](http://www.righto.com/2013/09/the-z-80-has-4-bit-alu-heres-how-it.html)                                   | 2013-09 | Shirriff, Ken |
+| [The Z-80's 16-Bit Increment/Decrement Circuit Reverse Engineered](http://www.righto.com/2013/11/the-z-80s-16-bit-incrementdecrement.html)                | 2013-11 | Shirriff, Ken |
+| [Why the Z-80's Data Pins Are Scrambled](http://www.righto.com/2014/09/why-z-80s-data-pins-are-scrambled.html)                                            | 2014-09 | Shirriff, Ken |
+| [Z80 Special Reset](http://primrosebank.net/computers/z80/z80_special_reset.htm)                                                                          | 2014-12 | Brewer, Tony |
+
 # Documents
 
 | Title | Edition | Date | Author | Download |
@@ -59,13 +71,3 @@
 | Zilog Data Book                                                  |                 | 197x       | Zilog                                                  | [PDF](https://zxe.io/depot/documents/Zilog%20Data%20Book%20%28197x%29%28Zilog%29%28en%29.pdf) |
 | Zilog Z80 CPU Specifications                                     |                 | 1997-09-21 | Young, Sean                                            | [DOC](https://zxe.io/depot/documents/Zilog%20Z80%20CPU%20Specifications%20%281997-09-21%29%28Young,%20Sean%29%28en%29%5B%21%5D.doc) |
 | Zilog Z80 Instructions Sorted by Opcode                          | v0.2            | 1998-09    | Young, Sean                                            | [TXT](https://zxe.io/depot/documents/Zilog%20Z80%20Instructions%20Sorted%20by%20Opcode%20v0.2%20%281998-09%29%28Young,%20Sean%29%28en%29%5B%21%5D.txt) |
-
-# Articles
-
-* [Shirriff, Ken (2014-10). _"**Down to the silicon: How the Z80's Registers Are Implemented**"_.](http://www.righto.com/2014/10/how-z80s-registers-are-implemented-down.html)
-* [Flammenkamp, Achim. _"**Interrupt Behaviour of the Z80 CPU**"_.](http://z80.info/interrup.htm)
-* [Shirriff, Ken (2013-09). _"**Reverse-Engineering the Z-80: The Silicon for Two Interesting Gates Explained**"_.](http://www.righto.com/2013/09/understanding-z-80-processor-one-gate.html)
-* [Shirriff, Ken (2013-09). _"**The Z-80 Has a 4-Bit ALU. Here's How It Works**"_.](http://www.righto.com/2013/09/the-z-80-has-4-bit-alu-heres-how-it.html)
-* [Shirriff, Ken (2013-11). _"**The Z-80's 16-Bit Increment/Decrement Circuit Reverse Engineered**"_.](http://www.righto.com/2013/11/the-z-80s-16-bit-incrementdecrement.html)
-* [Shirriff, Ken (2014-09). _"**Why the Z-80's Data Pins Are Scrambled**"_.](http://www.righto.com/2014/09/why-z-80s-data-pins-are-scrambled.html)
-* [Brewer, Tony (2014-12). _"**Z80 Special Reset**"_.](http://primrosebank.net/computers/z80/z80_special_reset.htm)
