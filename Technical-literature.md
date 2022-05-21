@@ -71,3 +71,11 @@
 | Zilog Data Book                                                  |                 | 197x       | Zilog                                                  | [PDF](https://zxe.io/depot/documents/Zilog%20Data%20Book%20%28197x%29%28Zilog%29%28en%29.pdf) |
 | Zilog Z80 CPU Specifications                                     |                 | 1997-09-21 | Young, Sean                                            | [DOC](https://zxe.io/depot/documents/Zilog%20Z80%20CPU%20Specifications%20%281997-09-21%29%28Young,%20Sean%29%28en%29%5B%21%5D.doc) |
 | Zilog Z80 Instructions Sorted by Opcode                          | v0.2            | 1998-09    | Young, Sean                                            | [TXT](https://zxe.io/depot/documents/Zilog%20Z80%20Instructions%20Sorted%20by%20Opcode%20v0.2%20%281998-09%29%28Young,%20Sean%29%28en%29%5B%21%5D.txt) |
+
+# Patents
+
+| No. | Topics | Filed | Granted | Owner | Download |
+| --- | --- | --- | --- | --- | --- |
+| US4332008   | Memory refresh and architecture. | 1979-11-09 | 1982-05-25 | Zilog | [PDF](https://zxe.io/depot/patents/US4332008.pdf) |
+| US4486827   | Special RESET.                   | 1982-01-18 | 1984-12-04 | Zilog | [PDF](https://zxe.io/depot/patents/US4486827.pdf) |
+| US6502181B1 | Zilog EZ80 CPU.                  | 1999-09-17 | 2002-12-31 | Zilog | [PDF](https://zxe.io/depot/patents/US6502181B1.pdf) |
