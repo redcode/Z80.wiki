@@ -36,6 +36,13 @@
 		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/EIHALT%20%282021-10-23%29%28Woodmass,%20Mark%29%5B%21%5D.zip">ZIP</a></td>
 	</tr>
 	<tr>
+		<td>[[HALT Contention Test]]</td>
+		<td></td>
+		<td>2021-09-14</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT%20Contention%20Test%20%282021-09-14%29%28Woodmass,%20Mark%29%5B%21%5D.tap">TAP</a></td>
+	</tr>
+	<tr>
 		<td rowspan="9">[[HALT2INT]]</td>
 		<td>beta 1</td>
 		<td>2021-09-19</td>
@@ -89,6 +96,19 @@
 		<td>2022-01-04</td>
 		<td>Woodmass, Mark</td>
 		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20v3%20%282022-01-04%29%28Woodmass,%20Mark%29%5B%21%5D.zip">ZIP</a></td>
+	</tr>
+	<tr>
+		<td rowspan="2">[[IFF2 Bug]]</td>
+		<td></td>
+		<td>2012-08-16</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/IFF2%20Bug%20%282012-08-16%29%28Woodmass,%20Mark%29%5B%21%5D.tap">TAP</a></td>
+	</tr>
+	<tr>
+		<td></td>
+		<td>2021-09-19</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/IFF2%20Bug%20%282021-09-19%29%28Woodmass,%20Mark%29%5B%21%5D.tap">TAP</a></td>
 	</tr>
 	<tr>
 		<td rowspan="2">[[Z80 Documented Instruction Set Exerciser for Spectrum]]</td>
