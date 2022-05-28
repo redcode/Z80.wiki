@@ -11,6 +11,14 @@
 		<td>Links</td>
 		<td><a href="https://worldofspectrum.org/forums/discussion/20345">Anouncement</a></td>
 	</tr>
+	<tr>
+		<td>Download</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%5B%21%5D.tap">TAP</a>
+			<br>
+			<a href="https://web.archive.org/web/20130511214919if_/http://homepage.ntlworld.com/mark.woodmass/z80tests.tap">TAP</a>(original URL)
+		</td>
+	</tr>
 </table>
 
 # About
