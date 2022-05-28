@@ -111,6 +111,13 @@
 		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/IFF2%20Bug%20%282021-09-19%29%28Woodmass,%20Mark%29%5B%21%5D.tap">TAP</a></td>
 	</tr>
 	<tr>
+		<td>[[IN-MEMPTR]]</td>
+		<td></td>
+		<td>2021-12-20</td>
+		<td>Helcmanovsky, Peter; Sainz de Baranda y Goñi, Manuel</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/IN-MEMPTR%20%282021-12-20%29%28Helcmanovsky,%20Peter%20-%20Sainz%20de%20Baranda%20y%20Goñi,%20Manuel%29%5B%21%5D.tar.xz">TAR.XZ</a></td>
+	</tr>
+	<tr>
 		<td rowspan="2">[[Test CCF]]</td>
 		<td>alpha</td>
 		<td>2022-02-15</td>
