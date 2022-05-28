@@ -9,6 +9,13 @@
 		<th>Download</th>
 	</tr>
 	<tr>
+		<td>[[ED777F]]</td>
+		<td></td>
+		<td>2017-01-25</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/ED777F%20%282017-01-25%29%28Woodmass,%20Mark%29%29%5B%21%5D.tap">TAP</a></td>
+	</tr>
+	<tr>
 		<td rowspan="9">[[HALT2INT]]</td>
 		<td>beta 1</td>
 		<td>2021-09-19</td>
