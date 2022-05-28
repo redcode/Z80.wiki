@@ -13,7 +13,7 @@
 		<td></td>
 		<td>2017-01-25</td>
 		<td>Woodmass, Mark</td>
-		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/ED777F%20%282017-01-25%29%28Woodmass,%20Mark%29%29%5B%21%5D.tap">TAP</a></td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/ED777F%20%282017-01-25%29%28Woodmass,%20Mark%29%5B%21%5D.tap">TAP</a></td>
 	</tr>
 	<tr>
 		<td>[[EI48K]]</td>
