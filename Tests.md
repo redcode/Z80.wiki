@@ -9,6 +9,61 @@
 		<th>Download</th>
 	</tr>
 	<tr>
+		<td rowspan="9">[[HALT2INT]]</td>
+		<td>beta 1</td>
+		<td>2021-09-19</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20%28beta%201%29%20%282021-09-19%29%28Woodmass,%20Mark%29%5B%21%5D.tap">TAP</a></td>
+	</tr>
+	<tr>
+		<td>beta 2</td>
+		<td>2021-09-19</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20%28beta%202%29%20%282021-09-19%29%28Woodmass,%20Mark%29%5B%21%5D.tap">TAP</a></td>
+	</tr>
+	<tr>
+		<td>beta 3</td>
+		<td>2021-09-20</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20%28beta%203%29%20%282021-09-20%29%28Woodmass,%20Mark%29%5B%21%5D.zip">ZIP</a></td>
+	</tr>
+	<tr>
+		<td>beta 4</td>
+		<td>2021-09-20</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20%28beta%204%29%20%282021-09-20%29%28Woodmass,%20Mark%29%5B%21%5D.tap">TAP</a></td>
+	</tr>
+	<tr>
+		<td>v1 (pre-release)</td>
+		<td>2021-09-21</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20v1%20%28pre-release%29%20%282021-09-21%29%28Woodmass,%20Mark%29%5B%21%5D.zip">ZIP</a></td>
+	</tr>
+	<tr>
+		<td>v1</td>
+		<td>2021-09-21</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20v1%20%282021-09-21%29%28Woodmass,%20Mark%29%5B%21%5D.zip">ZIP</a></td>
+	</tr>
+	<tr>
+		<td>v2</td>
+		<td>2021-09-26</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20v2%20%282021-09-26%29%28Woodmass,%20Mark%29%5B%21%5D.zip">ZIP</a></td>
+	</tr>
+	<tr>
+		<td>v2</td>
+		<td>2021-10-23</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20v2%20%282021-10-23%29%28Woodmass,%20Mark%29%5B%21%5D.zip">ZIP</a></td>
+	</tr>
+	<tr>
+		<td>v3</td>
+		<td>2022-01-04</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20v3%20%282022-01-04%29%28Woodmass,%20Mark%29%5B%21%5D.zip">ZIP</a></td>
+	</tr>
+	<tr>
 		<td rowspan="2">[[Z80 Documented Instruction Set Exerciser for Spectrum]]</td>
 		<td></td>
 		<td>2003</td>
