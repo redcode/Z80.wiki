@@ -81,11 +81,29 @@
 		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%5B%21%5D.tap">TAP</a></td>
 	</tr>
 	<tr>
-		<td rowspan="2">[[Zilog Z80 CPU Test Suite]]</td>
+		<td rowspan="5">[[Zilog Z80 CPU Test Suite]]</td>
 		<td>v1.0</td>
 		<td>2012-12-08</td>
 		<td>Rak, Patrik</td>
 		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%5B%21%5D.zip">ZIP</a></td>
+	</tr>
+	<tr>
+		<td>v1.1rc1</td>
+		<td>2022-01-13</td>
+		<td>Rak, Patrik</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.1rc1%20%282022-01-13%29%28Rak,%20Patrik%29%5B%21%5D.zip">ZIP</a></td>
+	</tr>
+	<tr>
+		<td>v1.1</td>
+		<td>2022-01-16</td>
+		<td>Rak, Patrik</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.1%20%282022-01-16%29%28Rak,%20Patrik%29%5B%21%5D.zip">ZIP</a></td>
+	</tr>
+	<tr>
+		<td>v1.1a</td>
+		<td>2022-01-17</td>
+		<td>Rak, Patrik</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.1a%20%282022-01-17%29%28Rak,%20Patrik%29%5B%21%5D.zip">ZIP</a></td>
 	</tr>
 	<tr>
 		<td>v1.2</td>
