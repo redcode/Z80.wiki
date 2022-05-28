@@ -169,6 +169,23 @@
 		</td>
 	</tr>
 	<tr>
+		<td>[[Z80 IM1 vs JR]]</td>
+		<td></td>
+		<td>2022-02-11</td>
+		<td>Helcmanovsky, Peter</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20IM1%20vs%20JR%20%282022-02-11%29%28Helcmanovsky,%20Peter%29%5B%21%5D.asm">ASM</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20IM1%20vs%20JR%20%282022-02-11%29%28Helcmanovsky,%20Peter%29%5B%21%5D.tap">TAP</a>
+		</td>
+	</tr>
+	<tr>
+		<td>[[Z80 Initial Condition Retriever]]</td>
+		<td></td>
+		<td>2011-05-30</td>
+		<td>Rodríguez Jódar, Miguel Ángel</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Initial%20Condition%20Retriever%20%282011-05-30%29%28Rodríguez%20Jódar,%20Miguel%20Ángel%29%5B%21%5D.zip">ZIP</a></td>
+	</tr>
+	<tr>
 		<td>[[Z80 Instruction Set Exerciser for Spectrum 2]]</td>
 		<td>v0.1</td>
 		<td>2012-11-27</td>
