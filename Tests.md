@@ -111,6 +111,22 @@
 		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/IFF2%20Bug%20%282021-09-19%29%28Woodmass,%20Mark%29%5B%21%5D.tap">TAP</a></td>
 	</tr>
 	<tr>
+		<td rowspan="2">[[Test CCF]]</td>
+		<td>alpha</td>
+		<td>2022-02-15</td>
+		<td>Helcmanovsky, Peter</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Test%20CCF%20%28alpha%29%20%282022-02-15%29%28Helcmanovsky,%20Peter%29%5B%21%5D.sna">SNA</a></td>
+	</tr>
+	<tr>
+		<td></td>
+		<td>2022-02-15</td>
+		<td>Helcmanovsky, Peter</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Test%20CCF%20%282022-02-15%29%28Helcmanovsky,%20Peter%29%5B%21%5D.asm">ASM</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Test%20CCF%20%282022-02-15%29%28Helcmanovsky,%20Peter%29%5B%21%5D.sna">SNA</a>
+		</td>
+	</tr>
+	<tr>
 		<td rowspan="2">[[Z80 Documented Instruction Set Exerciser for Spectrum]]</td>
 		<td></td>
 		<td>2003</td>
