@@ -183,6 +183,13 @@
 		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%5B%21%5D.tap">TAP</a></td>
 	</tr>
 	<tr>
+		<td>[[Z80 XCF Flavor]]</td>
+		<td>beta</td>
+		<td>2022-02-17</td>
+		<td>Sainz de Baranda y Goñi, Manuel</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20XCF%20Flavor%20%28beta%29%20%282022-02-17%29%28Sainz%20de%20Baranda%20y%20Goñi,%20Manuel%29%5B%21%5D.zip">ZIP</a></td>
+	</tr>
+	<tr>
 		<td rowspan="5">[[Zilog Z80 CPU Test Suite]]</td>
 		<td>v1.0</td>
 		<td>2012-12-08</td>
