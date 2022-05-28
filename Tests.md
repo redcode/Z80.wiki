@@ -16,6 +16,26 @@
 		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/ED777F%20%282017-01-25%29%28Woodmass,%20Mark%29%29%5B%21%5D.tap">TAP</a></td>
 	</tr>
 	<tr>
+		<td>[[EI48K]]</td>
+		<td></td>
+		<td>2021-09-27</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/EI48K%20%282021-09-27%29%28Woodmass,%20Mark%29%5B%21%5D.tap">TAP</a></td>
+	</tr>
+	<tr>
+		<td rowspan="2">[[EIHALT]]</td>
+		<td></td>
+		<td>2021-09-28</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/EIHALT%20%282021-09-28%29%28Woodmass,%20Mark%29%5B%21%5D.zip">ZIP</a></td>
+	</tr>
+	<tr>
+		<td></td>
+		<td>2021-10-23</td>
+		<td>Woodmass, Mark</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/EIHALT%20%282021-10-23%29%28Woodmass,%20Mark%29%5B%21%5D.zip">ZIP</a></td>
+	</tr>
+	<tr>
 		<td rowspan="9">[[HALT2INT]]</td>
 		<td>beta 1</td>
 		<td>2021-09-19</td>
