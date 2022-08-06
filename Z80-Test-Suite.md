@@ -29,7 +29,7 @@ This suite performs a series of tests to verify the [[MEMPTR]] documents <sub>_(
 
 <table>
 	<tr>
-		<td align="center" valign="top"><img src="http://zxe.io/software/Z80/images/tests/z80tests-flags.gif"/></td>
-		<td align="center" valign="top"><img src="http://zxe.io/software/Z80/images/tests/z80tests-memptr.gif"/></td>
+		<td align="center" valign="top"><img src="http://zxe.io/software/Z80/images/tests/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Flags.gif"/></td>
+		<td align="center" valign="top"><img src="http://zxe.io/software/Z80/images/tests/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20MEMPTR.gif"/></td>
 	</tr>
 </table>
