@@ -17,7 +17,7 @@ _I used such a development system, a Zilog in-circuit emulator (ICE), whilst wor
 Very precise timing is required to generate a special reset signal. The figure above shows a Z80 instruction opcode fetch (M1 cycle). To be special /RESET must be low only at the rising edge of clock state M1T2 as shown in red (the low pulse width is illustrative). A reset will be normal if /RESET is low at any rising edge of CLK other than M1T2. The results of tests with reset pulses 1T and 2T long during M1 cycles are shown below. (Other M-cycles were not considered as a special reset during these is impossible.)
 
 ```
- RESET low at rising edge of   Type of
+RESET low at rising edge of   Type of
  M1T1 M1T2 M1T3 M1T4 ....      reset
 
    X                           Normal
@@ -58,7 +58,7 @@ To summarize the instruction in which the special reset pulse occurs is complete
 Tests have shown that the special reset is accepted in the first or second M1 cycle of an instruction prefixed by `CBh`, the only difference being that the reset takes effect 4T sooner when /RESET is low during the second. Identical behaviour is assumed for the other prefixes `DDh`, `EDh` and `FDh`. Thus the next M1 cycle after an accepted special reset pulse might not always be an opcode fetch of a new instruction. Prefixed instructions are followed by a disregarded opcode fetch in the same way as non-prefixed ones and two examples of program execution are shown below. 
 
 ```
- PC    Instruction  Comments
+PC    Instruction  Comments
 
 0012  RLC B        Special reset during fetch from 0012
 0014  PUSH BC      Fetch from 0014, opcode ignored, 0000 -> PC
@@ -85,7 +85,7 @@ Apart from what is preserved it can be seen that there is another difference bet
 Tests indicate that there is a significant difference between special resets when unhalted and halted. For the latter the HALT state appears to prevent PC from incrementing at the end of the instruction after `halt`, even though /HALT goes high before the rising edge of M1T3 during the opcode fetch. PC holds the address of the last byte of the instruction after it finishes executing and `rst` pushes its own address onto the stack. When unhalted both addresses will be one more. Three examples from testing are shown below, with M-cycle lengths. 
 
 ```
- 0011  xxx          Not HALT
+0011  xxx          Not HALT
 0012  HALT
 0013  RST 18       Special reset during fetch from 0013, M1 = 5T, M2 = 3T, M3 = 3T * **
 0018  xxx          Fetch from 0018, opcode ignored, 0000 -> PC, M1 = 4T
@@ -113,7 +113,7 @@ Tests indicate that there is a significant difference between special resets whe
 If the special reset pulse occurs when /HALT is high during a `halt` opcode fetch then PC is incremented at the end of the fetch and /HALT goes low very briefly. If the special reset pulse occurs when /HALT is low during a `halt` fetch (two consecutive `halt`s) then /HALT goes high before the rising edge of M1T3, PC is not incremented at the end of the fetch and /HALT goes low again very briefly. Examples of program execution in both cases are shown below.
 
 ```
- 0011  xxx          Not HALT
+0011  xxx          Not HALT
 0012  HALT         Special reset during fetch from 0012
 0013  xxx          Fetch from 0013, opcode ignored, 0000 -> PC *
 0000  xxx          Fetch from 0000, starts 8T after start of fetch from 0012
@@ -163,7 +163,7 @@ The values displayed on the data LEDs included the last PC after the special res
 As the tests were not about speed a 1 MHz CLK signal was output by the CPLD. Any signals sampled by the CPU on the rising edge of CLK were clocked using the falling edge in the CPLD and any signal from the CPU clocked on the falling edge was sampled by the CPLD on the rising edge. The state of /MREQ, /M1 and /RFSH at the falling edge of CLK was used to distinguish each of the four T-states during M1 cycles as shown below. (Using the rising edge of CLK gives ambiguous results.)
 
 ```
- At falling edge of CLK   T state
+At falling edge of CLK   T state
    MREQ  M1  RFSH
 
     H    L    H            M1T1
