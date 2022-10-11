@@ -8,15 +8,15 @@ As in `ei`, all forms of `reti` and `retn` defer the acceptance of the maskable 
 
 This interrupt has three operation modes, which are selected through the `im` instruction:
 
-### Interrupt mode 0
+### Mode 0
 
 An instruction supplied via the data bus is executed. Its first byte is read during the INT acknowledge cycle (INTA). If it is an opcode prefix, additional M-cycles of this kind are produced until the final opcode of the instruction is fetched. Each INT acknowledge cycle consumes as many T-states as its normal M1 counterpart (the opcode fech M-cycle) plus the 2 wait T-states mentioned above. Subsequent bytes of the instruction are fetched by using normal memory read M-cycles, during which the interrupting I/O device must still supply the data. The PC register, however, remains at its pre-interrupt state, not being incremented as a result of the instruction fetch.
 
-### Interrupt mode 1
+### Mode 1
 
 An internal `rst 38h` is executed. The interrupt response data read from the data bus during the INT acknowledge cycle is ignored.
 
-### Interrupt mode 2
+### Mode 2
 
 An indirect call is executed. The pointer to the ISR is loaded from the memory address formed by taking the I register as the most significant byte, and the interrupt response vector read from the data bus as the least significant byte.
 
