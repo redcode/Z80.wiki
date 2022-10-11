@@ -6,6 +6,14 @@ The maskable interrupt can be enabled and disabled by using the `ei` and `di` in
 
 As in `ei`, all forms of `reti` and `retn` defer the acceptance of the maskable interrupt for one instruction, but this only occurs when IFF1 and IFF2 do not have the same state prior to the execution of either of these instructions, which can only be caused by an earlier NMI response.
 
+This interrupt has three operation modes, which are selected through the `im` instruction:
+
+### Interrupt mode 0
+
+### Interrupt mode 1
+
+### Interrupt mode 2
+
 ## The non-maskable interrupt (NMI)
 
 The non-maskable interrupt takes priority over the maskable interrupt and cannot be disabled under software control. Its usual function is to provide immediate response to important signals. The CPU responds to an NMI by storing PC on the stack and jumping to the ISR located at address `0066h`. The interrupt enable flip-flop 1 (IFF1) is reset to prevent any INT from being accepted during the execution of this routine, which is usually exited by using a `reti` or `retn` instruction to restore the original state of IFF1.
