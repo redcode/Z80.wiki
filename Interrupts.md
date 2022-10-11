@@ -10,9 +10,17 @@ This interrupt has three operation modes, which are selected through the `im` in
 
 ### Interrupt mode 0
 
+An instruction supplied via the data bus is executed. Its first byte is read during the INT acknowledge cycle (INTA). If it is an opcode prefix, additional M-cycles of this kind are produced until the final opcode of the instruction is fetched. Each INT acknowledge cycle consumes as many T-states as its normal M1 counterpart (the opcode fech M-cycle) plus the 2 wait T-states mentioned above. Subsequent bytes of the instruction are fetched by using normal memory read M-cycles, during which the interrupting I/O device must still supply the data. The PC register, however, remains at its pre-interrupt state, not being incremented as a result of the instruction fetch.
+
 ### Interrupt mode 1
 
+An internal `rst 38h` is executed. The interrupt response data read from the data bus during the INT acknowledge cycle is ignored.
+
 ### Interrupt mode 2
+
+An indirect call is executed. The pointer to the ISR is loaded from the memory address formed by taking the I register as the most significant byte, and the interrupt response vector read from the data bus as the least significant byte.
+
+Zilog's official documentation states that the least significant bit of the interrupt response vector _"must be a zero"_, since the address formed _"is used to get two adjacent bytes to form a complete 16-bit service routine starting address and the addresses must always start in even locations"_. However, Sean Young's experiments confirmed that there is no such limitation; any vector works whether it is odd or even.
 
 ## The non-maskable interrupt (NMI)
 
