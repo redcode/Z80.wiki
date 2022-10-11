@@ -24,7 +24,7 @@ An indirect call is executed. The pointer to the ISR is loaded from the memory a
 
 ## The non-maskable interrupt (NMI)
 
-The non-maskable interrupt takes priority over the maskable interrupt and cannot be disabled under software control. Its usual function is to provide immediate response to important signals. The CPU responds to an NMI by storing PC on the stack and jumping to the ISR located at address `0066h` (which is equivalent to an internal `rst 66h`). The interrupt enable flip-flop 1 (IFF1) is reset to prevent any INT from being accepted during the execution of this routine, which is usually exited by using a `reti` or `retn` instruction to restore the original state of IFF1.
+The non-maskable interrupt takes priority over the maskable interrupt and cannot be disabled under software control. Its usual function is to provide immediate response to important signals. The CPU responds to an NMI by pushing PC onto the stack and jumping to the ISR located at address `0066h` (which is equivalent to an internal `rst 66h`). The interrupt enable flip-flop 1 (IFF1) is reset to prevent any INT from being accepted during the execution of this routine, which is usually exited by using a `reti` or `retn` instruction to restore the original state of IFF1.
 
 The CPU does not accept a second NMI during the NMI response. Therefore, it is not possible to chain two NMI responses in a row without executing at least one instruction between them.
 
