@@ -69,7 +69,7 @@ PC    Instruction  Comments
 0000  xxx          Fetch from 0000, starts 8T after start of fetch from 0013
 
       xxx = don't care
-      All addresses ~~and numbers ~~in instructions are in hexadecimal 
+      All addresses are in hexadecimal 
 ```
 
 ## Halt and the special reset
