@@ -1,3 +1,3 @@
-[[Special Reset]]  
+[[Special reset]]  
 [[Technical literature]]  
 [[Tests]]  
