@@ -2,7 +2,7 @@ Although not mentioned in [[Zilog databooks|Technical literature#documents]] the
 
 ## What is the special reset?
 
-[US Patent 4486827](https://zxe.io/depot/patents/US4486827.pdf) describes the Z80 special reset and the abstract is succinct:
+[U.S. Patent 4,486,827](https://zxe.io/depot/patents/US4486827.pdf) describes the Z80 special reset and the abstract is succinct:
 
 > _A special reset function is provided in the CPU, using the same control input to the CPU as a normal reset, to reset only the program counter to facilitate the use of a single CPU in a microprocessor development system._
 
