@@ -172,7 +172,7 @@ At falling edge of CLK   T state
     L    H    L            M1T4
 ```
 
-Tests used a variety of different CPUs from Zilog, Mostek and SGS in NMOS and CMOS versions. A genuine Zilog CPU was used mainly and other brands only as a check. The special reset behaviour was the same no matter which CPU was tested. The only difference detected was that register B does not have the same value on power-up in the CMOS version compared to NMOS.
+Tests used a variety of different CPUs from Zilog, [Mostek](https://en.wikipedia.org/wiki/Mostek) and [SGS](https://es.wikipedia.org/wiki/Societ%C3%A0_Generale_Semiconduttori) in NMOS and CMOS versions. A genuine Zilog CPU was used mainly and other brands only as a check. The special reset behaviour was the same no matter which CPU was tested. The only difference detected was that register B does not have the same value on power-up in the CMOS version compared to NMOS.
 
 ## Conclusions
 
