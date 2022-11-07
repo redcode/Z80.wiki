@@ -130,7 +130,7 @@ If the special reset pulse occurs when $\overline{\texttt{HALT}}$ is high during
 
 ## How the tests were done
 
-Dave Stevenson's [MTX Plus<sup>+</sup> CPU board](http://www.primrosebank.net/computers/mtx/projects/mtxplus/cpu/mtxplus_cpu.htm) was used for testing the special reset. Some modifications were needed first, in particular creating a separate reset signal for the Z80 only. The onboard Altera MAX 7000 series CPLD contained all the necessary test logic and 64 bytes of Z80 machine code so that only one device needed to be programmed. The initial test program is shown below.
+Dave Stevenson's [MTX Plus<sup>+</sup> CPU board](http://www.primrosebank.net/computers/mtx/projects/mtxplus/cpu/mtxplus_cpu.htm) was used for testing the special reset. Some modifications were needed first, in particular creating a separate reset signal for the Z80 only. The onboard Altera MAX 7000 series [CPLD](https://en.wikipedia.org/wiki/Complex_programmable_logic_device) contained all the necessary test logic and 64 bytes of Z80 machine code so that only one device needed to be programmed. The initial test program is shown below.
 
 ```
 0000  JR NC,0002   interrupt vector table DW 0030
