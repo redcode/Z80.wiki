@@ -55,7 +55,7 @@ To summarize, the instruction in which the special reset pulse occurs is complet
 
 ## Prefixed instructions and the special reset
 
-Tests have shown that the special reset is accepted in the first or second M1 cycle of an instruction prefixed by `CBH`, the only difference being that the reset takes effect 4T sooner when $\overline{\texttt{RESET}}$ is low during the second. Identical behaviour is assumed for the other prefixes `DDH`, `EDH` and `FDH`. Thus the next M1 cycle after an accepted special reset pulse might not always be an opcode fetch of a new instruction. Prefixed instructions are followed by a disregarded opcode fetch in the same way as non-prefixed ones and two examples of program execution are shown below. 
+Tests have shown that the special reset is accepted in the first or second M1 cycle of an instruction prefixed by `CB`, the only difference being that the reset takes effect 4T sooner when $\overline{\texttt{RESET}}$ is low during the second. Identical behaviour is assumed for the other prefixes `DD`, `ED` and `FD`. Thus the next M1 cycle after an accepted special reset pulse might not always be an opcode fetch of a new instruction. Prefixed instructions are followed by a disregarded opcode fetch in the same way as non-prefixed ones and two examples of program execution are shown below. 
 
 ```
 PC    Instruction  Comments
