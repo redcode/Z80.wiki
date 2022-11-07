@@ -184,4 +184,5 @@ A very special thank you to [Dave Stevenson](http://www.primrosebank.net/about.h
 
 I have given the information above in good faith and as accurately as I can. Further study might show that it contains errors but I leave that to others!
 
-_Tony Brewer, December 2014_
+_Tony Brewer  
+December 2014_
