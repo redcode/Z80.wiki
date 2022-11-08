@@ -87,20 +87,20 @@ Tests indicate that there is a significant difference between special resets whe
 ```
 0011  xxx          Not HALT
 0012  HALT
-0013  RST 18       Special reset during fetch from 0013, M1 = 5T, M2 = 3T, M3 = 3T * **
-0018  xxx          Fetch from 0018, opcode ignored, 0000 -> PC, M1 = 4T
+0013  RST 18       Special reset during fetch from 0013 * **
+0018  xxx          Fetch from 0018, opcode ignored, 0000 -> PC
 0000  xxx          Fetch from 0000, starts 15T after start of fetch from 0013
 
 0011  xxx          Not HALT
 0012  HALT
-0013  PUSH AF      Special reset during fetch from 0013, M1 = 5T, M2 = 3T, M3 = 3T **
-0013  PUSH AF      Fetch from 0013 again, opcode ignored, 0000 -> PC, M1 = 4T
+0013  PUSH AF      Special reset during fetch from 0013 **
+0013  PUSH AF      Fetch from 0013 again, opcode ignored, 0000 -> PC
 0000  xxx          Fetch from 0000, starts 15T after start of first fetch from 0013
 
 0011  xxx          Not HALT
 0012  HALT
-0013  LD (8000),A  Special reset during fetch from 0013, M1 = 4T, M2 = 3T, M3 = 3T, M4 = 3T **
-0015  DB 80        Fetch from 0015, opcode ignored, 0000 -> PC, M1 = 4T ***
+0013  LD (8000),A  Special reset during fetch from 0013 **
+0015  DB 80        Fetch from 0015, opcode ignored, 0000 -> PC
 0000  xxx          Fetch from 0000, starts 17T after start of fetch from 0013
 
   * Address pushed onto stack = 0013
