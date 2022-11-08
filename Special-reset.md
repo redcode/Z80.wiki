@@ -85,19 +85,19 @@ Apart from what the registers preserved, it can be seen that there is another di
 Tests indicate that there is a significant difference between special resets when unhalted and halted. For the latter the HALT state appears to prevent PC from incrementing at the end of the instruction after `HALT`, even though $\overline{\texttt{HALT}}$ goes high before the rising edge of M1T3 during the opcode fetch. PC is the address of the last byte of the instruction after it finishes executing and this is wrong, e.g. `RST` pushes its own address onto the stack. When unhalted PC will be one more and correct. Three examples from testing are shown below, with M-cycle lengths. 
 
 ```
-0011  xxx          Not HALT
+0011  xxx          Not in halt state
 0012  HALT
 0013  RST 18       Special reset during fetch from 0013 * **
 0018  xxx          Fetch from 0018, opcode ignored, 0000 -> PC
 0000  xxx          Fetch from 0000, starts 15T after start of fetch from 0013
 
-0011  xxx          Not HALT
+0011  xxx          Not in halt state
 0012  HALT
 0013  PUSH AF      Special reset during fetch from 0013 **
 0013  PUSH AF      Fetch from 0013 again, opcode ignored, 0000 -> PC
 0000  xxx          Fetch from 0000, starts 15T after start of first fetch from 0013
 
-0011  xxx          Not HALT
+0011  xxx          Not in halt state
 0012  HALT
 0013  LD (8000),A  Special reset during fetch from 0013 **
 0015  DB 80        Fetch from 0015, opcode ignored, 0000 -> PC
@@ -113,12 +113,12 @@ The state of $\overline{\texttt{HALT}}$ at the rising edge of CLK when $\overlin
 If the special reset pulse occurs when $\overline{\texttt{HALT}}$ is high during a `HALT` opcode fetch then PC is incremented at the end of the fetch and $\overline{\texttt{HALT}}$ goes low very briefly. If the special reset pulse occurs when $\overline{\texttt{HALT}}$ is low during a `HALT` fetch (two consecutive `HALT` instructions) then $\overline{\texttt{HALT}}$ goes high before the rising edge of M1T3, PC is not incremented at the end of the fetch and $\overline{\texttt{HALT}}$ goes low again very briefly. Examples of program execution in both cases are shown below.
 
 ```
-0011  xxx          Not HALT
+0011  xxx          Not in halt state
 0012  HALT         Special reset during fetch from 0012
 0013  xxx          Fetch from 0013, opcode ignored, 0000 -> PC *
 0000  xxx          Fetch from 0000, starts 8T after start of fetch from 0012
 
-0011  xxx          Not HALT
+0011  xxx          Not in halt state
 0012  HALT
 0013  HALT         Special reset during first fetch from 0013 **
 0013  HALT         Fetch from 0013 again, opcode ignored, 0000 -> PC *
