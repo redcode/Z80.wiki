@@ -150,7 +150,7 @@ Dave Stevenson's [MTX Plus<sup>+</sup> CPU board](http://www.primrosebank.net/co
 0038  HALT         here if IM 1 interrupt accepted, stop, INT high
 ```
 
-There is a `NOP` at any address not listed up to `003Fh`. The first two bytes of the program form the complete interrupt mode 2 vector table as zero is placed on the data bus during a maskable interrupt acknowledge cycle. 30 was chosen so that IM 1 and IM 2 tests end at different addresses and `30 00` is a harmless instruction as whatever the state of the carry flag the second instruction after a reset will be read from address `0002h`. Note that only A5-A0 were used for address decoding, the I register can have any value during IM 2 tests and any combination of I or R and IM 1 or IM 2 is permissible.
+There is a `NOP` at any address not listed up to `003Fh`. The first two bytes of the program form the complete interrupt mode 2 vector table as zero is placed on the data bus during a maskable interrupt acknowledge cycle. `30` was chosen so that IM 1 and IM 2 tests end at different addresses and `30 00` is a harmless instruction as whatever the state of the carry flag the second instruction after a reset will be read from address `0002h`. Note that only A5-A0 were used for address decoding, the I register can have any value during IM 2 tests and any combination of I or R and IM 1 or IM 2 is permissible.
 
 Each test began with a button press generating a 200 ms normal reset. Code at `0000h-000Fh` was then executed, followed by a short reset pulse (normal or special) shortly after address `0010h`. A special reset preserved I and R and the CPU executed the `HALT` at `0028h`. A normal reset zeroed I and R and the CPU executed the `HALT` at `0020h` (opcodes from `0008h-000Fh` were zeroed after this second reset). A maskable interrupt was generated when the address reached `002xh`, accepted only if the reset was special. Thus the state of $\overline{\texttt{INT}}$ at the end of the test was a simple indication of the type of reset.
 
@@ -185,4 +185,4 @@ A very special thank you to [Dave Stevenson](http://www.primrosebank.net/about.h
 I have given the information above in good faith and as accurately as I can. Further study might show that it contains errors but I leave that to others!
 
 _Tony Brewer  
-December 2014_
+December 2014 (revised November 2022)_
