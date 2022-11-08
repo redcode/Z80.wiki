@@ -35,7 +35,7 @@ Note that a reset pulse that is very short (much less than 1T long) will still g
 
 ## How the CPU detects the special reset
 
-Below is a modified version of Fig. 11 from the patent with changes made for clarity and consistency. The external logic with two D-type flip-flops is just one way to create the special reset pulse (note that M1 here is $\overline{\texttt{M1}}$ inverted). In the tests performed the $\overline{\texttt{RESET}}$ signal was a registered output from a [programmable logic device (PLD)](https://en.wikipedia.org/wiki/Programmable_logic_device) clocked on the falling edge of CLK, enabled when $\overline{\texttt{M1}}$ is low and $\overline{\texttt{MREQ}}$ is high for the special reset.
+Below is a modified version of Fig. 11 from the patent with changes made for clarity and consistency. The external logic with two D-type flip-flops is just one way to create the special reset pulse (note that M1 here is $\overline{\texttt{M1}}$ inverted). During testing the special reset signal was a registered output from a [programmable logic device (PLD)](https://en.wikipedia.org/wiki/Programmable_logic_device) clocked on the falling edge of CLK, enabled when $\overline{\texttt{M1}}$ is low and $\overline{\texttt{MREQ}}$ is high.
 
 ![imagen](http://primrosebank.net/computers/z80/control/sr/z80_special_reset_2.gif)
 
