@@ -1,8 +1,8 @@
-Apart from the [[special reset]], which can be considered a pseudo-interrupt, the Z80 provides two types of interrupts.
+Apart from the [[special reset]], which can be considered a pseudo interrupt, the Z80 provides two types of interrupts.
 
 ## Maskable interrupt (INT)
 
-The maskable interrupt can be enabled and disabled by using the `ei` and `di` instructions respectively, which control the state of the interrupt enable flip-flops (IFF1 and IFF2). The CPU does not accept this kind of interrupt directly after an `ei` instruction, but only after the one following `ei` is executed. This is so that ISRs can return without the danger of being interrupted immediately after re-enabling interrupts if the /INT line is still active, which could cause a stack overflow.
+The maskable interrupt can be enabled and disabled by using the `ei` and `di` instructions respectively, which control the state of the interrupt enable flip-flops (IFF1 and IFF2). The CPU does not accept this kind of interrupt directly after an `ei` instruction, but only after the one following `ei` is executed. This is so that ISRs can return without the danger of being interrupted immediately after re-enabling interrupts if the $\overline{\texttt{INT}}$ line is still active, which could cause a stack overflow.
 
 As in `ei`, all forms of `reti` and `retn` defer the acceptance of the maskable interrupt for one instruction, but this only occurs when IFF1 and IFF2 do not have the same state prior to the execution of either of these instructions, which can only be caused by an earlier NMI response.
 
