@@ -5,7 +5,7 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="Instruction-set"><code>ld J,(XY+OFFSET)</code></a><br>
+			<a href="Instruction-set#ld-jk"><code>ld J,(XY+OFFSET)</code></a><br>
 			<code>ld (XY+OFFSET),K</code><br>
 			<code>ld (XY+OFFSET),BYTE</code><br>
 			<code>U [a,](XY+OFFSET)</code><br>
