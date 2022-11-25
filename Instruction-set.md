@@ -1,4 +1,4 @@
-## 8-Bit load group
+## 8-bit load group
 
 ### `ld J,K`
 ### `ld O,P`
@@ -54,11 +54,11 @@
 ### `cpd`
 ### `cpdr`
 
-## 8-Bit arithmetic and logical group
+## 8-bit arithmetic and logical group
 
 ## General-purpose arithmetic and CPU control groups
 
-## 16-Bit arithmetic group
+## 16-bit arithmetic group
 
 ## Rotate and shift group
 
