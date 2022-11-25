@@ -1,8 +1,18 @@
 ## 8-bit load group
 
 ### `ld J,K`
+
+#### Description
+
+The contents of any register `K` are loaded to any other register `J`.
+
 ### `ld O,P`
 ### `ld J,BYTE`
+
+#### Description
+
+The 8-bit immediate integer `BYTE` is loaded to any register `J`.
+
 ### `ld O,BYTE`
 ### `ld J,(hl)`
 ### `ld J,(XY+OFFSET)`
