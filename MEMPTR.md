@@ -6,7 +6,7 @@
 | `ld a,(WORD)` | `WORD + 1` |
 | `ld (bc),a` | `(a << 8) \| (c + 1)` |
 | `ld (de),a` | `(a << 8) \| (e + 1)` |
-| `ld (WORD),a` | `(a << 8) \| (WORD & FFh)` |
+| `ld (WORD),a` | `(a << 8) \| ((WORD + 1) & FFh)` |
 | `ld hl,(WORD)`<br>`ld SS,(WORD)`<br>`ld XY,(WORD)`<br>`ld (WORD),hl`<br>`ld (WORD),SS`<br>`ld (WORD),XY` | `WORD + 1` |
 | `ex (sp),hl`<br>`ex (sp),XY` | <code>(sp)<sub>i</sub></code> |
 | `ldir`<br>`lddr` | _if_ <code>(bc<sub>o</sub>)</code>:<br>&emsp;<code>pc<sub>i</sub> + 1</code> |
