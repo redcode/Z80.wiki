@@ -77,7 +77,7 @@
 	<tr>
 		<td><a href="Instruction-set#cpir"><code>cpir</code></a></td>
 		<td>
-			<i>if</i> <code>bc<sub>o</sub></code> ∧ <code>a != (hl<sub>i</sub>)</code>:<br>
+			<i>if</i> <code>bc<sub>o</sub></code> ∧ <code>a</code> ≠ <code>(hl<sub>i</sub>)</code>:<br>
 				&emsp;<code>pc<sub>i</sub> + 1</code><br>
 			<i>else</i>:<br>
 				&emsp;<code>memptr + 1</code>
@@ -90,7 +90,7 @@
 	<tr>
 		<td><a href="Instruction-set#cpdr"><code>cpdr</code></a></td>
 		<td>
-			<i>if</i> <code>bc<sub>o</sub></code> ∧ <code>a != (hl<sub>i</sub>)</code>:<br>
+			<i>if</i> <code>bc<sub>o</sub></code> ∧ <code>a</code> ≠ <code>(hl<sub>i</sub>)</code>:<br>
 				&emsp;<code>pc<sub>i</sub> + 1</code><br>
 			<i>else</i>:<br>
 				&emsp;<code>memptr - 1</code>
