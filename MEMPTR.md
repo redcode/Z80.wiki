@@ -97,7 +97,113 @@
 		</td>
 	</tr>
 	<tr>
+		<td>
+			<code>add hl,SS</code><br>
+			<code>adc hl,SS</code><br>
+			<code>sbc hl,SS</code>
+		</td>
+		<td><code>hl<sub>i</sub> + 1</code></td>
 	</tr>
 	<tr>
+		<td><code>add XY,WW</code></td>
+		<td><code>XY<sub>i</sub> + 1</code></td>
+	</tr>
+	<tr>
+		<td>
+			<code>rld</code><br>
+			<code>rrd</code>
+		</td>
+		<td><code>hl + 1</code></td>
+	</tr>
+	<tr>
+		<td>
+			<code>jp WORD</code><br>
+			<code>jp Z,WORD</code><br>
+			<code>call WORD</code><br>
+			<code>call Z,WORD</code>
+		</td>
+		<td><code>WORD</code></td>
+	</tr>
+	<tr>
+		<td><code>jr OFFSET</code></td>
+		<td><code>pc<sub>i</sub> + 2 + OFFSET</code></td>
+	</tr>
+	<tr>
+		<td><code>jr Z,OFFSET</code></td>
+		<td>
+			<i>if</i> <code>Z</code>:<br>
+				&emsp;<code>pc<sub>i</sub> + 2 + OFFSET</code>
+		</td>
+	</tr>
+	<tr>
+		<td><code>djnz OFFSET</code></td>
+		<td>
+			<i>if</i> <code>b<sub>o</sub></code>:<br>
+				&emsp;<code>pc<sub>i</sub> + 2 + OFFSET</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
+			<code>ret</code><br>
+			<code>reti</code><br>
+			<code>retn</code>
+		</td>
+		<td><code>(sp<sub>i</sub>)</code></td>
+	</tr>
+	<tr>
+		<td><code>ret Z</code></td>
+		<td>
+			<i>if</i> <code>Z</code>:<br>
+				&emsp;<code>(sp<sub>i</sub>)</code>
+		</td>
+	</tr>
+	<tr>
+			<td><code>rst N</code></td>
+			<td><code>pc<sub>o</sub></code></td>
+	</tr>
+	<tr>
+		<td><code>in a,(BYTE)</code></td>
+		<td><code>((a << 8) | BYTE) + 1</code></td>
+	</tr>
+	<tr>
+		<td>
+			<code>in J,(c)</code><br>
+			<code>in (c)</code><br>
+			<code>out (c),J</code><br>
+			<code>out (c),0</code>
+		</td>
+		<td><code>bc + 1</code></td>
+	</tr>
+	<tr>
+		<td>
+			<code>ini</code><br>
+			<code>inir</code>
+		</td>
+		<td><code>bc<sub>i</sub> + 1</code></td>
+	</tr>
+	<tr>
+		<td>
+			<code>ind</code><br>
+			<code>indr</code>
+		</td>
+		<td><code>bc<sub>i</sub> - 1</code></td>
+	</tr>
+	<tr>
+		<td><code>out (BYTE),a</code></td>
+		<td><code>a | ((BYTE + 1) & FFh)</code></td>
+	</tr>
+	<tr>
+		<td>
+			<code>outi</code><br>
+			<code>otir</code>
+		</td>
+		<td><code>bc<sub>o</sub> + 1</code></td>
+	</tr>
+	<tr>
+		<td>
+			<code>outd</code><br>
+			<code>otdr</code>
+		</td>
+		<td><code>bc<sub>o</sub> - 1</code></td>
 	</tr>
 </table>
