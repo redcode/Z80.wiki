@@ -7,14 +7,14 @@
 		<td>
 			<a href="Instruction-set#ld-jxyoffset"><code>ld J,(XY+OFFSET)</code></a><br>
 			<a href="Instruction-set#ld-xyoffsetk"><code>ld (XY+OFFSET),K</code></a><br>
-			<a href="Instruction-set#"><code>ld (XY+OFFSET),BYTE</code></a><br>
-			<a href="Instruction-set#"><code>U [a,](XY+OFFSET)</code></a><br>
-			<a href="Instruction-set#"><code>V (XY+OFFSET)</code></a><br>
-			<a href="Instruction-set#"><code>G (XY+OFFSET)</code></a><br>
-			<a href="Instruction-set#"><code>G (XY+OFFSET),K</code></a><br>
-			<a href="Instruction-set#"><code>bit N,(XY+OFFSET)</code></a><br>
-			<a href="Instruction-set#"><code>M N,(XY+OFFSET)</code></a><br>
-			<a href="Instruction-set#"><code>M N,(XY+OFFSET),K</code></a>
+			<a href="Instruction-set#ld-xyoffsetbyte"><code>ld (XY+OFFSET),BYTE</code></a><br>
+			<a href="Instruction-set#u-axyoffset"><code>U [a,](XY+OFFSET)</code></a><br>
+			<a href="Instruction-set#v-xyoffset"><code>V (XY+OFFSET)</code></a><br>
+			<a href="Instruction-set#g-xyoffset"><code>G (XY+OFFSET)</code></a><br>
+			<a href="Instruction-set#g-xyoffsetk"><code>G (XY+OFFSET),K</code></a><br>
+			<a href="Instruction-set#bit-nxyoffset"><code>bit N,(XY+OFFSET)</code></a><br>
+			<a href="Instruction-set#m-nxyoffset"><code>M N,(XY+OFFSET)</code></a><br>
+			<a href="Instruction-set#m-nxyoffsetk"><code>M N,(XY+OFFSET),K</code></a>
 		</td>
 		<td><code>XY + OFFSET</code></td>
 	</tr>
