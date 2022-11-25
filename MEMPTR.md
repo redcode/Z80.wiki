@@ -211,9 +211,10 @@
 ## Reading MEMPTR
 
 ```asm
+;
 ;WZRD is 'slow' WZ read routine
 ;put instruction to be tested at WZRD0
-
+;
 WZRD:
 	DI
 WZRD0:
@@ -269,6 +270,7 @@ WZRD3:
 ```
 
 ```asm
+;
 ;WZRDF is 'fast' WZ read routine
 ;put instruction to be tested at WZRDF0
 ;
