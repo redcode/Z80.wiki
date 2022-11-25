@@ -98,45 +98,45 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="Instruction-set#"><code>add hl,SS</code></a><br>
-			<a href="Instruction-set#"><code>adc hl,SS</code></a><br>
-			<a href="Instruction-set#"><code>sbc hl,SS</code></a>
+			<a href="Instruction-set#add-hlss"><code>add hl,SS</code></a><br>
+			<a href="Instruction-set#adc-hlss"><code>adc hl,SS</code></a><br>
+			<a href="Instruction-set#sbc-hlss"><code>sbc hl,SS</code></a>
 		</td>
 		<td><code>hl<sub>i</sub> + 1</code></td>
 	</tr>
 	<tr>
-		<td><a href="Instruction-set#"><code>add XY,WW</code></a></td>
+		<td><a href="Instruction-set#add-xyww"><code>add XY,WW</code></a></td>
 		<td><code>XY<sub>i</sub> + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href="Instruction-set#"><code>rld</code></a><br>
-			<a href="Instruction-set#"><code>rrd</code></a>
+			<a href="Instruction-set#rld"><code>rld</code></a><br>
+			<a href="Instruction-set#rrd"><code>rrd</code></a>
 		</td>
 		<td><code>hl + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href="Instruction-set#"><code>jp WORD</code></a><br>
-			<a href="Instruction-set#"><code>jp Z,WORD</code></a><br>
-			<a href="Instruction-set#"><code>call WORD</code></a><br>
-			<a href="Instruction-set#"><code>call Z,WORD</code></a>
+			<a href="Instruction-set#jp-word"><code>jp WORD</code></a><br>
+			<a href="Instruction-set#jp-zword"><code>jp Z,WORD</code></a><br>
+			<a href="Instruction-set#call-word"><code>call WORD</code></a><br>
+			<a href="Instruction-set#call-zword"><code>call Z,WORD</code></a>
 		</td>
 		<td><code>WORD</code></td>
 	</tr>
 	<tr>
-		<td><a href="Instruction-set#"><code>jr OFFSET</code></a></td>
+		<td><a href="Instruction-set#jr-offset"><code>jr OFFSET</code></a></td>
 		<td><code>pc<sub>i</sub> + 2 + OFFSET</code></td>
 	</tr>
 	<tr>
-		<td><a href="Instruction-set#"><code>jr Z,OFFSET</code></a></td>
+		<td><a href="Instruction-set#jr-zoffset"><code>jr Z,OFFSET</code></a></td>
 		<td>
 			<i>if</i> <code>Z</code>:<br>
 				&emsp;<code>pc<sub>i</sub> + 2 + OFFSET</code>
 		</td>
 	</tr>
 	<tr>
-		<td><a href="Instruction-set#"><code>djnz OFFSET</code></a></td>
+		<td><a href="Instruction-set#djnz-offset"><code>djnz OFFSET</code></a></td>
 		<td>
 			<i>if</i> <code>b<sub>o</sub></code>:<br>
 				&emsp;<code>pc<sub>i</sub> + 2 + OFFSET</code>
@@ -144,65 +144,65 @@
 	</tr>
 	<tr>
 		<td>
-			<a href="Instruction-set#"><code>ret</code></a><br>
-			<a href="Instruction-set#"><code>reti</code></a><br>
-			<a href="Instruction-set#"><code>retn</code>
+			<a href="Instruction-set#ret"><code>ret</code></a><br>
+			<a href="Instruction-set#reti-and-retn"><code>reti</code></a><br>
+			<a href="Instruction-set#reti-and-retn"><code>retn</code>
 		</td>
 		<td><code>(sp<sub>i</sub>)</code></td>
 	</tr>
 	<tr>
-		<td><a href="Instruction-set#"><code>ret Z</code></a></td>
+		<td><a href="Instruction-set#ret-z"><code>ret Z</code></a></td>
 		<td>
 			<i>if</i> <code>Z</code>:<br>
 				&emsp;<code>(sp<sub>i</sub>)</code>
 		</td>
 	</tr>
 	<tr>
-			<td><a href="Instruction-set#"><code>rst N</code></a></td>
+			<td><a href="Instruction-set#rst-n"><code>rst N</code></a></td>
 			<td><code>pc<sub>o</sub></code></td>
 	</tr>
 	<tr>
-		<td><a href="Instruction-set#"><code>in a,(BYTE)</code></a></td>
+		<td><a href="Instruction-set#in-abyte"><code>in a,(BYTE)</code></a></td>
 		<td><code>((a << 8) | BYTE) + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href="Instruction-set#"><code>in J,(c)</code></a><br>
-			<a href="Instruction-set#"><code>in (c)</code></a><br>
-			<a href="Instruction-set#"><code>out (c),J</code></a><br>
-			<a href="Instruction-set#"><code>out (c),0</code></a>
+			<a href="Instruction-set#in-jc"><code>in J,(c)</code></a><br>
+			<a href="Instruction-set#in-c"><code>in (c)</code></a><br>
+			<a href="Instruction-set#out-cj"><code>out (c),J</code></a><br>
+			<a href="Instruction-set#out-c0"><code>out (c),0</code></a>
 		</td>
 		<td><code>bc + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href="Instruction-set#"><code>ini</code></a><br>
-			<a href="Instruction-set#"><code>inir</code></a>
+			<a href="Instruction-set#ini"><code>ini</code></a><br>
+			<a href="Instruction-set#inir"><code>inir</code></a>
 		</td>
 		<td><code>bc<sub>i</sub> + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href="Instruction-set#"><code>ind</code></a><br>
-			<a href="Instruction-set#"><code>indr</code></a>
+			<a href="Instruction-set#ind"><code>ind</code></a><br>
+			<a href="Instruction-set#indr"><code>indr</code></a>
 		</td>
 		<td><code>bc<sub>i</sub> - 1</code></td>
 	</tr>
 	<tr>
-		<td><a href="Instruction-set#"><code>out (BYTE),a</code></a></td>
+		<td><a href="Instruction-set#out-bytea"><code>out (BYTE),a</code></a></td>
 		<td><code>a | ((BYTE + 1) & FFh)</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href="Instruction-set#"><code>outi</code></a><br>
-			<a href="Instruction-set#"><code>otir</code></a>
+			<a href="Instruction-set#outi"><code>outi</code></a><br>
+			<a href="Instruction-set#otir"><code>otir</code></a>
 		</td>
 		<td><code>bc<sub>o</sub> + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href="Instruction-set#"><code>outd</code></a><br>
-			<a href="Instruction-set#"><code>otdr</code></a>
+			<a href="Instruction-set#outd"><code>outd</code></a><br>
+			<a href="Instruction-set#otdr"><code>otdr</code></a>
 		</td>
 		<td><code>bc<sub>o</sub> - 1</code></td>
 	</tr>
