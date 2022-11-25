@@ -8,8 +8,8 @@
 
 ## I/O write
 
+## Internal operation
+
 ## Maskable interrupt acknowledge
 
 ## Non-maskable interrupt acknowledge
-
-## Internal operation
