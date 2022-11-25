@@ -21,7 +21,7 @@
 ### `ld i,a`
 ### `ld r,a`
 
-## 16-Bit load group
+## 16-bit load group
 
 ### `ld SS,WORD`
 ### `ld XY,WORD`
