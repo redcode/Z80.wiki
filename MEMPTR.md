@@ -68,7 +68,7 @@
 		<td>
 			<i>if</i> <code>(bc<sub>o</sub>)</code>:<br>
 				&emsp;<code>pc<sub>i</sub> + 1</code>
-		<td>
+		</td>
 	</tr>
 	<tr>
 		<td><code>cpi</code></td>
@@ -95,5 +95,9 @@
 			<i>else</i>:<br>
 				&emsp;<code>memptr - 1</code>
 		</td>
+	</tr>
+	<tr>
+	</tr>
+	<tr>
 	</tr>
 </table>
