@@ -40,6 +40,20 @@
 
 ## Exchange, block transfer and search groups
 
+### `ex de,hl`
+### `ex af,af'`
+### `exx`
+### `ex (sp),hl`
+### `ex (sp),XY`
+### `ldi`
+### `ldir`
+### `ldd`
+### `lddr`
+### `cpi`
+### `cpir`
+### `cpd`
+### `cpdr`
+
 ## 8-Bit arithmetic and logical group
 
 ## General-purpose arithmetic and CPU control groups
