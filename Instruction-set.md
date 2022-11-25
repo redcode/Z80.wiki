@@ -23,6 +23,21 @@
 
 ## 16-Bit load group
 
+### `ld SS,WORD`
+### `ld XY,WORD`
+### `ld hl,(WORD)`
+### `ld SS,(WORD)`
+### `ld XY,(WORD)`
+### `ld (WORD),hl`
+### `ld (WORD),SS`
+### `ld (WORD),XY`
+### `ld sp,hl`
+### `ld sp,XY`
+### `push TT`
+### `push XY`
+### `pop TT`
+### `pop XY`
+
 ## Exchange, block transfer and search groups
 
 ## 8-Bit arithmetic and logical group
