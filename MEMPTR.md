@@ -9,20 +9,20 @@
 | `ld (WORD),a` | `(a << 8) \| (WORD & FFh)` |
 | `ld hl,(WORD)`<br>`ld SS,(WORD)`<br>`ld XY,(WORD)`<br>`ld (WORD),hl`<br>`ld (WORD),SS`<br>`ld (WORD),XY` | `WORD + 1` |
 | `ex (sp),hl`<br>`ex (sp),XY` | <code>(sp)<sub>i</sub></code> |
-| `ldir`<br>`lddr` | if <code>(bc<sub>o</sub>)</code>:<br>&emsp;<code>pc<sub>i</sub> + 1</code> |
+| `ldir`<br>`lddr` | _if_ <code>(bc<sub>o</sub>)</code>:<br>&emsp;<code>pc<sub>i</sub> + 1</code> |
 | `cpi` | `memptr + 1` |
-| `cpir` | if <code>bc<sub>o</sub></code> and <code>a != (hl<sub>i</sub>)</code>:<br>&emsp;<code>pc<sub>i</sub> + 1</code><br>else:<br>&emsp;`memptr + 1`|
+| `cpir` | _if_ <code>bc<sub>o</sub></code> ∧ <code>a != (hl<sub>i</sub>)</code>:<br>&emsp;<code>pc<sub>i</sub> + 1</code><br>_else_:<br>&emsp;`memptr + 1`|
 | `cpd` | `memptr - 1` |
-| `cpdr` |  if <code>bc<sub>o</sub></code> and <code>a != (hl<sub>i</sub>)</code>:<br>&emsp;<code>pc<sub>i</sub> + 1</code><br>else:<br>&emsp;`memptr - 1`|
+| `cpdr` |  _if_ <code>bc<sub>o</sub></code> ∧ <code>a != (hl<sub>i</sub>)</code>:<br>&emsp;<code>pc<sub>i</sub> + 1</code><br>_else_:<br>&emsp;`memptr - 1`|
 | `add hl,SS`<br>`adc hl,SS`<br>`sbc hl,SS` | <code>hl<sub>i</sub> + 1</code> |
 | `add XY,WW` | <code>XY<sub>i</sub> + 1</code> |
 | `rld`<br>`rrd` | `hl + 1` |
 | `jp WORD`<br>`jp Z,WORD`<br>`call WORD`<br>`call Z,WORD` | `WORD` |
 | `jr OFFSET` | <code>pc<sub>i</sub> + 2 + OFFSET</code> |
-| `jr Z,OFFSET` | if `Z`:<br>&emsp;<code>pc<sub>i</sub> + 2 + OFFSET</code> |
-| `djnz OFFSET` | if <code>b<sub>o</sub></code>:<br>&emsp;<code>pc<sub>i</sub> + 2 + OFFSET</code> |
+| `jr Z,OFFSET` | _if_ `Z`:<br>&emsp;<code>pc<sub>i</sub> + 2 + OFFSET</code> |
+| `djnz OFFSET` | _if_ <code>b<sub>o</sub></code>:<br>&emsp;<code>pc<sub>i</sub> + 2 + OFFSET</code> |
 | `ret`<br>`reti`<br>`retn` | <code>(sp<sub>i</sub>)</code> |
-| `ret Z` | if `Z`:<br>&emsp;<code>(sp<sub>i</sub>)</code> |
+| `ret Z` | _if_ `Z`:<br>&emsp;<code>(sp<sub>i</sub>)</code> |
 | `rst N` | <code>pc<sub>o</sub></code> |
 | `in a,(BYTE)` | `((a << 8) \| BYTE) + 1` |
 
