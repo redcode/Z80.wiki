@@ -25,5 +25,12 @@
 | `ret Z` | _if_ `Z`:<br>&emsp;<code>(sp<sub>i</sub>)</code> |
 | `rst N` | <code>pc<sub>o</sub></code> |
 | `in a,(BYTE)` | `((a << 8) \| BYTE) + 1` |
+| `in J,(c)`<br>`in (c)`<br>`out (c),J`<br>`out (c),0` | `bc + 1` |
+| `ini`<br>`inir` | <code>bc<sub>i</sub> + 1</code> |
+| `ind`<br>`indr` | <code>bc<sub>i</sub> - 1</code> |
+| `out (BYTE),a` | `a \| ((BYTE + 1) & FFh)` |
+| `outi`<br>`otir` | <code>bc<sub>o</sub> + 1</code> |
+| `outd`<br>`otdr` | <code>bc<sub>o</sub> - 1</code> |
+
 
 
