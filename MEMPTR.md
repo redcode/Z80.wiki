@@ -23,47 +23,47 @@
 		<td><code>bc + 1</code></td>
 	</tr>
 	<tr>
-		<td><a href=""><code>ld a,(de)</code></a></td>
+		<td><a href="Instruction-set#ld-ade"><code>ld a,(de)</code></a></td>
 		<td><code>de + 1</code></td>
 	</tr>
 	<tr>
-		<td><a href=""><code>ld a,(WORD)</code></a></td>
+		<td><a href="Instruction-set#ld-aword"><code>ld a,(WORD)</code></a></td>
 		<td><code>WORD + 1</code></td>
 	</tr>
 	<tr>
-		<td><a href=""><code>ld (bc),a</code></a></td>
+		<td><a href="Instruction-set#ld-bca"><code>ld (bc),a</code></a></td>
 		<td><code>(a << 8) | (c + 1)</code></td>
 	</tr>
 	<tr>
-		<td><a href=""><code>ld (de),a</code></a></td>
+		<td><a href="Instruction-set#ld-dea"><code>ld (de),a</code></a></td>
 		<td><code>(a << 8) | (e + 1)</code></td>
 	</tr>
 	<tr>
-		<td><a href=""><code>ld (WORD),a</code></a></td>
+		<td><a href="Instruction-set#ld-worda"><code>ld (WORD),a</code></a></td>
 		<td><code>(a << 8) | ((WORD + 1) & FFh)</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href=""><code>ld hl,(WORD)</code></a><br>
-			<a href=""><code>ld SS,(WORD)</code></a><br>
-			<a href=""><code>ld XY,(WORD)</code></a><br>
-			<a href=""><code>ld (WORD),hl</code></a><br>
-			<a href=""><code>ld (WORD),SS</code></a><br>
-			<a href=""><code>ld (WORD),XY</code></a>
+			<a href="Instruction-set#ld-hlword"><code>ld hl,(WORD)</code></a><br>
+			<a href="Instruction-set#ld-ssword-1"><code>ld SS,(WORD)</code></a><br>
+			<a href="Instruction-set#ld-xyword-1"><code>ld XY,(WORD)</code></a><br>
+			<a href="Instruction-set#ld-wordhl"><code>ld (WORD),hl</code></a><br>
+			<a href="Instruction-set#ld-wordss"><code>ld (WORD),SS</code></a><br>
+			<a href="Instruction-set#ld-wordxy"><code>ld (WORD),XY</code></a>
 		</td>
 		<td><code>WORD + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href=""><code>ex (sp),hl</code></a><br>
-			<a href=""><code>ex (sp),XY</code></a>
+			<a href="Instruction-set#ex-sphl"><code>ex (sp),hl</code></a><br>
+			<a href="Instruction-set#ex-spxy"><code>ex (sp),XY</code></a>
 		</td>
 		<td><code>(sp)<sub>i</sub></code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href=""><code>ldir</code></a><br>
-			<a href=""><code>lddr</code></a>
+			<a href="Instruction-set#ldir"><code>ldir</code></a><br>
+			<a href="Instruction-set#lddr"><code>lddr</code></a>
 		</td>
 		<td>
 			<i>if</i> <code>(bc<sub>o</sub>)</code>:<br>
@@ -71,11 +71,11 @@
 		</td>
 	</tr>
 	<tr>
-		<td><a href=""><code>cpi</code></a></td>
+		<td><a href="Instruction-set#cpi"><code>cpi</code></a></td>
 		<td><code>memptr + 1</code></td>
 	</tr>
 	<tr>
-		<td><a href=""><code>cpir</code></a></td>
+		<td><a href="Instruction-set#cpir"><code>cpir</code></a></td>
 		<td>
 			<i>if</i> <code>bc<sub>o</sub></code> ∧ <code>a != (hl<sub>i</sub>)</code>:<br>
 				&emsp;<code>pc<sub>i</sub> + 1</code><br>
@@ -84,11 +84,11 @@
 		</td>
 	</tr>
 	<tr>
-		<td><a href=""><code>cpd</code></a></td>
+		<td><a href="Instruction-set#cpd"><code>cpd</code></a></td>
 		<td><code>memptr - 1</code></td>
 	</tr>
 	<tr>
-		<td><a href=""><code>cpdr</code></a></td>
+		<td><a href="Instruction-set#cpdr"><code>cpdr</code></a></td>
 		<td>
 			<i>if</i> <code>bc<sub>o</sub></code> ∧ <code>a != (hl<sub>i</sub>)</code>:<br>
 				&emsp;<code>pc<sub>i</sub> + 1</code><br>
@@ -98,45 +98,45 @@
 	</tr>
 	<tr>
 		<td>
-			<a href=""><code>add hl,SS</code></a><br>
-			<a href=""><code>adc hl,SS</code></a><br>
-			<a href=""><code>sbc hl,SS</code></a>
+			<a href="Instruction-set#"><code>add hl,SS</code></a><br>
+			<a href="Instruction-set#"><code>adc hl,SS</code></a><br>
+			<a href="Instruction-set#"><code>sbc hl,SS</code></a>
 		</td>
 		<td><code>hl<sub>i</sub> + 1</code></td>
 	</tr>
 	<tr>
-		<td><a href=""><code>add XY,WW</code></a></td>
+		<td><a href="Instruction-set#"><code>add XY,WW</code></a></td>
 		<td><code>XY<sub>i</sub> + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href=""><code>rld</code></a><br>
-			<a href=""><code>rrd</code></a>
+			<a href="Instruction-set#"><code>rld</code></a><br>
+			<a href="Instruction-set#"><code>rrd</code></a>
 		</td>
 		<td><code>hl + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href=""><code>jp WORD</code></a><br>
-			<a href=""><code>jp Z,WORD</code></a><br>
-			<a href=""><code>call WORD</code></a><br>
-			<a href=""><code>call Z,WORD</code></a>
+			<a href="Instruction-set#"><code>jp WORD</code></a><br>
+			<a href="Instruction-set#"><code>jp Z,WORD</code></a><br>
+			<a href="Instruction-set#"><code>call WORD</code></a><br>
+			<a href="Instruction-set#"><code>call Z,WORD</code></a>
 		</td>
 		<td><code>WORD</code></td>
 	</tr>
 	<tr>
-		<td><a href=""><code>jr OFFSET</code></a></td>
+		<td><a href="Instruction-set#"><code>jr OFFSET</code></a></td>
 		<td><code>pc<sub>i</sub> + 2 + OFFSET</code></td>
 	</tr>
 	<tr>
-		<td><a href=""><code>jr Z,OFFSET</code></a></td>
+		<td><a href="Instruction-set#"><code>jr Z,OFFSET</code></a></td>
 		<td>
 			<i>if</i> <code>Z</code>:<br>
 				&emsp;<code>pc<sub>i</sub> + 2 + OFFSET</code>
 		</td>
 	</tr>
 	<tr>
-		<td><a href=""><code>djnz OFFSET</code></a></td>
+		<td><a href="Instruction-set#"><code>djnz OFFSET</code></a></td>
 		<td>
 			<i>if</i> <code>b<sub>o</sub></code>:<br>
 				&emsp;<code>pc<sub>i</sub> + 2 + OFFSET</code>
@@ -144,65 +144,65 @@
 	</tr>
 	<tr>
 		<td>
-			<a href=""><code>ret</code></a><br>
-			<a href=""><code>reti</code></a><br>
-			<a href=""><code>retn</code>
+			<a href="Instruction-set#"><code>ret</code></a><br>
+			<a href="Instruction-set#"><code>reti</code></a><br>
+			<a href="Instruction-set#"><code>retn</code>
 		</td>
 		<td><code>(sp<sub>i</sub>)</code></td>
 	</tr>
 	<tr>
-		<td><a href=""><code>ret Z</code></a></td>
+		<td><a href="Instruction-set#"><code>ret Z</code></a></td>
 		<td>
 			<i>if</i> <code>Z</code>:<br>
 				&emsp;<code>(sp<sub>i</sub>)</code>
 		</td>
 	</tr>
 	<tr>
-			<td><a href=""><code>rst N</code></a></td>
+			<td><a href="Instruction-set#"><code>rst N</code></a></td>
 			<td><code>pc<sub>o</sub></code></td>
 	</tr>
 	<tr>
-		<td><a href=""><code>in a,(BYTE)</code></a></td>
+		<td><a href="Instruction-set#"><code>in a,(BYTE)</code></a></td>
 		<td><code>((a << 8) | BYTE) + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href=""><code>in J,(c)</code></a><br>
-			<a href=""><code>in (c)</code></a><br>
-			<a href=""><code>out (c),J</code></a><br>
-			<a href=""><code>out (c),0</code></a>
+			<a href="Instruction-set#"><code>in J,(c)</code></a><br>
+			<a href="Instruction-set#"><code>in (c)</code></a><br>
+			<a href="Instruction-set#"><code>out (c),J</code></a><br>
+			<a href="Instruction-set#"><code>out (c),0</code></a>
 		</td>
 		<td><code>bc + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href=""><code>ini</code></a><br>
-			<a href=""><code>inir</code></a>
+			<a href="Instruction-set#"><code>ini</code></a><br>
+			<a href="Instruction-set#"><code>inir</code></a>
 		</td>
 		<td><code>bc<sub>i</sub> + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href=""><code>ind</code></a><br>
-			<a href=""><code>indr</code></a>
+			<a href="Instruction-set#"><code>ind</code></a><br>
+			<a href="Instruction-set#"><code>indr</code></a>
 		</td>
 		<td><code>bc<sub>i</sub> - 1</code></td>
 	</tr>
 	<tr>
-		<td><a href=""><code>out (BYTE),a</code></a></td>
+		<td><a href="Instruction-set#"><code>out (BYTE),a</code></a></td>
 		<td><code>a | ((BYTE + 1) & FFh)</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href=""><code>outi</code></a><br>
-			<a href=""><code>otir</code></a>
+			<a href="Instruction-set#"><code>outi</code></a><br>
+			<a href="Instruction-set#"><code>otir</code></a>
 		</td>
 		<td><code>bc<sub>o</sub> + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<a href=""><code>outd</code></a><br>
-			<a href=""><code>otdr</code></a>
+			<a href="Instruction-set#"><code>outd</code></a><br>
+			<a href="Instruction-set#"><code>otdr</code></a>
 		</td>
 		<td><code>bc<sub>o</sub> - 1</code></td>
 	</tr>
