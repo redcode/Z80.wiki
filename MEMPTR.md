@@ -19,51 +19,51 @@
 		<td><code>XY + OFFSET</code></td>
 	</tr>
 	<tr>
-		<td><code>ld a,(bc)</code></td>
+		<td><a href="Instruction-set#ld-abc"><code>ld a,(bc)</code></a></td>
 		<td><code>bc + 1</code></td>
 	</tr>
 	<tr>
-		<td><code>ld a,(de)</code></td>
+		<td><a href=""><code>ld a,(de)</code></a></td>
 		<td><code>de + 1</code></td>
 	</tr>
 	<tr>
-		<td><code>ld a,(WORD)</code></td>
+		<td><a href=""><code>ld a,(WORD)</code></a></td>
 		<td><code>WORD + 1</code></td>
 	</tr>
 	<tr>
-		<td><code>ld (bc),a</code></td>
+		<td><a href=""><code>ld (bc),a</code></a></td>
 		<td><code>(a << 8) | (c + 1)</code></td>
 	</tr>
 	<tr>
-		<td><code>ld (de),a</code></td>
+		<td><a href=""><code>ld (de),a</code></a></td>
 		<td><code>(a << 8) | (e + 1)</code></td>
 	</tr>
 	<tr>
-		<td><code>ld (WORD),a</code></td>
+		<td><a href=""><code>ld (WORD),a</code></a></td>
 		<td><code>(a << 8) | ((WORD + 1) & FFh)</code></td>
 	</tr>
 	<tr>
 		<td>
-			<code>ld hl,(WORD)</code><br>
-			<code>ld SS,(WORD)</code><br>
-			<code>ld XY,(WORD)</code><br>
-			<code>ld (WORD),hl</code><br>
-			<code>ld (WORD),SS</code><br>
-			<code>ld (WORD),XY</code>
+			<a href=""><code>ld hl,(WORD)</code></a><br>
+			<a href=""><code>ld SS,(WORD)</code></a><br>
+			<a href=""><code>ld XY,(WORD)</code></a><br>
+			<a href=""><code>ld (WORD),hl</code></a><br>
+			<a href=""><code>ld (WORD),SS</code></a><br>
+			<a href=""><code>ld (WORD),XY</code></a>
 		</td>
 		<td><code>WORD + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<code>ex (sp),hl</code><br>
-			<code>ex (sp),XY</code>
+			<a href=""><code>ex (sp),hl</code></a><br>
+			<a href=""><code>ex (sp),XY</code></a>
 		</td>
 		<td><code>(sp)<sub>i</sub></code></td>
 	</tr>
 	<tr>
 		<td>
-			<code>ldir</code><br>
-			<code>lddr</code>
+			<a href=""><code>ldir</code></a><br>
+			<a href=""><code>lddr</code></a>
 		</td>
 		<td>
 			<i>if</i> <code>(bc<sub>o</sub>)</code>:<br>
@@ -71,11 +71,11 @@
 		</td>
 	</tr>
 	<tr>
-		<td><code>cpi</code></td>
+		<td><a href=""><code>cpi</code></a></td>
 		<td><code>memptr + 1</code></td>
 	</tr>
 	<tr>
-		<td><code>cpir</code></td>
+		<td><a href=""><code>cpir</code></a></td>
 		<td>
 			<i>if</i> <code>bc<sub>o</sub></code> ∧ <code>a != (hl<sub>i</sub>)</code>:<br>
 				&emsp;<code>pc<sub>i</sub> + 1</code><br>
@@ -84,11 +84,11 @@
 		</td>
 	</tr>
 	<tr>
-		<td><code>cpd</code></td>
+		<td><a href=""><code>cpd</code></a></td>
 		<td><code>memptr - 1</code></td>
 	</tr>
 	<tr>
-		<td><code>cpdr</code></td>
+		<td><a href=""><code>cpdr</code></a></td>
 		<td>
 			<i>if</i> <code>bc<sub>o</sub></code> ∧ <code>a != (hl<sub>i</sub>)</code>:<br>
 				&emsp;<code>pc<sub>i</sub> + 1</code><br>
@@ -98,45 +98,45 @@
 	</tr>
 	<tr>
 		<td>
-			<code>add hl,SS</code><br>
-			<code>adc hl,SS</code><br>
-			<code>sbc hl,SS</code>
+			<a href=""><code>add hl,SS</code></a><br>
+			<a href=""><code>adc hl,SS</code></a><br>
+			<a href=""><code>sbc hl,SS</code></a>
 		</td>
 		<td><code>hl<sub>i</sub> + 1</code></td>
 	</tr>
 	<tr>
-		<td><code>add XY,WW</code></td>
+		<td><a href=""><code>add XY,WW</code></a></td>
 		<td><code>XY<sub>i</sub> + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<code>rld</code><br>
-			<code>rrd</code>
+			<a href=""><code>rld</code></a><br>
+			<a href=""><code>rrd</code></a>
 		</td>
 		<td><code>hl + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<code>jp WORD</code><br>
-			<code>jp Z,WORD</code><br>
-			<code>call WORD</code><br>
-			<code>call Z,WORD</code>
+			<a href=""><code>jp WORD</code></a><br>
+			<a href=""><code>jp Z,WORD</code></a><br>
+			<a href=""><code>call WORD</code></a><br>
+			<a href=""><code>call Z,WORD</code></a>
 		</td>
 		<td><code>WORD</code></td>
 	</tr>
 	<tr>
-		<td><code>jr OFFSET</code></td>
+		<td><a href=""><code>jr OFFSET</code></a></td>
 		<td><code>pc<sub>i</sub> + 2 + OFFSET</code></td>
 	</tr>
 	<tr>
-		<td><code>jr Z,OFFSET</code></td>
+		<td><a href=""><code>jr Z,OFFSET</code></a></td>
 		<td>
 			<i>if</i> <code>Z</code>:<br>
 				&emsp;<code>pc<sub>i</sub> + 2 + OFFSET</code>
 		</td>
 	</tr>
 	<tr>
-		<td><code>djnz OFFSET</code></td>
+		<td><a href=""><code>djnz OFFSET</code></a></td>
 		<td>
 			<i>if</i> <code>b<sub>o</sub></code>:<br>
 				&emsp;<code>pc<sub>i</sub> + 2 + OFFSET</code>
@@ -144,65 +144,65 @@
 	</tr>
 	<tr>
 		<td>
-			<code>ret</code><br>
-			<code>reti</code><br>
-			<code>retn</code>
+			<a href=""><code>ret</code></a><br>
+			<a href=""><code>reti</code></a><br>
+			<a href=""><code>retn</code>
 		</td>
 		<td><code>(sp<sub>i</sub>)</code></td>
 	</tr>
 	<tr>
-		<td><code>ret Z</code></td>
+		<td><a href=""><code>ret Z</code></a></td>
 		<td>
 			<i>if</i> <code>Z</code>:<br>
 				&emsp;<code>(sp<sub>i</sub>)</code>
 		</td>
 	</tr>
 	<tr>
-			<td><code>rst N</code></td>
+			<td><a href=""><code>rst N</code></a></td>
 			<td><code>pc<sub>o</sub></code></td>
 	</tr>
 	<tr>
-		<td><code>in a,(BYTE)</code></td>
+		<td><a href=""><code>in a,(BYTE)</code></a></td>
 		<td><code>((a << 8) | BYTE) + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<code>in J,(c)</code><br>
-			<code>in (c)</code><br>
-			<code>out (c),J</code><br>
-			<code>out (c),0</code>
+			<a href=""><code>in J,(c)</code></a><br>
+			<a href=""><code>in (c)</code></a><br>
+			<a href=""><code>out (c),J</code></a><br>
+			<a href=""><code>out (c),0</code></a>
 		</td>
 		<td><code>bc + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<code>ini</code><br>
-			<code>inir</code>
+			<a href=""><code>ini</code></a><br>
+			<a href=""><code>inir</code></a>
 		</td>
 		<td><code>bc<sub>i</sub> + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<code>ind</code><br>
-			<code>indr</code>
+			<a href=""><code>ind</code></a><br>
+			<a href=""><code>indr</code></a>
 		</td>
 		<td><code>bc<sub>i</sub> - 1</code></td>
 	</tr>
 	<tr>
-		<td><code>out (BYTE),a</code></td>
+		<td><a href=""><code>out (BYTE),a</code></a></td>
 		<td><code>a | ((BYTE + 1) & FFh)</code></td>
 	</tr>
 	<tr>
 		<td>
-			<code>outi</code><br>
-			<code>otir</code>
+			<a href=""><code>outi</code></a><br>
+			<a href=""><code>otir</code></a>
 		</td>
 		<td><code>bc<sub>o</sub> + 1</code></td>
 	</tr>
 	<tr>
 		<td>
-			<code>outd</code><br>
-			<code>otdr</code>
+			<a href=""><code>outd</code></a><br>
+			<a href=""><code>otdr</code></a>
 		</td>
 		<td><code>bc<sub>o</sub> - 1</code></td>
 	</tr>
