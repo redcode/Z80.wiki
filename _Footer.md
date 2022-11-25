@@ -1,2 +1,2 @@
-Copyright © [Manuel Sainz de Baranda y Goñi](https://github.com/redcode), [Tony Brewer](https://github.com/teeeby) and [Peter Helcmanovsky](ped7g).  
+Copyright © [Manuel Sainz de Baranda y Goñi](https://github.com/redcode), [Tony Brewer](https://github.com/teeeby) and [Peter Helcmanovsky](https://github.com/ped7g).  
 Published under the terms of the [GNU Free Documentation License](https://www.gnu.org/licenses/fdl-1.3.html) v1.3.
