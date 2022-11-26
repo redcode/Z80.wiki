@@ -216,7 +216,7 @@
 | `SS`     | 16-bit register: `bc`, `de`, `hl` or `sp`. |
 | `WW`     | 16-bit register: `bc`, `de`, `ix`, `iy` or `sp`. |
 | `XY`     | 16-bit index register: `ix` or `iy`. |
-| `U`      | Arithmetic operation: `add`, `adc`, `sub`, `sbc`, `and`, `xor` `or` or `cp`. |
+| `U`      | Arithmetic/logical operation: `add`, `adc`, `sub`, `sbc`, `and`, `xor` `or` or `cp`. |
 | `V`      | Increment/decrement operation: `inc` or `dec`. |
 | `G`      | Rotation/shift operation: `rlc`, `rrc`, `rl`, `rr`, `sla`, `sra`, `sll` or `srl`. |
 | `M`      | Bit set/reset operation: `res` or `set`. |
