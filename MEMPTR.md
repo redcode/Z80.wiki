@@ -1,3 +1,5 @@
+## MEMPTR or WZ?
+
 ## Instructions affecting MEMPTR
 
 The following table shows the instructions that affect the state of the MEMPTR register and how its value is modified:
