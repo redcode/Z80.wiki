@@ -1,6 +1,6 @@
 ## Instructions affecting MEMPTR
 
-The following table shows the instructions that use the MEMPTR register and how its value is modified:
+The following table shows the instructions that affect the state of the MEMPTR register and how its value is modified:
 
 <table>
 	<tr>
