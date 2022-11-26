@@ -218,8 +218,8 @@
 | `XY`     | 16-bit index register: `ix` or `iy`. |
 | `U`      | Arithmetic operation: `add`, `adc`, `sub`, `sbc`, `and`, `xor` `or` or `cp`. |
 | `V`      | Increment/decrement operation: `inc` or `dec`. |
-| `G`      | Rotation/shift operations: `rlc`, `rrc`, `rl`, `rr`, `sla`, `sra`, `sll` or `srl`. |
-| `M`      | Bit set/reset operations: `res` or `set`. |
+| `G`      | Rotation/shift operation: `rlc`, `rrc`, `rl`, `rr`, `sla`, `sra`, `sll` or `srl`. |
+| `M`      | Bit set/reset operation: `res` or `set`. |
 | `Z`      | Condition: `nz`, `z`, `nc`, `c`, `po`, `pe`, `p` or `m`. |
 | `N`      | Immediate 3-bit unsigned integer (embedded in the opcode). |
 | `BYTE`   | Immediate 8-bit unsigned integer. |
