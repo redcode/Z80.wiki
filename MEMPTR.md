@@ -1,8 +1,10 @@
 ## Instructions affecting MEMPTR
 
+The following table shows the instructions that use the MEMPTR register and how its value is modified:
+
 <table>
 	<tr>
-		<th>Assembly</th>
+		<th>Instruction</th>
 		<th>New MEMPTR value</th>
 	</tr>
 	<tr>
