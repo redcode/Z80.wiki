@@ -5,7 +5,7 @@ The following table shows the instructions that affect the state of the MEMPTR r
 <table>
 	<tr>
 		<th>Instruction</th>
-		<th>New MEMPTR value</th>
+		<th>New value of MEMPTR</th>
 	</tr>
 	<tr>
 		<td>
