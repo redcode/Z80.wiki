@@ -213,7 +213,7 @@
 | Symbol | Meaning |
 | --- | --- |
 | `J/K`    | 8-bit register: `a`, `b`, `c`, `d`, `e`, `h`, `l` or `a`. |
-| `SS`     | 16-bit register: `bc`, `de`, `hl`, `sp`. |
+| `SS`     | 16-bit register: `bc`, `de`, `hl` or `sp`. |
 | `WW`     | 16-bit register: `bc`, `de`, `ix`, `iy` or `sp`. |
 | `XY`     | 16-bit index register: `ix` or `iy`. |
 | `U`      | Arithmetic operation: `add`, `adc`, `sub`, `sbc`, `and`, `xor` `or` or `cp`. |
