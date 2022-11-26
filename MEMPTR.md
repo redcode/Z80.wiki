@@ -399,3 +399,5 @@ WZRDF6:
 	LD L,A			;HL = WZ[13:0]
 	RET
 ```
+
+## Testing MEMPTR
