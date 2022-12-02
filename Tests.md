@@ -1,6 +1,7 @@
 * [[ED777F]]
 * [[FDDD]]
 * [[FDDD2]]
+* [[EI48K]]
 * [[EIHALT]]
 * [[HALT Contention Test]]
 * [[HALT2INT]]
