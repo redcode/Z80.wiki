@@ -1,0 +1,92 @@
+* **Author:** Helcmanovsky, Peter
+* **License:** MIT
+* **Links:** [GitHub](https://github.com/MrKWatkins/ZXSpectrumNextTests)
+
+<table>
+	<tr>
+		<th>Version</th>
+		<th>Release date</th>
+		<th>Links</th>
+		<th>Download</th>
+	<tr>
+	<tr>
+		<td>vX.27K</td>
+		<td>2022-05-17</td>
+		<td>
+			<a href="https://discord.com/channels/654774470652723220/689220116801650811/976000264228175922">Discord post 1</a>,
+			<a href="https://discord.com/channels/654774470652723220/689220116801650811/976007038415036447">Discord post 2</a>
+		</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20vX.27K%20%282022-05-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.sna">SNA</a>,
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20vX.27K%20%282022-05-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">TAP</a>
+			(hosted) |
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/976007038285000714/int_skip.sna">SNA</a>,
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/976000263997509672/int_skip.tap">TAP</a>
+			(Discord post)
+		</td>
+	</tr>
+	<tr>
+		<td>v3.0</td>
+		<td>2022-05-16</td>
+		<td></td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v3.0%20%282022-05-16%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20d2b3b1582165adf5c7d03ca85b6120365cbbc8a8%5D%5Be%5D.tar.xz">TAR.XZ</a> (hosted)</td>
+	</tr>
+	<tr>
+		<td>v2.1</td>
+		<td>2022-02-19</td>
+		<td></td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v2.1%20%282022-02-19%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20b88e2cbf919cfddbaf8bbb7713cf1b86500304e0%5D%5Be%5D.tar.xz">TAR.XZ</a> (hosted)</td>
+	</tr>
+	<tr>
+		<td>v2.0</td>
+		<td>2022-02-19</td>
+		<td></td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v2.0%20%282022-02-19%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20753274d440f0bcdf0fe08c96d2c77b4e4bd7c6ad%5D%5Be%5D.tar.xz">TAR.XZ</a> (hosted)</td>
+	</tr>
+	<tr>
+		<td>v1.0</td>
+		<td>2022-02-17</td>
+		<td></td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v1.0%20%282022-02-17%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%207e97f08090a57d9bc0cccd26bbed32f2ba4b3296%5D%5Be%5D.tar.xz">TAR.XZ</a> (hosted)</td>
+	</tr>
+	<tr>
+		<td>v1.0 (beta)</td>
+		<td>2022-02-17</td>
+		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/943669712414461992">Discord post</a></td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v1.0%20%28beta%29%20%282022-02-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">TAP</a>,
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v1.0%20%28beta%29%20%282022-02-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.asm">ASM</a>
+			(hosted) |
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/943669712024383538/int_skip.tap">TAP</a>,
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/943669712204759070/int_skip.asm">ASM</a>
+			(Discord post)
+		</td>
+	</tr>
+</table>
+
+## Description
+
+Checks if the specific instructions/prefixes inhibit Z80 from accepting interrupt request.
+
+It's running long blocks of the particular instruction or prefix bytes for roughly one second, then displays the amount of interrupt handler entries executed during the blocks (should be roughly 50 for non-inhibiting instruction like `nop`, and near zero for inhibiting instructions).
+
+## Expected results
+
+<table>
+	<tr>
+		<td>vX.27K</td>
+		<td>v3.0</td>
+	</tr>
+	<tr>
+		<td><img src="https://zxe.io/software/ZXSpectrum/images/tests/Z80%20INT%20Skip%20vX.27K%20%282022-05-17%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/software/ZXSpectrum/images/tests/Z80%20INT%20Skip%20v3.0%20%282022-05-16%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+	</tr>
+	<tr>
+		<td>v2.1</td>
+		<td>v2.0</td>
+	</tr>
+	<tr>
+		<td><img src="https://zxe.io/software/ZXSpectrum/images/tests/Z80%20INT%20Skip%20v2.1%20%282022-02-19%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/software/ZXSpectrum/images/tests/Z80%20INT%20Skip%20v2.0%20%282022-02-19%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+	</tr>
+</table>
