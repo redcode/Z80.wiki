@@ -196,7 +196,7 @@ The following table shows the instructions that affect the state of the MEMPTR r
 	</tr>
 	<tr>
 		<td><a href="Instruction-set#out-bytea"><code>out (BYTE),a</code></a></td>
-		<td><code>a | ((BYTE + 1) & FFh)</code></td>
+		<td><code>(a << 8) | ((BYTE + 1) & FFh)</code></td>
 	</tr>
 	<tr>
 		<td>
