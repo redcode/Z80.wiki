@@ -6,6 +6,7 @@
 * [[IFF2 Bug]]
 * [[IN-MEMPTR]]
 * [[Test CCF]]
+* [[Z80 Block Flags Test]]
 * [[Z80 Documented Instruction Set Exerciser for Spectrum]]
 * [[Z80 Full Instruction Set Exerciser for Spectrum]]
 * [[Z80 IM1 vs JR]]
