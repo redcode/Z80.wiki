@@ -5,6 +5,7 @@
 * [[HALT2INT]]
 * [[IFF2 Bug]]
 * [[IN-MEMPTR]]
+* [[SCF Tests]]
 * [[Test CCF]]
 * [[Z80 Block Flags Test]]
 * [[Z80 Documented Instruction Set Exerciser for Spectrum]]
