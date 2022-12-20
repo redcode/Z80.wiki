@@ -1,7 +1,7 @@
 * **Author:** Woodmass, Mark
 * **Release date:** 2021-09-14
 * **Links:** [Discord post](https://discord.com/channels/654774470652723220/689220116801650811/887303592938176532)
-* **Download:** [TAP](https://zxe.io/depot/software/ZX%20Spectrum/HALT%20Contention%20Test%20%282021-09-14%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap) (hosted) | [TAP](https://cdn.discordapp.com/attachments/689220116801650811/887303592652996618/haltcont.tap) (Discord post)
+* **Download:** [tap](https://zxe.io/depot/software/ZX%20Spectrum/HALT%20Contention%20Test%20%282021-09-14%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap) (hosted) | [tap](https://cdn.discordapp.com/attachments/689220116801650811/887303592652996618/haltcont.tap) (Discord post)
 
 ## Description
 
