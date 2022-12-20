@@ -17,11 +17,11 @@
 			<a href="https://discord.com/channels/654774470652723220/689220116801650811/976007038415036447">Discord post 2</a>
 		</td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20vX.27K%20%282022-05-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.sna">SNA</a>,
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20vX.27K%20%282022-05-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">TAP</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20vX.27K%20%282022-05-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.sna">sna</a>,
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20vX.27K%20%282022-05-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
 			(hosted) |
-			<a href="https://cdn.discordapp.com/attachments/689220116801650811/976007038285000714/int_skip.sna">SNA</a>,
-			<a href="https://cdn.discordapp.com/attachments/689220116801650811/976000263997509672/int_skip.tap">TAP</a>
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/976007038285000714/int_skip.sna">sna</a>,
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/976000263997509672/int_skip.tap">tap</a>
 			(Discord post)
 		</td>
 	</tr>
@@ -29,36 +29,36 @@
 		<td>v3.0</td>
 		<td>2022-05-16</td>
 		<td></td>
-		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v3.0%20%282022-05-16%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20d2b3b1582165adf5c7d03ca85b6120365cbbc8a8%5D%5Be%5D.tar.xz">TAR.XZ</a> (hosted)</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v3.0%20%282022-05-16%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20d2b3b1582165adf5c7d03ca85b6120365cbbc8a8%5D%5Be%5D.tar.xz">tar.xz</a> (hosted)</td>
 	</tr>
 	<tr>
 		<td>v2.1</td>
 		<td>2022-02-19</td>
 		<td></td>
-		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v2.1%20%282022-02-19%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20b88e2cbf919cfddbaf8bbb7713cf1b86500304e0%5D%5Be%5D.tar.xz">TAR.XZ</a> (hosted)</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v2.1%20%282022-02-19%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20b88e2cbf919cfddbaf8bbb7713cf1b86500304e0%5D%5Be%5D.tar.xz">tar.xz</a> (hosted)</td>
 	</tr>
 	<tr>
 		<td>v2.0</td>
 		<td>2022-02-19</td>
 		<td></td>
-		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v2.0%20%282022-02-19%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20753274d440f0bcdf0fe08c96d2c77b4e4bd7c6ad%5D%5Be%5D.tar.xz">TAR.XZ</a> (hosted)</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v2.0%20%282022-02-19%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20753274d440f0bcdf0fe08c96d2c77b4e4bd7c6ad%5D%5Be%5D.tar.xz">tar.xz</a> (hosted)</td>
 	</tr>
 	<tr>
 		<td>v1.0</td>
 		<td>2022-02-17</td>
 		<td></td>
-		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v1.0%20%282022-02-17%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%207e97f08090a57d9bc0cccd26bbed32f2ba4b3296%5D%5Be%5D.tar.xz">TAR.XZ</a> (hosted)</td>
+		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v1.0%20%282022-02-17%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%207e97f08090a57d9bc0cccd26bbed32f2ba4b3296%5D%5Be%5D.tar.xz">tar.xz</a> (hosted)</td>
 	</tr>
 	<tr>
 		<td>v1.0 (beta)</td>
 		<td>2022-02-17</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/943669712414461992">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v1.0%20%28beta%29%20%282022-02-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">TAP</a>,
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v1.0%20%28beta%29%20%282022-02-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.asm">ASM</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v1.0%20%28beta%29%20%282022-02-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>,
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v1.0%20%28beta%29%20%282022-02-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.asm">asm</a>
 			(hosted) |
-			<a href="https://cdn.discordapp.com/attachments/689220116801650811/943669712024383538/int_skip.tap">TAP</a>,
-			<a href="https://cdn.discordapp.com/attachments/689220116801650811/943669712204759070/int_skip.asm">ASM</a>
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/943669712024383538/int_skip.tap">tap</a>,
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/943669712204759070/int_skip.asm">asm</a>
 			(Discord post)
 		</td>
 	</tr>
