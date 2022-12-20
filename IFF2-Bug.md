@@ -10,16 +10,16 @@
 		<td>2021-11-26</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/913712318565720074">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/IFF2%20Bug%20%282021-11-26%29%28Woodmass%2C%20Mark%29%5B%21%5D.szx">SZX</a> (hosted) |
-			<a href="https://cdn.discordapp.com/attachments/689220116801650811/913712318368600114/iff2bug.zip">ZIP</a> (Discord post)
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/IFF2%20Bug%20%282021-11-26%29%28Woodmass%2C%20Mark%29%5B%21%5D.szx">szx</a> (hosted) |
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/913712318368600114/iff2bug.zip">zip</a> (Discord post)
 		</td>
 	</tr>
 	<tr>
 		<td>2021-09-19</td>
 		<td><a href="https://discord.com/channels/654774470652723220/654774470652723223/889213941090234438">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/IFF2%20Bug%20%282021-09-19%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap">TAP</a> (hosted) |
-			<a href="https://cdn.discordapp.com/attachments/654774470652723223/889213940565938186/iff2bug.zip">ZIP</a> (Discord post)
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/IFF2%20Bug%20%282021-09-19%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap">tap</a> (hosted) |
+			<a href="https://cdn.discordapp.com/attachments/654774470652723223/889213940565938186/iff2bug.zip">zip</a> (Discord post)
 		</td>
 	</tr>
 	<tr>
@@ -29,8 +29,8 @@
 			<a href="https://discord.com/channels/654774470652723220/689220116801650811/887316429458796574">Discord post 2</a>
 		</td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/IFF2%20Bug%20%282012-08-16%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap">TAP</a> (hosted) |
-			<a href="https://cdn.discordapp.com/attachments/689220116801650811/817115942097518672/iff2bug.tap">ZIP</a> (Discord post)
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/IFF2%20Bug%20%282012-08-16%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap">tap</a> (hosted) |
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/817115942097518672/iff2bug.tap">tap</a> (Discord post)
 		</td>
 	</tr>
 </table>
