@@ -6,9 +6,9 @@
 [Website](https://web.archive.org/web/20120527161449/http://homepage.ntlworld.com:80/mark.woodmass/),
 [Announcement](https://worldofspectrum.org/forums/discussion/20345)
 * **Download:**
-[TAP](https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%5B%21%5D.tap)
+[tap](https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%5B%21%5D.tap)
 (hosted) |
-[TAP](https://web.archive.org/web/20130511214919if_/http://homepage.ntlworld.com/mark.woodmass/z80tests.tap)
+[tap](https://web.archive.org/web/20130511214919if_/http://homepage.ntlworld.com/mark.woodmass/z80tests.tap)
 (original URL)
 
 ## Description
