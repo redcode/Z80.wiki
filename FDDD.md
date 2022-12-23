@@ -1,16 +1,16 @@
-* **Author:** Woodmass, Mark
-* **Date:** 2008-03-08 _(unreleased, provided by the author)_
-* **Links:** [Discord post](https://discord.com/channels/654774470652723220/689220116801650811/980762018007117844)
-* **Download:**
+**Author:** Woodmass, Mark  
+**Date:** 2008-03-08 _(unreleased, provided by the author)_  
+**Links:** [Discord post](https://discord.com/channels/654774470652723220/689220116801650811/980762018007117844)  
+**Download:**
 [tap](https://zxe.io/depot/software/ZX%20Spectrum/FDDD%20%282008-03-08%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap),
 [asm](https://zxe.io/depot/software/ZX%20Spectrum/FDDD%20%282008-03-08%29%28Woodmass%2C%20Mark%29%5B%21%5D.asm)
-(hosted) |
+<sub><sup>(hosted)</sup></sub> —
 [zip](https://cdn.discordapp.com/attachments/689220116801650811/980762017755451452/fddd.zip)
-(Discord post)
+<sub><sup>(Discord post)</sup></sub>
 
 ## Description
 
-This test needs the "allram" mode introduced in ZX 128 +3 model (+2A as well).
+This test needs the "all RAM" mode introduced in the ZX Spectrum +3 model (+2A as well).
 
 Test fills four 16kiB banks with `FD DD` byte pairs, and does switch to "allram" mode creating solid 64kiB of `FD DD FD DD ...` block, executing the FD/DD prefixes infinitely, with interrupts disabled (IFF1=0 upon entering the allram mode).
 
