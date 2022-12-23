@@ -1,6 +1,6 @@
-* **Author:** Helcmanovsky, Peter
-* **License:** MIT
-* **Links:** [GitHub](https://github.com/MrKWatkins/ZXSpectrumNextTests)
+**Author:** Helcmanovsky, Peter  
+**License:** MIT  
+**Links:** [GitHub](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 
 <table>
 	<tr>
