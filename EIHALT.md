@@ -1,5 +1,5 @@
 **Author:** Woodmass, Mark  
-**License: GPL**
+**License:** GPL
 
 <table>
 	<tr>
