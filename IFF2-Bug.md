@@ -23,7 +23,7 @@
 		</td>
 	</tr>
 	<tr>
-		<td>2012-08-16 <i>(unreleased, provided by the author)</i></td>
+		<td>2012-08-16 <sup><i>(unreleased, provided by the author)</i></sup></td>
 		<td>
 			<a href="https://discord.com/channels/654774470652723220/689220116801650811/817115942260572200">Discord post 1</a>,
 			<a href="https://discord.com/channels/654774470652723220/689220116801650811/887316429458796574">Discord post 2</a>
