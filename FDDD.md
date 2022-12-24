@@ -1,3 +1,4 @@
+**Platform:** ZX Spectrum  
 **Author:** Woodmass, Mark  
 **Date:** 2008-03-08 <sup>_(unreleased, provided by the author)_</sup>  
 **Links:** [Discord post](https://discord.com/channels/654774470652723220/689220116801650811/980762018007117844)  
