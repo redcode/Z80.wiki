@@ -39,6 +39,6 @@
 		<td>ZX Spectrum 48K</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/ZXSpectrum/images/tests/EIHALT%20%282021-09-28%29%28Woodmass%2C%20Mark%29.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/images/tests/EIHALT%20%282021-09-28%29%28Woodmass%2C%20Mark%29.gif"></td>
 	</tr>
 </table>
