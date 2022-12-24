@@ -12,4 +12,4 @@
 
 ## Expected results
 
-![img](https://zxe.io/software/ZXSpectrum/images/tests/IN-MEMPTR%20v0.1%20%282021-12-20%29%28Helcmanovsky,%20Peter%20-%20Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29.gif)
+![img](https://zxe.io/software/Z80/images/tests/IN-MEMPTR%20v0.1%20%282021-12-20%29%28Helcmanovsky,%20Peter%20-%20Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29.gif)
