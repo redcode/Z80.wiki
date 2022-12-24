@@ -102,15 +102,15 @@
 		<td>beta 2</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/ZXSpectrum/images/tests/HALT2INT%20%28beta%203%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29.gif"></td>
-		<td><img src="https://zxe.io/software/ZXSpectrum/images/tests/HALT2INT%20%28beta%202%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/images/tests/HALT2INT%20%28beta%203%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/images/tests/HALT2INT%20%28beta%202%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29.gif"></td>
 	</tr>
 	<tr>
 		<td>beta 1</td>
 		<td>alpha</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/ZXSpectrum/images/tests/HALT2INT%20%28beta%201%29%20%282021-09-19%29%28Woodmass%2C%20Mark%29.gif"></td>
-		<td><img src="https://zxe.io/software/ZXSpectrum/images/tests/HALT2INT%20%28alpha%29%20%282021-09-19%29%28Woodmass%2C%20Mark%29.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/images/tests/HALT2INT%20%28beta%201%29%20%282021-09-19%29%28Woodmass%2C%20Mark%29.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/images/tests/HALT2INT%20%28alpha%29%20%282021-09-19%29%28Woodmass%2C%20Mark%29.gif"></td>
 	</tr>
 </table>
