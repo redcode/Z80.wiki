@@ -13,7 +13,7 @@
 
 ## Description
 
-This suite performs a series of tests to verify the [[MEMPTR]] documents <sup>_([English](http://zx.pk.ru/attachment.php?attachmentid=2989), [Russian](http://zx.pk.ru/attachment.php?attachmentid=2984))_</sup>, which are spot on, as well as a brief run through several of the `CBh/DDh/FDh` opcode ranges. The test results in the program are compared against those from a [NEC D780C-1](https://www.cpu-world.com/CPUs/Z80/NEC-D780C-1.html) CPU. Simon Conway kindly tested several other Z80 clones, confirming the same results.
+This suite performs a series of tests to verify the [[MEMPTR]] documents <sup>_([English](https://zxe.io/depot/documents/MEMPTR,%20Esoteric%20Register%20of%20the%20Zilog%20Z80%20CPU%20%282006-03-29%29%28boo_boo%20-%20Kladov,%20Vladimir%29%28en%29%5B%21%5D.txt), [Russian](https://zxe.io/depot/documents/MEMPTR,%20Эзотерический%20Регистр%20Zilog%20Z80%20%282006-03-29%29%28boo_boo%20-%20Kladov,%20Vladimir%29%28ru%29%5B%21%5D.txt))_</sup>, which are spot on, as well as a brief run through several of the `CBh/DDh/FDh` opcode ranges. The test results in the program are compared against those from a [NEC D780C-1](https://www.cpu-world.com/CPUs/Z80/NEC-D780C-1.html) CPU. Simon Conway kindly tested several other Z80 clones, confirming the same results.
 
 ## Expected results
 
