@@ -1,3 +1,4 @@
+**Platform:** ZX Spectrum  
 **Author:** Woodmass, Mark  
 **Release date:** 2021-09-27  
 **Links:** [Discord post](https://discord.com/channels/654774470652723220/689220116801650811/892132387272675349)  
