@@ -1,3 +1,4 @@
+**Platform:** ZX Spectrum  
 **Author:** Woodmass, Mark  
 **License:** GPL
 
