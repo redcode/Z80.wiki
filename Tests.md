@@ -10,6 +10,7 @@
 * [[SCF Tests]]
 * [[Test CCF]]
 * [[Z80 Block Flags Test]]
+* [[Z80 CCF/SCF Outcome Stability]]
 * [[Z80 DDFD3]]
 * [[Z80 Documented Instruction Set Exerciser for Spectrum]]
 * [[Z80 Full Instruction Set Exerciser for Spectrum]]
