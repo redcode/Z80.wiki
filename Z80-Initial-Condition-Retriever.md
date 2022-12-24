@@ -1,3 +1,4 @@
+**Platform:** ZX Spectrum  
 **Author:** Rodríguez Jódar, Miguel Ángel  
 **Release date:** 2011-05-30  
 **Links:** [Announcement](https://worldofspectrum.org/forums/discussion/comment/539714/#Comment_539714)  
