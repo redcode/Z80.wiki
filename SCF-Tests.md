@@ -1,3 +1,4 @@
+**Platform:** ZX Spectrum  
 **Author:** Rak, Patrik  
 **Release date:** 2012-11-25  
 **Links:** [Forum post](https://worldofspectrum.org/forums/discussion/comment/666315/#Comment_666315)  
