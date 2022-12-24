@@ -1,3 +1,4 @@
+**Platform:** ZX Spectrum  
 **Author:** Rak, Patrik  
 **Release date:** 2012-11-27  
 **License:** GPLv2+  
