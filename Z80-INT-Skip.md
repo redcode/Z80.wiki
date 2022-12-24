@@ -1,3 +1,4 @@
+**Platform:** ZX Spectrum  
 **Author:** Helcmanovsky, Peter  
 **License:** MIT  
 **Links:** [GitHub](https://github.com/MrKWatkins/ZXSpectrumNextTests)
