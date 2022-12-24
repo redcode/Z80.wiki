@@ -105,7 +105,7 @@
 		<td>2021-12-31</td>
 		<td>
 			<a href="https://discord.com/channels/654774470652723220/689220116801650811/926565630566600744">Discord post 1</a>,
-			<a href="https://discord.com/channels/654774470652723220/689220116801650811/926567476362354719">Discord post 2</a>,
+			<a href="https://discord.com/channels/654774470652723220/689220116801650811/926567476362354719">Discord post 2</a>
 		</td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v3.0%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>,
