@@ -17,4 +17,4 @@ Green border means the expected `push ix` was executed, red border means the CPU
 
 ## Expected results
 
-![img](https://zxe.io/software/ZXSpectrum/images/tests/Z80%20DDFD3%20%282022-06-10%29%28Helcmanovsky%2C%20Peter%29.gif)
+![img](https://zxe.io/software/Z80/images/tests/Z80%20DDFD3%20%282022-06-10%29%28Helcmanovsky%2C%20Peter%29.gif)
