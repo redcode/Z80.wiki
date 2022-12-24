@@ -12,7 +12,7 @@
 
 # Documents
 
-| Title | Edition | Date | Author | Download |
+| Title | Edition | Date | Author(s) | Download |
 | --- | --- | --- | --- | --- |
 | 1981 Data Book                                                   |                 | 1981       | Zilog                                                  | [pdf](https://zxe.io/depot/documents/1981%20Data%20Book%20%281981%29%28Zilog%29%28%2300-2034-01%29%28en%29.pdf) |
 | 1981 Z80 Microcomputer Data Book                                 |                 | 1981-03    | Mostek                                                 | [pdf](https://zxe.io/depot/documents/1981%20Z80%20Microcomputer%20Data%20Book%20%281981-03%29%28Mostek%29%28%23MK79602%29%28en%29.pdf) |
