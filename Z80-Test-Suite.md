@@ -1,4 +1,4 @@
-![img](https://zxe.io/software/ZXSpectrum/images/tests/Z80%20Test%20Suite%20%282008%29%28Woodmass%2C%20Mark%29.gif)
+![img](https://zxe.io/software/Z80/images/tests/Z80%20Test%20Suite%20%282008%29%28Woodmass%2C%20Mark%29.gif)
 
 **Platform:** ZX Spectrum  
 **Author:** Woodmass, Mark  
