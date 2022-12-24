@@ -1,3 +1,4 @@
+**Platform:** ZX Spectrum  
 **Author:** Helcmanovsky, Peter  
 **Release date:** 2022-06-10  
 **License:** MIT  
