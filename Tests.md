@@ -8,6 +8,7 @@
 * [[IFF2 Bug]]
 * [[IN-MEMPTR]]
 * [[SCF Tests]]
+* [[Super HALT Invaders Test]]
 * [[Test CCF]]
 * [[Z80 Block Flags Test]]
 * [[Z80 CCF/SCF Outcome Stability]]
