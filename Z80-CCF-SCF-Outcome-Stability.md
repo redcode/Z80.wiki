@@ -1,0 +1,69 @@
+**Platform:** ZX Spectrum  
+**Author:** Helcmanovsky, Peter  
+**License:** MIT  
+**Links:** [GitHub](https://github.com/MrKWatkins/ZXSpectrumNextTests)
+
+<table>
+	<tr>
+		<th>Version</th>
+		<th>Release date</th>
+		<th>Links</th>
+		<th>Download</th>
+	<tr>
+	<tr>
+		<td>v1.1</td>
+		<td>2022-02-17</td>
+		<td></td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20v1.1%20%282022-02-17%29%28Helcmanovsky,%20Peter%29%5BGitHub%20340f6d35f9b577f4f2c5798e1aac0c1d5b2ff1bc%5D%5Be%5D.tar.xz">tar.xz</a>
+			<sub><sup>(hosted)</sup></sub>
+		</td>
+	</tr>
+	<tr>
+		<td>v1.1</td>
+		<td>2022-02-02</td>
+		<td></td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20v1.1%20%282022-02-02%29%28Helcmanovsky,%20Peter%29%5BGitHub%200b913321283a7e28c8e65621be6f5e19d77ded86%5D%5Be%5D.tar.xz">tar.xz</a>
+			<sub><sup>(hosted)</sup></sub>
+		</td>
+	</tr>
+	<tr>
+		<td>v1.0 (hack)</td>
+		<td>2022-02-01</td>
+		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/938163671975198811">Discord post</a></td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20v1.0%20%28hack%29%20%282022-02-01%29%28Helcmanovsky,%20Peter%29%5B%21%5D.tap">tap</a>
+			<sub><sup>(hosted)</sup></sub> —
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/938163671606132866/ccffrm.tap">tap</a>
+			<sub><sup>(Discord post)</sup></sub>
+		</td>
+	</tr>
+</table>
+
+## Description
+
+This tests stability of outcome of `ccf/scf` instructions, if the CPU does produce random values in flag register, the test will display red attribute square. For more details check the source comments.
+
+This is near impossible to fail at FPGA or emulator, as it would need to add randomness intentionally, but some clones of Z80 CPUs in some machines do produce random values in undocumented flag bits (YF/XF), and this test can display whether the machine does produce random values at all, and whether it can be pinpointed to certain frame period like drawing PAPER area.
+
+## Nominal results
+
+<table>
+	<tr>
+		<td>v1.1</td>
+		<td>v1.0 (hack)</td>
+	</tr>
+	<tr>
+		<td><img src="https://zxe.io/software/Z80/images/tests/Z80%20CCF-SCF%20Outcome%20Stability%20v1.1%20%282022-02-02%29%28Helcmanovsky,%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/images/tests/Z80%20CCF-SCF%20Outcome%20Stability%20v1.0%20%28hack%29%20%282022-02-01%29%28Helcmanovsky,%20Peter%29.gif"></td>
+	</tr>
+	<tr>
+		<td>v1.0</td>
+		<td>alpha</td>
+	</tr>
+	<tr>
+		<td><img src="https://zxe.io/software/Z80/images/tests/Z80%20CCF-SCF%20Outcome%20Stability%20v1.0%20%282022-02-01%29%28Helcmanovsky,%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/images/tests/Z80%20CCF-SCF%20Outcome%20Stability%20%28alpha%29%20%282022-01-31%29%28Helcmanovsky,%20Peter%29.gif"></td>
+	</tr>
+</table>
