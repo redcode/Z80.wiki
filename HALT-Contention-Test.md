@@ -14,4 +14,4 @@ This is an early prototype of the [[HALT2INT]] test. It does not work properly, 
 
 ## Expected results
 
-![img](https://zxe.io/software/Z80/images/tests/HALT%20Contention%20Test%20%282021-09-14%29%28Woodmass%2C%20Mark%29.gif)
+![img](https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/HALT%20Contention%20Test%20%282021-09-14%29%28Woodmass%2C%20Mark%29.gif)
