@@ -56,6 +56,17 @@
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
 	</tr>
+	<tr>
+		<td>alpha</td>
+		<td>2022-01-31</td>
+		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/937824256518131782">Discord post</a></td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20%28alpha%29%20%282022-01-31%29%28Helcmanovsky,%20Peter%29%5B%21%5D.tap">tap</a>
+			<sub><sup>(hosted)</sup></sub> —
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/937824256316829736/ccffrm.tap">tap</a>
+			<sub><sup>(Discord post)</sup></sub>
+		</td>
+	</tr>
 </table>
 
 ## Description
