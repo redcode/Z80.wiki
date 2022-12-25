@@ -237,67 +237,67 @@ It's possible the behaviour will be different for different Z80 clones or techno
 		<td>v5.0 (beta)</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0%20%282022-01-11%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0%20%28beta%29%20%282022-01-11%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v5.0%20%282022-01-11%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v5.0%20%28beta%29%20%282022-01-11%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 		<td>v4.1+ (beta 3)</td>
 		<td>v4.1+ (beta 2)</td>
 	<tr>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+%20%28beta%203%29%20%282022-01-09%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+%20%28beta%202%29%20%282022-01-06%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v4.1+%20%28beta%203%29%20%282022-01-09%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v4.1+%20%28beta%202%29%20%282022-01-06%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 	<tr>
 		<td>v4.1+ (beta 1)</td>
 		<td>v4.1</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+%20%28beta%201%29%20%282022-01-06%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1%20%282022-01-03%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v4.1+%20%28beta%201%29%20%282022-01-06%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v4.1%20%282022-01-03%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 	<tr>
 		<td>v4.0</td>
 		<td>v3.0+ (beta)</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.0%20%282022-01-01%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v3.0+%20%28beta%29%20%282022-01-01%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v4.0%20%282022-01-01%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v3.0+%20%28beta%29%20%282022-01-01%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 	<tr>
 		<td>v3.0</td>
 		<td>v2.0+ (beta 3)</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v3.0%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0+%20%28beta%203%29%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v3.0%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0+%20%28beta%203%29%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 	<tr>
 		<td>v2.0+ (beta 2)</td>
 		<td>v2.0+ (beta 1)</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0+%20%28beta%202%29%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0+%20%28beta%201%29%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0+%20%28beta%202%29%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0+%20%28beta%201%29%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 	<tr>
 		<td>v2.0</td>
 		<td>v2.0 (beta 2)</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0%20%28beta%202%29%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0%20%28beta%202%29%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 	<tr>
 		<td>v2.0 (beta 1)</td>
 		<td>v1.0</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0%20%28beta%201%29%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v1.0%20%282021-12-27%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0%20%28beta%201%29%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v1.0%20%282021-12-27%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 	<tr>
 		<td>alpha</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20%28alpha%29%20%282021-12-27%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20%28alpha%29%20%282021-12-27%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 </table>
