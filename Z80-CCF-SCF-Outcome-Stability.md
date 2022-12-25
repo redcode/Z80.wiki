@@ -39,6 +39,23 @@
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
 	</tr>
+	<tr>
+		<td>v1.0</td>
+		<td>2022-02-01</td>
+		<td>
+			<a href="https://discord.com/channels/654774470652723220/689220116801650811/938081273384161300">Discord post 1</a>,
+			<a href="https://discord.com/channels/654774470652723220/689220116801650811/938081590762930177">Discord post 2</a>
+		</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20v1.0%20%282022-02-01%29%28Helcmanovsky,%20Peter%29%5B%21%5D.tap">tap</a>,
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20v1.0%20%282022-02-01%29%28Helcmanovsky,%20Peter%29%5B%21%5D.trd">trd</a>,
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20v1.0%20%282022-02-01%29%28Helcmanovsky,%20Peter%29%5BGitHub%202ef90b7fab6f9466ae616bbf7c14d022d501830e%5D%5Be%5D.tar.xz">tar.xz</a>
+			<sub><sup>(hosted)</sup></sub> —
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/938081590892961824/ccffrm.tap">tap</a>,
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/938081273178636390/ccffrm.trd.zip">trd.zip</a>
+			<sub><sup>(Discord post)</sup></sub>
+		</td>
+	</tr>
 </table>
 
 ## Description
