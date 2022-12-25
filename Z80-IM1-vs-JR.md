@@ -22,4 +22,4 @@ Accidentally called `30h` routine would work as `BC_SPACES`, allocating BC bytes
 
 ## Expected results
 
-![img](https://zxe.io/software/Z80/images/tests/Z80%20IM1%20vs%20JR%20%282022-02-11%29%28Helcmanovsky%2C%20Peter%29.gif)
+![img](https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20IM1%20vs%20JR%20%282022-02-11%29%28Helcmanovsky%2C%20Peter%29.gif)
