@@ -44,7 +44,7 @@
 		<td>alpha</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/Z80/images/tests/Test%20CCF%20%282022-02-15%29%28Helcmanovsky,%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/software/Z80/images/tests/Test%20CCF%20%28alpha%29%20%282022-02-15%29%28Helcmanovsky,%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Test%20CCF%20%282022-02-15%29%28Helcmanovsky,%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Test%20CCF%20%28alpha%29%20%282022-02-15%29%28Helcmanovsky,%20Peter%29.gif"></td>
 	</tr>
 </table>
