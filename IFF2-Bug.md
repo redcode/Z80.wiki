@@ -45,7 +45,7 @@
 		<td>2012 version</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/IFF2%20Bug%20%282021-09-19%29%28Woodmass%2C%20Mark%29.gif"></td>
-		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/IFF2%20Bug%20%282012-08-16%29%28Woodmass%2C%20Mark%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/IFF2%20Bug%20%282021-09-19%29%28Woodmass%2C%20Mark%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/IFF2%20Bug%20%282012-08-16%29%28Woodmass%2C%20Mark%29.gif"></td>
 	</tr>
 </table>
