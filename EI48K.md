@@ -12,4 +12,4 @@
 
 ## Expected results
 
-![img](https://zxe.io/software/Z80/images/tests/EI48K%20%282021-09-27%29%28Woodmass%2C%20Mark%29.gif)
+![img](https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/EI48K%20%282021-09-27%29%28Woodmass%2C%20Mark%29.gif)
