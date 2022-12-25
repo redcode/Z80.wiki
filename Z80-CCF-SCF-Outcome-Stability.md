@@ -83,15 +83,15 @@ This is near impossible to fail at FPGA or emulator, as it would need to add ran
 		<td>v1.0 (hack)</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/Z80/images/tests/Z80%20CCF-SCF%20Outcome%20Stability%20v1.1%20%282022-02-02%29%28Helcmanovsky,%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/software/Z80/images/tests/Z80%20CCF-SCF%20Outcome%20Stability%20v1.0%20%28hack%29%20%282022-02-01%29%28Helcmanovsky,%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20v1.1%20%282022-02-02%29%28Helcmanovsky,%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20v1.0%20%28hack%29%20%282022-02-01%29%28Helcmanovsky,%20Peter%29.gif"></td>
 	</tr>
 	<tr>
 		<td>v1.0</td>
 		<td>alpha</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/Z80/images/tests/Z80%20CCF-SCF%20Outcome%20Stability%20v1.0%20%282022-02-01%29%28Helcmanovsky,%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/software/Z80/images/tests/Z80%20CCF-SCF%20Outcome%20Stability%20%28alpha%29%20%282022-01-31%29%28Helcmanovsky,%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20v1.0%20%282022-02-01%29%28Helcmanovsky,%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20%28alpha%29%20%282022-01-31%29%28Helcmanovsky,%20Peter%29.gif"></td>
 	</tr>
 </table>
