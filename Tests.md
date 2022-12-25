@@ -1,7 +1,7 @@
-### CPC
+**CPC**
 * [[Z80 CCF Screen]]
 
-### ZX Spectrum
+**ZX Spectrum**
 * [[ED777F]]
 * [[FDDD]]
 * [[FDDD2]]
