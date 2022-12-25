@@ -1,4 +1,4 @@
-![img](https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass%2C%20Mark%29.gif)
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Test%20Suite%20%282008%29%28Woodmass%2C%20Mark%29.gif)
 
 **Platform:** ZX Spectrum  
 **Author:** Woodmass, Mark  
@@ -24,7 +24,7 @@ This suite performs a series of tests to verify the [[MEMPTR]] documents <sup>_(
 		<td>MEMPTR test</td>
 	</tr>
 	<tr>
-		<td valign="top"><img src="http://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Flags.gif"/></td>
-		<td valign="top"><img src="http://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20MEMPTR.gif"/></td>
+		<td valign="top"><img src="http://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Flags.gif"/></td>
+		<td valign="top"><img src="http://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20MEMPTR.gif"/></td>
 	</tr>
 </table>
