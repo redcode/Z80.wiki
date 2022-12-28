@@ -1,4 +1,4 @@
-![img](https://zxe.io/software/Z80/images/tests/ZX%20Spectrum/Super%20HALT%20Invaders%20Test%20%282021-10-07%29%28Woodmass,%20Mark%29.gif)
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Super%20HALT%20Invaders%20Test%20%282021-10-07%29%28Woodmass,%20Mark%29.gif)
 
 **Platform:** ZX Spectrum  
 **Author:** Woodmass, Mark  
