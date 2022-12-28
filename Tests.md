@@ -1,3 +1,6 @@
+### CP/M
+* [[Z80 Instruction Set Exerciser]]
+
 ### CPC
 * [[Z80 CCF Screen]]
 
