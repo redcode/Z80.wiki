@@ -20,7 +20,7 @@
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20vX.27K%20%282022-05-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.sna">sna</a>,
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20vX.27K%20%282022-05-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/976007038285000714/int_skip.sna">sna</a>,
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/976000263997509672/int_skip.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
@@ -57,7 +57,7 @@
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v1.0%20%28beta%29%20%282022-02-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>,
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v1.0%20%28beta%29%20%282022-02-17%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.asm">asm</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/943669712024383538/int_skip.tap">tap</a>,
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/943669712204759070/int_skip.asm">asm</a>
 			<sub><sup>(Discord post)</sup></sub>
