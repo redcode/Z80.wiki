@@ -20,9 +20,9 @@
 * [[Z80 Block Flags Test]] &nbsp;[:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 * [[Z80 CCF/SCF Outcome Stability]] &nbsp;[:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 * [[Z80 DDFD3]]
-* [[Z80 Instruction Set Exerciser for Spectrum]]
 * [[Z80 IM1 vs JR]]
 * [[Z80 Initial Condition Retriever]]
+* [[Z80 Instruction Set Exerciser for Spectrum]]
 * [[Z80 Instruction Set Exerciser for Spectrum 2]]
 * [[Z80 INT Skip]] &nbsp;[:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 * [[Z80 Test Suite]]
