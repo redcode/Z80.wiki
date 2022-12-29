@@ -8,7 +8,7 @@
 [Announcement](https://worldofspectrum.org/forums/discussion/20345)  
 **Download:**
 [tap](https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%5B%21%5D.tap)
-<sub><sup>(hosted)</sup></sub> —
+<sub><sup>(hosted)</sup></sub> -
 [tap](https://web.archive.org/web/20130511214919if_/http://homepage.ntlworld.com/mark.woodmass/z80tests.tap)
 <sub><sup>(original URL)</sup></sub>
 
