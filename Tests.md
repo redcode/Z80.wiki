@@ -22,10 +22,10 @@
 * [[Z80 DDFD3]]
 * [[Z80 Documented Instruction Set Exerciser for Spectrum]]
 * [[Z80 Full Instruction Set Exerciser for Spectrum]]
-* [[Z80 IM1 vs JR]] &nbsp;[:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
+* [[Z80 IM1 vs JR]]
 * [[Z80 Initial Condition Retriever]]
 * [[Z80 Instruction Set Exerciser for Spectrum 2]]
-* [[Z80 INT Skip]]
+* [[Z80 INT Skip]] &nbsp;[:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 * [[Z80 Test Suite]]
 * [[Z80 XCF Flavor]]
 * [[Zilog Z80 CPU Test Suite]] &nbsp;[:octocat:](https://github.com/raxoft/z80test)
