@@ -15,7 +15,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/927928674194448444">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20v3%20%282022-01-04%29%28Woodmass%2C%20Mark%29%5B%21%5D.zip">zip</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/927928673808576602/halt2int.v3.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -26,7 +26,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/901463354575560795">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20v2%20%282021-10-23%29%28Woodmass%2C%20Mark%29%5B%21%5D.zip">zip</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/901463354265174046/halt2int.v2.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -37,7 +37,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/891672878897037332">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20v2%20%282021-09-26%29%28Woodmass%2C%20Mark%29%5B%21%5D.zip">zip</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/891672878339198986/halt2int.v2.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -48,7 +48,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/891030415916281896">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20v1%20%282021-09-21%29%28Woodmass%2C%20Mark%29%5B%21%5D.zip">zip</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<strike><a href="https://keybase.pub/woodywoodster/speccy/tests-48k/halt2int.v1.zip">zip</a></strike>
 			<sub><sup>(original URL)</sup></sub>
 		</td>
@@ -59,7 +59,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/889788507634155521">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20v1%20%28pre-release%29%20%282021-09-21%29%28Woodmass%2C%20Mark%29%5B%21%5D.zip">zip</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/889788507311198268/halt2int.v1.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -70,7 +70,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/654774470652723223/889613104621682768">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20%28beta%203%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/654774470652723223/889613104441356368/halt2int_tap.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -81,7 +81,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/889492487822008361">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20%28beta%202%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29%5B%21%5D.zip">zip</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/889492487805214750/halt2int.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -92,7 +92,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/889268230735167498">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20%28beta%201%29%20%282021-09-19%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/889268230579949649/halt2int.wip.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -103,7 +103,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/654774470652723223/889225753613459486">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20%28alpha%29%20%282021-09-19%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/654774470652723223/889225753361805313/halt2int.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
