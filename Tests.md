@@ -28,4 +28,4 @@
 * [[Z80 INT Skip]]
 * [[Z80 Test Suite]]
 * [[Z80 XCF Flavor]]
-* [[Zilog Z80 CPU Test Suite]]
+* [[Zilog Z80 CPU Test Suite]] [:octocat:](https://github.com/raxoft/z80test)
