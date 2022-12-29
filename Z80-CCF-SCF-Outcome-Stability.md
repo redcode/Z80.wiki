@@ -34,7 +34,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/938163671975198811">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20v1.0%20%28hack%29%20%282022-02-01%29%28Helcmanovsky,%20Peter%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/938163671606132866/ccffrm.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -50,7 +50,7 @@
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20v1.0%20%282022-02-01%29%28Helcmanovsky,%20Peter%29%5B%21%5D.tap">tap</a>,
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20v1.0%20%282022-02-01%29%28Helcmanovsky,%20Peter%29%5B%21%5D.trd">trd</a>,
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20v1.0%20%282022-02-01%29%28Helcmanovsky,%20Peter%29%5BGitHub%202ef90b7fab6f9466ae616bbf7c14d022d501830e%5D%5Be%5D.tar.xz">tar.xz</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/938081590892961824/ccffrm.tap">tap</a>,
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/938081273178636390/ccffrm.trd.zip">trd.zip</a>
 			<sub><sup>(Discord post)</sup></sub>
@@ -62,7 +62,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/937824256518131782">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20%28alpha%29%20%282022-01-31%29%28Helcmanovsky,%20Peter%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/937824256316829736/ccffrm.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
