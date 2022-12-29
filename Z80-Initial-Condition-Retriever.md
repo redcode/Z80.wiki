@@ -4,7 +4,7 @@
 **Links:** [Announcement](https://worldofspectrum.org/forums/discussion/comment/539714/#Comment_539714)  
 **Download:**
 [zip](https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Initial%20Condition%20Retriever%20%282011-05-30%29%28Rodríguez%20Jódar,%20Miguel%20Ángel%29%5B%21%5D.zip)
-<sub><sup>(hosted)</sup></sub> —
+<sub><sup>(hosted)</sup></sub> -
 [zip](http://www.zxprojects.com/images/stories/z80_startup/reg_start_value.zip)
 <sub><sup>(original URL)</sup></sub>
 
