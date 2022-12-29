@@ -34,7 +34,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/930545504859865148">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0%20%28beta%29%20%282022-01-11%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/930545504683708486/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -45,7 +45,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/929870909681057832">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+%20%28beta%203%29%20%282022-01-09%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/929870909525876807/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -84,7 +84,7 @@
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.0%20%282022-01-01%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>,
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.0%20%282022-01-01%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.asm">asm</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926854147146416208/z80bltst.tap">tap</a>,
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926854147309989908/z80_block_flags_test.asm">asm</a>
 			<sub><sup>(Discord post)</sup></sub>
@@ -96,7 +96,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/926620133491892284">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v3.0+%20%28beta%29%20%282022-01-01%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926620133336682496/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -112,7 +112,7 @@
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v3.0%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>,
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v3.0%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29%28128K%29%5B%21%5D.sna">sna</a>,
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v3.0%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.asm">asm</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926565630214299668/z80bltst.tap">tap</a>,
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926567476144246824/z80bltst.sna">sna</a>,
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926565630386249748/z80_block_flags_test.asm">asm</a>
@@ -125,7 +125,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/926556408508465192">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0+%20%28beta%203%29%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926556408336502815/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -136,7 +136,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/926518617691004980">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0+%20%28beta%202%29%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926518617779089438/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -147,7 +147,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/926500142452985897">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0+%20%28beta%201%29%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926500142243274752/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -159,7 +159,7 @@
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>,
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.asm">asm</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926217488486793296/z80bltst.tap">tap</a>,
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926217488637755403/z80_block_flags_test.asm">asm</a>
 			<sub><sup>(Discord post)</sup></sub>
@@ -171,7 +171,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/926200193584607242">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0%20%28beta%202%29%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926200193412636742/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -182,7 +182,7 @@
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/926183158863515688">Discord post</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0%20%28beta%201%29%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926183158645399602/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -194,7 +194,7 @@
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v1.0%20%282021-12-27%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>,
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v1.0%20%282021-12-27%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.asm">asm</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/925062434383867964/z80bltst.tap">tap</a>,
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/925062434522300426/z80_block_flags_test.asm">asm</a>
 			<sub><sup>(Discord post)</sup></sub>
@@ -207,7 +207,7 @@
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20%28alpha%29%20%282021-12-27%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>,
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20%28alpha%29%20%282021-12-27%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.asm">asm</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/924997317457739796/z80bltst.tap">tap</a>,
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/924997317168361513/z80_block_flags_test.asm">asm</a>
 			<sub><sup>(Discord post)</sup></sub>
