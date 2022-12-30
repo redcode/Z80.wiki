@@ -80,3 +80,7 @@
 | US4332008   | [[Memory refresh]] and architecture. | 1979-11-09 | 1982-05-25 | Zilog | [pdf](https://zxe.io/depot/patents/US4332008.pdf) |
 | US4486827   | [[Special reset]].                   | 1982-01-18 | 1984-12-04 | Zilog | [pdf](https://zxe.io/depot/patents/US4486827.pdf) |
 | US6502181B1 | Zilog eZ80 CPU.                      | 1999-09-17 | 2002-12-31 | Zilog | [pdf](https://zxe.io/depot/patents/US6502181B1.pdf) |
+
+# Important threads
+
+* [StarDot](https://stardot.org.uk) — [Z80 Protocol Decoder](https://stardot.org.uk/forums/viewtopic.php?f=3&t=15464)
