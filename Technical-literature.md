@@ -81,7 +81,7 @@
 | US4486827   | [[Special reset]].                   | 1982-01-18 | 1984-12-04 | Zilog | [pdf](https://zxe.io/depot/patents/US4486827.pdf) |
 | US6502181B1 | Zilog eZ80 CPU.                      | 1999-09-17 | 2002-12-31 | Zilog | [pdf](https://zxe.io/depot/patents/US6502181B1.pdf) |
 
-# Important threads
+# Important forum threads
 
 <table>
 	<tr>
@@ -89,8 +89,11 @@
 		<th>Thread</th>
 	</tr>
 	<tr>
-		<td><a href="https://stardot.org.uk/forums/">StarDot</a></td>
+		<td rowspan="2"><a href="https://stardot.org.uk/forums/">StarDot</a></td>
 		<td><a href="https://stardot.org.uk/forums/viewtopic.php?f=3&t=15464">Z80 Protocol Decoder</a></td>
+	</tr>
+	<tr>
+		<td><a href="https://stardot.org.uk/forums/viewtopic.php?t=24662">New discovery on Z80 interrupts</a></td>
 	</tr>
 	<tr>
 		<td rowspan="4"><a href="https://worldofspectrum.org/forums/">World of Spectrum</a></td>
@@ -104,5 +107,12 @@
 	</tr>
 	<tr>
 		<td><a href="https://worldofspectrum.org/forums/discussion/34574">RAND USR that doesn't work in emulators and clones</a></td>
+	</tr>
+	<tr>
+		<td rowspan="2"><a href="https://spectrumcomputing.co.uk/forums/">Spectrum Computing</a></td>
+		<td><a href="https://spectrumcomputing.co.uk/forums/viewtopic.php?t=6102">Z80 Block Flags Test for the "recently" discovered behavior of the block instructions of the Z80 CPU</a></td>
+	</tr>
+	<tr>
+		<td><a href="https://spectrumcomputing.co.uk/forums/viewtopic.php?t=7086">New discovery on Z80 interrupts</a></td>
 	</tr>
 </table>
