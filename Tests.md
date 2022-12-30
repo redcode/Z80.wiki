@@ -14,6 +14,7 @@
 * [[HALT2INT]]
 * [[IFF2 Bug]]
 * [[IN-MEMPTR]]
+* [[LD A,R Test 2]]
 * [[SCF Tests]]
 * [[Super HALT Invaders Test]]
 * [[Test CCF]]
