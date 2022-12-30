@@ -83,4 +83,26 @@
 
 # Important threads
 
-* [StarDot](https://stardot.org.uk) — [Z80 Protocol Decoder](https://stardot.org.uk/forums/viewtopic.php?f=3&t=15464)
+<table>
+	<tr>
+		<th>Forum</th>
+		<th>Thread</th>
+	</tr>
+	<tr>
+		<td><a href="https://stardot.org.uk/forums/">StarDot</a></td>
+		<td><a href="https://stardot.org.uk/forums/viewtopic.php?f=3&t=15464">Z80 Protocol Decoder</a></td>
+	</tr>
+	<tr>
+		<td rowspan="4"><a href="https://worldofspectrum.org/forums/">World of Spectrum</a></td>
+		<td><a href="https://worldofspectrum.org/forums/discussion/20345">MEMPTR tests for emulator authors</a></td>
+	</tr>
+	<tr>
+		<td><a href="https://worldofspectrum.org/forums/discussion/41704">SCF/CCF flags - new discovery</a></td>
+	</tr>
+	<tr>
+		<td><a href="https://worldofspectrum.org/forums/discussion/41834">New Z80 CPU emulation tester</a></td>
+	</tr>
+	<tr>
+		<td><a href="https://worldofspectrum.org/forums/discussion/34574">RAND USR that doesn't work in emulators and clones</a></td>
+	</tr>
+</table>
