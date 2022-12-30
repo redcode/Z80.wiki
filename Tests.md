@@ -17,6 +17,7 @@
 * [[SCF Tests]]
 * [[Super HALT Invaders Test]]
 * [[Test CCF]]
+* [[TSTR]]
 * [[Z80 Block Flags Test]] &nbsp;[:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 * [[Z80 CCF/SCF Outcome Stability]] &nbsp;[:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 * [[Z80 DDFD3]]
