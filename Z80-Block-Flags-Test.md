@@ -29,42 +29,42 @@
 		</td>
 	</tr>
 	<tr>
-		<td>v5.0 (beta)</td>
+		<td>v5.0-beta</td>
 		<td>2022-01-11</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/930545504859865148">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0%20%28beta%29%20%282022-01-11%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0-beta%20%282022-01-11%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/930545504683708486/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
 	</tr>
 	<tr>
-		<td>v4.1+ (beta 3)</td>
+		<td>v4.1+3</td>
 		<td>2022-01-09</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/929870909681057832">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+%20%28beta%203%29%20%282022-01-09%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+3%20%282022-01-09%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/929870909525876807/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
 	</tr>
 	<tr>
-		<td>v4.1+ (beta 2)</td>
+		<td>v4.1+2</td>
 		<td>2022-01-06</td>
 		<td></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+%20%28beta%202%29%20%282022-01-06%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20a05e49995bb198d00f1f251dba57b852efe03ec3%5D%5Be%5D.tar.xz">tar.xz</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+2%20%282022-01-06%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20a05e49995bb198d00f1f251dba57b852efe03ec3%5D%5Be%5D.tar.xz">tar.xz</a>
 			<sub><sup>(hosted)</sup></sub>
 		</td>
 	</tr>
 	<tr>
-		<td>v4.1+ (beta 1)</td>
+		<td>v4.1+1</td>
 		<td>2022-01-06</td>
 		<td></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+%20%28beta%201%29%20%282022-01-06%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20c300540a16f00c4dcfa089cf883ec84c975d9a5b%5D%5Be%5D.tar.xz">tar.xz</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+1%20%282022-01-06%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20c300540a16f00c4dcfa089cf883ec84c975d9a5b%5D%5Be%5D.tar.xz">tar.xz</a>
 			<sub><sup>(hosted)</sup></sub>
 		</td>
 	</tr>
@@ -91,11 +91,11 @@
 		</td>
 	</tr>
 	<tr>
-		<td>v3.0+ (beta)</td>
+		<td>v3.0+1</td>
 		<td>2022-01-01</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/926620133491892284">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v3.0+%20%28beta%29%20%282022-01-01%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v3.0+1%20%282022-01-01%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926620133336682496/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
@@ -120,33 +120,33 @@
 		</td>
 	</tr>
 	<tr>
-		<td>v2.0+ (beta 3)</td>
+		<td>v2.0+3</td>
 		<td>2021-12-31</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/926556408508465192">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0+%20%28beta%203%29%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0+3%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926556408336502815/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
 	</tr>
 	<tr>
-		<td>v2.0+ (beta 2)</td>
+		<td>v2.0+2</td>
 		<td>2021-12-31</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/926518617691004980">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0+%20%28beta%202%29%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0+2%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926518617779089438/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
 	</tr>
 	<tr>
-		<td>v2.0+ (beta 1)</td>
+		<td>v2.0+1</td>
 		<td>2021-12-31</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/926500142452985897">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0+%20%28beta%201%29%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0+1%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926500142243274752/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
@@ -166,22 +166,22 @@
 		</td>
 	</tr>
 	<tr>
-		<td>v2.0 (beta 2)</td>
+		<td>v2.0-beta.2</td>
 		<td>2021-12-30</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/926200193584607242">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0%20%28beta%202%29%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0-beta.2%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926200193412636742/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
 	</tr>
 	<tr>
-		<td>v2.0 (beta 1)</td>
+		<td>v2.0-beta.1</td>
 		<td>2021-12-30</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/926183158863515688">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0%20%28beta%201%29%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0-beta.1%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/926183158645399602/z80bltst.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
@@ -234,64 +234,64 @@ It's possible the behaviour will be different for different Z80 clones or techno
 <table>
 	<tr>
 		<td>v5.0</td>
-		<td>v5.0 (beta)</td>
+		<td>v5.0-beta</td>
 	</tr>
 	<tr>
 		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v5.0%20%282022-01-11%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v5.0%20%28beta%29%20%282022-01-11%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v5.0-beta%20%282022-01-11%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
-		<td>v4.1+ (beta 3)</td>
-		<td>v4.1+ (beta 2)</td>
+		<td>v4.1+3</td>
+		<td>v4.1+2</td>
 	<tr>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v4.1+%20%28beta%203%29%20%282022-01-09%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v4.1+%20%28beta%202%29%20%282022-01-06%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v4.1+3%20%282022-01-09%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v4.1+2%20%282022-01-06%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 	<tr>
-		<td>v4.1+ (beta 1)</td>
+		<td>v4.1+1</td>
 		<td>v4.1</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v4.1+%20%28beta%201%29%20%282022-01-06%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v4.1+1%20%282022-01-06%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v4.1%20%282022-01-03%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 	<tr>
 		<td>v4.0</td>
-		<td>v3.0+ (beta)</td>
+		<td>v3.0+1</td>
 	</tr>
 	<tr>
 		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v4.0%20%282022-01-01%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v3.0+%20%28beta%29%20%282022-01-01%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v3.0+1%20%282022-01-01%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 	<tr>
 		<td>v3.0</td>
-		<td>v2.0+ (beta 3)</td>
+		<td>v2.0+3</td>
 	</tr>
 	<tr>
 		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v3.0%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0+%20%28beta%203%29%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0+3%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 	<tr>
-		<td>v2.0+ (beta 2)</td>
-		<td>v2.0+ (beta 1)</td>
+		<td>v2.0+2</td>
+		<td>v2.0+1</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0+%20%28beta%202%29%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0+%20%28beta%201%29%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0+2%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0+1%20%282021-12-31%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 	<tr>
 		<td>v2.0</td>
-		<td>v2.0 (beta 2)</td>
+		<td>v2.0-beta.2</td>
 	</tr>
 	<tr>
 		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0%20%28beta%202%29%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0-beta.2%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 	<tr>
-		<td>v2.0 (beta 1)</td>
+		<td>v2.0-beta.1</td>
 		<td>v1.0</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0%20%28beta%201%29%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v2.0-beta.1%20%282021-12-30%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20v1.0%20%282021-12-27%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 	<tr>
