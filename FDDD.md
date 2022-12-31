@@ -1,6 +1,6 @@
 **Platform:** ZX Spectrum  
 **Author:** Woodmass, Mark  
-**Date:** 2008-03-08 <sup>_(unreleased, provided by the author)_</sup>  
+**Release date:** 2008-03-08 <sup>_(unreleased, provided by the author)_</sup>  
 **Links:** [Discord post](https://discord.com/channels/654774470652723220/689220116801650811/980762018007117844)  
 **Download:**
 [tap](https://zxe.io/depot/software/ZX%20Spectrum/FDDD%20%282008-03-08%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap),
