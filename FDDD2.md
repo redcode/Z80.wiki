@@ -11,7 +11,7 @@
 
 ## Description
 
-This test needs the "allram" mode introduced in the ZX Spectrum +3 model (+2A as well).
+This test needs the "allRAM" mode introduced in the ZX Spectrum +3 model (+2A as well).
 
 Test fills four 16kiB banks with `FD DD` byte pairs, and does switch to "allram" mode creating solid 64 KiB of `FD DD FD DD ...` block, executing the FD/DD prefixes infinitely, with interrupts enabled (IFF1=1 upon entering the allram mode).
 
@@ -19,4 +19,4 @@ Test fills four 16kiB banks with `FD DD` byte pairs, and does switch to "allram"
 
 Static (flashing) screen filled with FD DD bytes (vertical stripes with flashing bright cyan/white and magenda/cyan attributes), CPU not reacting to interrupt requests (also NMI), only reacts to reset or power cycle. The stack pointer is set into attributes area, so any change in the attributes signals incorrect Z80 emulation, allowing for some other code being executed.
 
-This test is based on original [[FDDD]] which enters the allram 64 KiB `FD DD` block with interrupts disabled (IFF1=0).
+This test is based on original [[FDDD]] which enters the allRAM 64 KiB `FD DD` block with interrupts disabled (IFF1=0).
