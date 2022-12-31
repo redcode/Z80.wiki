@@ -54,7 +54,7 @@
 		</td>
 	</tr>
 	<tr>
-		<td>v1 (pre-release)</td>
+		<td>v1 (pre)</td>
 		<td>2021-09-21</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/889788507634155521">Discord post</a></td>
 		<td>
