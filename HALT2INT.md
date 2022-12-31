@@ -116,15 +116,15 @@
 
 <table>
 	<tr>
-		<td>From beta 3 to v3</td>
-		<td>beta 2</td>
+		<td>From beta.3 to v3</td>
+		<td>beta.2</td>
 	</tr>
 	<tr>
 		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta.3%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29.gif"></td>
 		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta.2%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29.gif"></td>
 	</tr>
 	<tr>
-		<td>beta 1</td>
+		<td>beta.1</td>
 		<td>alpha</td>
 	</tr>
 	<tr>
