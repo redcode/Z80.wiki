@@ -19,4 +19,4 @@ Test fills four 16 KiB banks with `FD DD` byte pairs, and does switch to "allram
 
 Static (flashing) screen filled with FD DD bytes (vertical stripes with flashing bright cyan/white and magenda/cyan attributes), CPU not reacting to interrupt requests (also NMI), only reacts to reset or power cycle. The stack pointer is set into attributes area, so any change in the attributes signals incorrect Z80 emulation, allowing for some other code being executed.
 
-This test was patched for variant [[FDDD2]] which enters the allRAM 64kiB `FD DD` block with interrupts enabled (IFF1=1).
+This test was patched for variant [[FDDD2]] which enters the allRAM 64 KiB `FD DD` block with interrupts enabled (IFF1=1).
