@@ -54,44 +54,44 @@
 		</td>
 	</tr>
 	<tr>
-		<td>v1 (pre)</td>
+		<td>v1-pre</td>
 		<td>2021-09-21</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/889788507634155521">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20v1%20%28pre-release%29%20%282021-09-21%29%28Woodmass%2C%20Mark%29%5B%21%5D.zip">zip</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20v1-pre%20%282021-09-21%29%28Woodmass%2C%20Mark%29%5B%21%5D.zip">zip</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/889788507311198268/halt2int.v1.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
 	</tr>
 	<tr>
-		<td>beta 3</td>
+		<td>beta.3</td>
 		<td>2021-09-20</td>
 		<td><a href="https://discord.com/channels/654774470652723220/654774470652723223/889613104621682768">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20%28beta%203%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap">tap</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20%28beta.3%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/654774470652723223/889613104441356368/halt2int_tap.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
 	</tr>
 	<tr>
-		<td>beta 2</td>
+		<td>beta.2</td>
 		<td>2021-09-20</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/889492487822008361">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20%28beta%202%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29%5B%21%5D.zip">zip</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20%28beta.2%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29%5B%21%5D.zip">zip</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/889492487805214750/halt2int.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
 	</tr>
 	<tr>
-		<td>beta 1</td>
+		<td>beta.1</td>
 		<td>2021-09-19</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/889268230735167498">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20%28beta%201%29%20%282021-09-19%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap">tap</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/HALT2INT%20%28beta.1%29%20%282021-09-19%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/889268230579949649/halt2int.wip.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub>
@@ -120,15 +120,15 @@
 		<td>beta 2</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta%203%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29.gif"></td>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta%202%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta.3%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta.2%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29.gif"></td>
 	</tr>
 	<tr>
 		<td>beta 1</td>
 		<td>alpha</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta%201%29%20%282021-09-19%29%28Woodmass%2C%20Mark%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta.1%29%20%282021-09-19%29%28Woodmass%2C%20Mark%29.gif"></td>
 		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28alpha%29%20%282021-09-19%29%28Woodmass%2C%20Mark%29.gif"></td>
 	</tr>
 </table>
