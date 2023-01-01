@@ -4,7 +4,7 @@
 **Author:** Woodmass, Mark  
 **Release date:** 2008  
 **Links:**
-[Website](https://web.archive.org/web/20120527161449/http://homepage.ntlworld.com:80/mark.woodmass/),
+[Website](https://web.archive.org/web/20081107093606/http://homepage.ntlworld.com:80/mark.woodmass/),
 [Announcement](https://worldofspectrum.org/forums/discussion/20345)  
 **Download:**
 [tap](https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%5B%21%5D.tap)
