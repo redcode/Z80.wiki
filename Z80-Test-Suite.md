@@ -32,9 +32,21 @@ This suite performs a series of tests to verify the [[MEMPTR]] documents <sup>_(
 ## Results on real hardware
 
 ### GoldStar Z8400A PS
+
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066780796012199996/imagen.png)
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066783700261548112/imagen.png)
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066783807472152596/imagen.png)
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066784175975317634/imagen.png)
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066784259152560179/imagen.png)
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066784008345768147/imagen.png)
+
+### Mostek MK3880N-4
+
+![img](https://cdn.discordapp.com/attachments/981509193439780895/1066794919303315497/imagen.png)
+![img](https://cdn.discordapp.com/attachments/981509193439780895/1066794981551001641/imagen.png)
+![img](https://cdn.discordapp.com/attachments/981509193439780895/1066795036097925171/imagen.png)
+![img]()
+![img]()
+![img]()
+![img]()
+![img]()
