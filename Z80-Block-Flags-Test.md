@@ -309,3 +309,8 @@ It's possible the behaviour will be different for different Z80 clones or techno
 
 v5.0  
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066784532033982464/imagen.png)
+
+### Mostek MK3880N-4
+
+v5.0
+![img](https://cdn.discordapp.com/attachments/981509193439780895/1066790139948441671/imagen.png)
