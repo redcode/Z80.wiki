@@ -302,3 +302,10 @@ It's possible the behaviour will be different for different Z80 clones or techno
 		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Block%20Flags%20Test%20%28alpha%29%20%282021-12-27%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 </table>
+
+## Results on real hardware
+
+### GoldStar Z8400A PS
+
+v5.0  
+![img](https://cdn.discordapp.com/attachments/981509193439780895/1066784532033982464/imagen.png)
