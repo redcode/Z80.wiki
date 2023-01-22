@@ -28,3 +28,13 @@ This suite performs a series of tests to verify the [[MEMPTR]] documents <sup>_(
 		<td valign="top"><img src="http://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20MEMPTR.gif"/></td>
 	</tr>
 </table>
+
+## Results on real hardware
+
+### GoldStar Z8400A PS
+![img](https://cdn.discordapp.com/attachments/981509193439780895/1066780796012199996/imagen.png)
+![img](https://cdn.discordapp.com/attachments/981509193439780895/1066783700261548112/imagen.png)
+![img](https://cdn.discordapp.com/attachments/981509193439780895/1066783807472152596/imagen.png)
+![img](https://cdn.discordapp.com/attachments/981509193439780895/1066784175975317634/imagen.png)
+![img](https://cdn.discordapp.com/attachments/981509193439780895/1066784259152560179/imagen.png)
+![img](https://cdn.discordapp.com/attachments/981509193439780895/1066784008345768147/imagen.png)
