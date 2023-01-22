@@ -312,5 +312,5 @@ v5.0
 
 ### Mostek MK3880N-4
 
-v5.0
+v5.0  
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066790139948441671/imagen.png)
