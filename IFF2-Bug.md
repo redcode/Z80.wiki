@@ -54,5 +54,5 @@
 
 ### GoldStar Z8400A PS
 
-2012 version  
+2021 version  
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066776930130604152/imagen.png)
