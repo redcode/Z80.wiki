@@ -49,3 +49,10 @@
 		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/IFF2%20Bug%20%282012-08-16%29%28Woodmass%2C%20Mark%29.gif"></td>
 	</tr>
 </table>
+
+## Results on real hardware
+
+### GoldStar Z8400A PS
+
+2012 version
+![img](https://cdn.discordapp.com/attachments/981509193439780895/1066776930130604152/imagen.png)
