@@ -119,4 +119,11 @@
 	<tr>
 		<td><a href="https://spectrumcomputing.co.uk/forums/viewtopic.php?t=7086">New discovery on Z80 interrupts</a></td>
 	</tr>
+	<tr>
+		<td rowspan="2" valign="top"><a href="https://zx-pk.ru/forum.php">ZX-PK.ru: Speccy наш выбор</a></td>
+		<td><a href="https://zx-pk.ru/threads/2506-komanda-bit-n-(hl).html">команда BIT n,(HL)</a></td>
+	</tr>
+	<tr>
+		<td><a href="https://zx-pk.ru/threads/2586-prosba-realshchikam-ot-emulyatorshchikov.html">Просьба реальщикам от эмуляторщиков</a></td>
+	</tr>
 </table>
