@@ -126,4 +126,8 @@
 	<tr>
 		<td><a href="https://zx-pk.ru/threads/2586-prosba-realshchikam-ot-emulyatorshchikov.html">Просьба реальщикам от эмуляторщиков</a></td>
 	</tr>
+	<tr>
+		<td><a href="https://zxpress.ru">ZXPRESS</a></td>
+		<td><a href="https://zxpress.ru/zxnet/zxnet.pc/5909">команда BIT n,(HL)</a></td>
+	</tr>
 </table>
