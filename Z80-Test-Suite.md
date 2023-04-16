@@ -33,6 +33,8 @@ This suite performs a series of tests to verify the [[MEMPTR]] documents <sup>_(
 
 ### GoldStar Z8400A PS
 
+_Tested by Ricardo Martínez Cantero_
+
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066780796012199996/imagen.png)
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066783700261548112/imagen.png)
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066783807472152596/imagen.png)
