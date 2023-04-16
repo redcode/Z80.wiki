@@ -52,7 +52,8 @@
 
 ## Results on real hardware
 
-### GoldStar Z8400A PS
+### 2021 versions: GoldStar Z8400A PS
 
-2021 versions  
+_Tested by Ricardo Martínez Cantero_
+
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066776930130604152/imagen.png)
