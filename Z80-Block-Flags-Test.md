@@ -305,12 +305,14 @@ It's possible the behaviour will be different for different Z80 clones or techno
 
 ## Results on real hardware
 
-### GoldStar Z8400A PS
+### v5.0: GoldStar Z8400A PS
 
-v5.0  
+_Tested by Ricardo Martínez Cantero_
+
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066784532033982464/imagen.png)
 
-### Mostek MK3880N-4
+### v5.0: Mostek MK3880N-4
 
-v5.0  
+_Tested by Ricardo Martínez Cantero_
+
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066790139948441671/imagen.png)
