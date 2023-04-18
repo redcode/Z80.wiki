@@ -2,15 +2,38 @@
 
 **Platform:** ZX Spectrum  
 **Author:** Woodmass, Mark  
-**Release date:** 2008  
-**Links:**
-[Website](https://web.archive.org/web/20081107093606/http://homepage.ntlworld.com:80/mark.woodmass/),
-[Announcement](https://worldofspectrum.org/forums/discussion/20345)  
-**Download:**
-[tap](https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%5B%21%5D.tap)
-<sub><sup>(hosted)</sup></sub> -
-[tap](https://web.archive.org/web/20130511214919if_/http://homepage.ntlworld.com/mark.woodmass/z80tests.tap)
-<sub><sup>(original URL)</sup></sub>
+**License:** GPLv2
+
+<table>
+	<tr>
+		<th>Release date</th>
+		<th>Links</th>
+		<th>Download</th>
+	<tr>
+	<tr>
+		<td>2023-04-18</td>
+		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/1097939313095868567">Discord post</a></td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Test%20Suite%20%282023-04-18%29%28Woodmass,%20Mark%29%28Sources%29%5B%21%5D.zip">zip (sources)</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/1097939312668057640/z80tests_src.zip">zip (sources)</a>
+			<sub><sup>(Discord post)</sup></sub>
+		</td>
+	</tr>
+	<tr>
+		<td>2008</td>
+		<td>
+			<a href="https://web.archive.org/web/20081107093606/http://homepage.ntlworld.com:80/mark.woodmass/">Website</a>,
+			<a href="https://worldofspectrum.org/forums/discussion/20345">Announcement</a>
+		</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%5B%21%5D.tap">tap</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://web.archive.org/web/20130511214919if_/http://homepage.ntlworld.com/mark.woodmass/z80tests.tap">tap</a>
+			<sub><sup>(original URL)</sup></sub>
+		</td>
+	</tr>
+</table>
 
 ## Description
 
