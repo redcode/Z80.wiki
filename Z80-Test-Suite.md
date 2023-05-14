@@ -67,6 +67,8 @@ _Tested by Ricardo Martínez Cantero_
 
 ### Mostek MK3880N-4
 
+_Tested by Ricardo Martínez Cantero_
+
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066794919303315497/imagen.png)
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066794981551001641/imagen.png)
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066795036097925171/imagen.png)
