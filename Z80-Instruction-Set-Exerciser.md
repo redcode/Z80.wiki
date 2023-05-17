@@ -1,3 +1,56 @@
+**Platform:** CP/M  
+**Author:** Cringle, Frank D.  
+**Links:** [FTP](ftp://ftp.ping.de/pub/misc/emulators)  
+
+<table>
+	<tr>
+		<th>Yaze version</th>
+		<th>Release date</th>
+		<th>Download</th>
+	<tr>
+	<tr>
+		<td>v1.14</td>
+		<td>2004-04-23</td>
+		<td>
+			<a href="https://zxe.io/depot/software/POSIX/Yaze%20v1.14%20%282004-04-23%29%28Cringle,%20Frank%20D.%29%28Sources%29%5B%21%5D.tar.gz">tar.gz</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="ftp://ftp.ping.de/pub/misc/emulators/yaze-1.14.tar.gz">tar.gz</a>
+			<sub><sup>(original URL)</sup></sub>
+		</td>
+	</tr>
+	<tr>
+		<td>v1.13</td>
+		<td>2004-01-25</td>
+		<td>
+			<a href="https://zxe.io/depot/software/POSIX/Yaze%20v1.13%20%282004-01-25%29%28Cringle,%20Frank%20D.%29%28Sources%29%5B%21%5D.tar.gz">tar.gz</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="ftp://ftp.ping.de/pub/misc/emulators/yaze-1.13.tar.gz">tar.gz</a>
+			<sub><sup>(original URL)</sup></sub>
+		</td>
+	</tr>
+	<tr>
+		<td>v1.12</td>
+		<td>2004-01-13</td>
+		<td>
+			<a href="https://zxe.io/depot/software/POSIX/Yaze%20v1.12%20%282004-01-13%29%28Cringle,%20Frank%20D.%29%28Sources%29%5B%21%5D.tar.gz">tar.gz</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="ftp://ftp.ping.de/pub/misc/emulators/yaze-1.12.tar.gz">tar.gz</a>
+			<sub><sup>(original URL)</sup></sub>
+		</td>
+	</tr>
+	<tr>
+		<td>v1.10</td>
+		<td>1998-01-28</td>
+		<td>
+			<a href="https://zxe.io/depot/software/POSIX/Yaze%20v1.10%20%281998-01-28%29%28Cringle,%20Frank%20D.%29%28Sources%29%5B%21%5D.tar.gz">tar.gz</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="ftp://ftp.ping.de/pub/misc/emulators/yaze-1.10.tar.gz">tar.gz</a>
+			<sub><sup>(original URL)</sup></sub>
+		</td>
+	</tr>
+</table>
+
+
 ## Expected results
 
 ```
