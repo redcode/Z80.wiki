@@ -11,6 +11,34 @@
 		<th>Download</th>
 	<tr>
 	<tr>
+		<td>v4.1</td>
+		<td>2023-05-21</td>
+		<td>
+			<a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/a388a6111f5a286b5e1c2173c681c5636b607193">GitHub commit</a>,
+			<a href="https://discord.com/channels/654774470652723220/689220116801650811/1109906282049196263">Discord post</a>
+		</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v4.1%20%282023-05-21%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20a388a6111f5a286b5e1c2173c681c5636b607193%5D%5Be%5D.tar.xz">tar.xz</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://codeload.github.com/MrKWatkins/ZXSpectrumNextTests/zip/a388a6111f5a286b5e1c2173c681c5636b607193">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
+		</td>
+	</tr>
+	<tr>
+		<td>v4.0</td>
+		<td>2023-05-21</td>
+		<td>
+			<a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/c12ee4af8c169cdaa212944ff3b77ef4e707753b">GitHub commit</a>,
+			<a href="https://discord.com/channels/654774470652723220/689220116801650811/1109797227221745664">Discord post</a>
+		</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v4.0%20%282023-05-21%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20c12ee4af8c169cdaa212944ff3b77ef4e707753b%5D%5Be%5D.tar.xz">tar.xz</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://codeload.github.com/MrKWatkins/ZXSpectrumNextTests/zip/c12ee4af8c169cdaa212944ff3b77ef4e707753b">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
+		</td>
+	</tr>
+	<tr>
 		<td>vX.27K</td>
 		<td>2022-05-17</td>
 		<td>
@@ -74,6 +102,14 @@ It's running long blocks of the particular instruction or prefix bytes for rough
 ## Expected results
 
 <table>
+	<tr>
+		<td>v4.1</td>
+		<td>v4.0</td>
+	</tr>
+	<tr>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20INT%20Skip%20v4.1%20%282023-05-21%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20INT%20Skip%20v4.0%20%282023-05-21%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+	</tr>
 	<tr>
 		<td>vX.27K</td>
 		<td>v3.0</td>
