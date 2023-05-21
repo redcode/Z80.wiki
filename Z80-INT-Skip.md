@@ -39,6 +39,17 @@
 		</td>
 	</tr>
 	<tr>
+		<td>v3.0</td>
+		<td>2022-11-18</td>
+		<td><a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/d7d6a274f91b1c2fd00c458807d65464bf5a9921">GitHub commit</a></td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v3.0%20%282022-11-18%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20d7d6a274f91b1c2fd00c458807d65464bf5a9921%5D%5Be%5D.tar.xz">tar.xz</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://codeload.github.com/MrKWatkins/ZXSpectrumNextTests/zip/d7d6a274f91b1c2fd00c458807d65464bf5a9921">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
+		</td>
+	</tr>
+	<tr>
 		<td>vX.27K</td>
 		<td>2022-05-17</td>
 		<td>
