@@ -174,14 +174,14 @@ It's running long blocks of the particular instruction or prefix bytes for rough
 
 ## Results on real hardware
 
-### v2.0: USSR T34VM1
-
-[_Tested by azesmbog_](https://discord.com/channels/654774470652723220/689220116801650811/944510023265046538)
-
-![img](https://cdn.discordapp.com/attachments/689220116801650811/944510022799470592/unknown.png)
-
 ### v2.1: USSR T34VM1
 
 [_Tested by azesmbog_](https://discord.com/channels/654774470652723220/689220116801650811/944537179873493034)
 
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/944537179735097364/unknown.png)
+
+### v2.0: USSR T34VM1
+
+[_Tested by azesmbog_](https://discord.com/channels/654774470652723220/689220116801650811/944510023265046538)
+
+![img](https://cdn.discordapp.com/attachments/689220116801650811/944510022799470592/unknown.png)
