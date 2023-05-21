@@ -57,26 +57,55 @@
 	<tr>
 		<td>v3.0</td>
 		<td>2022-05-16</td>
-		<td></td>
-		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v3.0%20%282022-05-16%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20d2b3b1582165adf5c7d03ca85b6120365cbbc8a8%5D%5Be%5D.tar.xz">tar.xz</a> <sub><sup>(hosted)</sup></sub></td>
+		<td>
+			<a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/d2b3b1582165adf5c7d03ca85b6120365cbbc8a8">GitHub commit</a>,
+			<a href="https://discord.com/channels/654774470652723220/689220116801650811/975843155217899611">Discord post</a>
+		</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v3.0%20%282022-05-16%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20d2b3b1582165adf5c7d03ca85b6120365cbbc8a8%5D%5Be%5D.tar.xz">tar.xz</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://codeload.github.com/MrKWatkins/ZXSpectrumNextTests/zip/d2b3b1582165adf5c7d03ca85b6120365cbbc8a8">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
+		</td>
 	</tr>
 	<tr>
 		<td>v2.1</td>
 		<td>2022-02-19</td>
-		<td></td>
-		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v2.1%20%282022-02-19%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20b88e2cbf919cfddbaf8bbb7713cf1b86500304e0%5D%5Be%5D.tar.xz">tar.xz</a> <sub><sup>(hosted)</sup></sub></td>
+		<td>
+			<a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/b88e2cbf919cfddbaf8bbb7713cf1b86500304e0">GitHub commit</a>,
+			<a href="https://discord.com/channels/654774470652723220/689220116801650811/944532097010397204">Discord post</a>
+		</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v2.1%20%282022-02-19%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20b88e2cbf919cfddbaf8bbb7713cf1b86500304e0%5D%5Be%5D.tar.xz">tar.xz</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://codeload.github.com/MrKWatkins/ZXSpectrumNextTests/zip/b88e2cbf919cfddbaf8bbb7713cf1b86500304e0">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
+		</td>
 	</tr>
 	<tr>
 		<td>v2.0</td>
 		<td>2022-02-19</td>
-		<td></td>
-		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v2.0%20%282022-02-19%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20753274d440f0bcdf0fe08c96d2c77b4e4bd7c6ad%5D%5Be%5D.tar.xz">tar.xz</a> <sub><sup>(hosted)</sup></sub></td>
+		<td>
+			<a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/753274d440f0bcdf0fe08c96d2c77b4e4bd7c6ad">GitHub commit</a>,
+			<a href="https://discord.com/channels/654774470652723220/689220116801650811/944410686199586826">Discord post</a>
+		</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v2.0%20%282022-02-19%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20753274d440f0bcdf0fe08c96d2c77b4e4bd7c6ad%5D%5Be%5D.tar.xz">tar.xz</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://codeload.github.com/MrKWatkins/ZXSpectrumNextTests/zip/753274d440f0bcdf0fe08c96d2c77b4e4bd7c6ad">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
+		</td>
 	</tr>
 	<tr>
 		<td>v1.0</td>
 		<td>2022-02-17</td>
-		<td></td>
-		<td><a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v1.0%20%282022-02-17%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%207e97f08090a57d9bc0cccd26bbed32f2ba4b3296%5D%5Be%5D.tar.xz">tar.xz</a> <sub><sup>(hosted)</sup></sub></td>
+		<td><a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/7e97f08090a57d9bc0cccd26bbed32f2ba4b3296">GitHub commit</a></td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v1.0%20%282022-02-17%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%207e97f08090a57d9bc0cccd26bbed32f2ba4b3296%5D%5Be%5D.tar.xz">tar.xz</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://codeload.github.com/MrKWatkins/ZXSpectrumNextTests/zip/7e97f08090a57d9bc0cccd26bbed32f2ba4b3296">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
+		</td>
 	</tr>
 	<tr>
 		<td>v1.0-beta</td>
