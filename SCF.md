@@ -10,7 +10,7 @@
 ~~[tap](http://homepage.ntlworld.com/mark.woodmass/scf.tap)~~
 <sub><sup>(original URL)</sup></sub> -
 [zip](https://cdn.discordapp.com/attachments/689220116801650811/1058730788490838056/scf.zip)
-<sub><sup>(Discord post)</sup></sub> -
+<sub><sup>(Discord post)</sup></sub>
 
 ## Description
 
