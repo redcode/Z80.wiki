@@ -13,19 +13,23 @@
 	<tr>
 		<td>v5.0</td>
 		<td>2022-02-17</td>
-		<td></td>
+		<td><a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/340f6d35f9b577f4f2c5798e1aac0c1d5b2ff1bc">GitHub commit</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0%20%282022-02-17%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20340f6d35f9b577f4f2c5798e1aac0c1d5b2ff1bc%5D%5Be%5D.tar.xz">tar.xz</a>
-			<sub><sup>(hosted)</sup></sub>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://codeload.github.com/MrKWatkins/ZXSpectrumNextTests/zip/340f6d35f9b577f4f2c5798e1aac0c1d5b2ff1bc">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
 		</td>
 	</tr>
 	<tr>
 		<td>v5.0</td>
 		<td>2022-01-11</td>
-		<td></td>
+		<td><a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/a1c4a8a44e273cd4e426bbbeff6b58685e64dfba">GitHub commit</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0%20%282022-01-11%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20a1c4a8a44e273cd4e426bbbeff6b58685e64dfba%5D%5Be%5D.tar.xz">tar.xz</a>
-			<sub><sup>(hosted)</sup></sub>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://codeload.github.com/MrKWatkins/ZXSpectrumNextTests/zip/a1c4a8a44e273cd4e426bbbeff6b58685e64dfba">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
 		</td>
 	</tr>
 	<tr>
@@ -53,28 +57,34 @@
 	<tr>
 		<td>v4.1+1</td>
 		<td>2022-01-06</td>
-		<td></td>
+		<td><a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/a05e49995bb198d00f1f251dba57b852efe03ec3">GitHub commit</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+1%20%282022-01-06%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20a05e49995bb198d00f1f251dba57b852efe03ec3%5D%5Be%5D.tar.xz">tar.xz</a>
-			<sub><sup>(hosted)</sup></sub>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://codeload.github.com/MrKWatkins/ZXSpectrumNextTests/zip/a05e49995bb198d00f1f251dba57b852efe03ec3">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
 		</td>
 	</tr>
 	<tr>
 		<td>v4.1+</td>
 		<td>2022-01-06</td>
-		<td></td>
+		<td><a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/c300540a16f00c4dcfa089cf883ec84c975d9a5b">GitHub commit</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+%20%282022-01-06%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20c300540a16f00c4dcfa089cf883ec84c975d9a5b%5D%5Be%5D.tar.xz">tar.xz</a>
-			<sub><sup>(hosted)</sup></sub>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://codeload.github.com/MrKWatkins/ZXSpectrumNextTests/zip/c300540a16f00c4dcfa089cf883ec84c975d9a5b">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
 		</td>
 	</tr>
 	<tr>
 		<td>v4.1</td>
 		<td>2022-01-03</td>
-		<td></td>
+		<td><a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/b94ae875ace4055679b2ef721f68447078e5025f">GitHub commit</a></td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1%20%282022-01-03%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%20b94ae875ace4055679b2ef721f68447078e5025f%5D%5Be%5D.tar.xz">tar.xz</a>
-			<sub><sup>(hosted)</sup></sub>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://codeload.github.com/MrKWatkins/ZXSpectrumNextTests/zip/b94ae875ace4055679b2ef721f68447078e5025f">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
 		</td>
 	</tr>
 	<tr>
