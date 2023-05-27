@@ -326,3 +326,9 @@ _Tested by Ricardo Martínez Cantero_
 _Tested by Ricardo Martínez Cantero_
 
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066790139948441671/imagen.png)
+
+### v4.0: SGS Z8400AB1
+
+[_tested by Magnus Krook_](https://spectrumcomputing.co.uk/forums/viewtopic.php?p=83157#p83157)
+
+![img](https://i.postimg.cc/kJwqCrjd/ZX-Spectrum-Issue-3-B.jpg)
