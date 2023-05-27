@@ -315,7 +315,7 @@ It's possible the behaviour will be different for different Z80 clones or techno
 
 ## Results on real hardware
 
-### v5.0: GoldStar Z8400A PS
+### v5.0: GoldStar Z8400APS
 
 _Tested by Ricardo Martínez Cantero_
 
