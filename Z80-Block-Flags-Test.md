@@ -337,4 +337,10 @@ _Tested by Ricardo Martínez Cantero_
 
 [_Tested by Arjun Nair_](https://discord.com/channels/654774470652723220/689220116801650811/925250719429324860)
 
-![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v1.0%20%282021-12-27%29%28Helcmanovsky,%20Peter%29%20%7B2021-12-28%7D%7BNair,%20Arjun%7D%7BZX%20Spectrum%20+%20Issue%204B%20%23A02-026084%3B%20CPU%20SGS%20Z8400AB1%3B%20ULA%206C001E-7%7D.jpg)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v1.0%20%282021-12-27%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2021-12-28%7D%7BNair,%20Arjun%7D%7BZX%20Spectrum%20+%20Issue%204B%20%23A02-026084%3B%20CPU%20SGS%20Z8400AB1%3B%20ULA%206C001E-7%7D.jpg)
+
+### v2.0: SGS Z8400AB1 / ZX Spectrum + Issue 4B
+
+[_Tested by Arjun Nair_](https://discord.com/channels/654774470652723220/689220116801650811/926327809729769472)
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0%20%282021-12-30%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2021-12-31%7D%7BNair,%20Arjun%7D%7BZX%20Spectrum%20+%20Issue%204B%20%23A02-026084%3B%20CPU%20SGS%20Z8400AB1%3B%20ULA%206C001E-7%7D.jpg)
