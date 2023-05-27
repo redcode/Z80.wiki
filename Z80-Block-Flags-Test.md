@@ -327,6 +327,12 @@ _Tested by Ricardo Martínez Cantero_
 
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066790139948441671/imagen.png)
 
+### v5.0-beta: MME 80A-CPU / Profi
+
+[_Tested by azesmbog_](https://discord.com/channels/654774470652723220/689220116801650811/930565042770944090)
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0-beta%20%282022-01-11%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-01-11%7D%7Bazesmbog%7D%7BProfi%3B%20CPU%20MME%2080A-CPU%7D.png)
+
 ### v4.0: SGS Z8400AB1 / ZX Spectrum 48K Issue 3B
 
 [_Tested by Magnus Krook_](https://spectrumcomputing.co.uk/forums/viewtopic.php?p=83157#p83157)
