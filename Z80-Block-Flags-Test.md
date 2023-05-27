@@ -333,6 +333,12 @@ _Tested by Ricardo Martínez Cantero_
 
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0-beta%20%282022-01-11%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-01-11%7D%7Bazesmbog%7D%7BProfi%3B%20CPU%20MME%2080A-CPU%7D.png)
 
+### v4.0: SGS Z8400AB1 / ZX Spectrum + Issue 4B
+
+[_Tested by Arjun Nair_](https://discord.com/channels/654774470652723220/689220116801650811/926856473907187752)
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.0%20%282022-01-01%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2021-01-01%7D%7BNair,%20Arjun%7D%7BZX%20Spectrum%20+%20Issue%204B%20%23A02-026084%3B%20CPU%20SGS%20Z8400AB1%3B%20ULA%206C001E-7%7D.jpg)
+
 ### v4.0: SGS Z8400AB1 / ZX Spectrum 48K Issue 3B
 
 [_Tested by Magnus Krook_](https://spectrumcomputing.co.uk/forums/viewtopic.php?p=83157#p83157)
