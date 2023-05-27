@@ -327,7 +327,7 @@ _Tested by Ricardo Martínez Cantero_
 
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066790139948441671/imagen.png)
 
-### v4.0: SGS Z8400AB1
+### v4.0: SGS Z8400AB1 / ZX Spectrum 48K Issue 3B
 
 [_Tested by Magnus Krook_](https://spectrumcomputing.co.uk/forums/viewtopic.php?p=83157#p83157)
 
