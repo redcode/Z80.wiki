@@ -331,4 +331,5 @@ _Tested by Ricardo Martínez Cantero_
 
 [_Tested by Magnus Krook_](https://spectrumcomputing.co.uk/forums/viewtopic.php?p=83157#p83157)
 
-![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.0%20%282022-01-01%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-01-06%7D%7BKrook,%20Magnus%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20SGS%20Z8400AB1%7D.jpg)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.0%20%282022-01-01%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-01-06%7D%7BKrook,%20Magnus%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20SGS%20Z8400AB1%7D%5Bsmall%5D.png)
+
