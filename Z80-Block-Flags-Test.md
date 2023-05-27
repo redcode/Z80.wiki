@@ -357,6 +357,12 @@ _Tested by Ricardo Martínez Cantero_
 
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.0%20%282022-01-01%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-01-06%7D%7BKrook,%20Magnus%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20SGS%20Z8400AB1%7D%5Bsmall%5D.png)
 
+### v4.0: Zilog Z84C0010PEC / ZX Evolution
+
+[_Tested by Dmitry Bystrov_](https://discord.com/channels/654774470652723220/689220116801650811/927841921391550484)
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.0%20%282022-01-01%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-01-04%7D%7BBystrov,%20Dmitry%7D%7BZX%20Evolution%3B%20CPU%20Zilog%20Z84C0010PEC%7D%5Bcropped%5D.png)
+
 ### v4.0: Zilog Z84C1516FSC / Sprinter
 
 [_Tested by Anatoly Beliansky_](https://discord.com/channels/762777907927842818/864937614989983774/927841821575487519)
