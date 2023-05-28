@@ -1,0 +1,55 @@
+**Platform:** ZX Spectrum  
+**Author:** Rak, Patrik  
+**License:** MIT  
+**Links:** [GitHub](https://github.com/raxoft/z80test)
+
+<table>
+	<tr>
+		<th>Version</th>
+		<th>Release date</th>
+		<th>Links</th>
+		<th>Download</th>
+	<tr>
+	<tr>
+		<td>v1.1</td>
+		<td>2022-01-16</td>
+		<td><a href="Zilog Z80 CPU Test Suite v1.1 (2022-01-16)(Rak, Patrik)[!].zip">Discord post</a></td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.1%20%282022-01-16%29%28Rak,%20Patrik%29%5B%21%5D.zip">zip</a>
+			<sub><sup>(hosted)</sup></sub>
+		</td>
+	</tr>
+	<tr>
+		<td>v1.1rc1</td>
+		<td>2022-01-13</td>
+		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/931265670052728832">Discord post</a></td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.1rc1%20%282022-01-13%29%28Rak,%20Patrik%29%5B%21%5D.zip">zip</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/931265669851394138/z80tests11rc1.zip">zip</a>
+			<sub><sup>(Discord post)</sup></sub>
+		</td>
+	</tr>
+	<tr>
+		<td>v1.0</td>
+		<td>2012-12-08</td>
+		<td>
+			<a href="https://worldofspectrum.org/forums/discussion/41834">Announcement</a>,
+			<a href="https://github.com/raxoft/z80test/tree/v1.0">GitHub commit</a>
+		</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%5B%21%5D.zip">zip</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://web.archive.org/web/20210401091605id_/http://zxds.raxoft.cz/taps/misc/z80test-1.0.zip">zip</a>
+			<sub><sup>(original URL)</sup></sub> -
+			<a href="https://github.com/raxoft/z80test/releases/download/v1.0/z80test-1.0.zip">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
+		</td>
+	</tr>
+</table>
+
+## Description
+
+## Expected results
+
+## Results on real hardware
