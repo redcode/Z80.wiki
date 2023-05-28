@@ -11,6 +11,22 @@
 		<th>Download</th>
 	<tr>
 	<tr>
+		<td>v1.2</td>
+		<td>2022-01-26</td>
+		<td>
+			<a href="https://github.com/raxoft/z80test/tree/v1.2">GitHub commit</a>,
+			<a href="https://discord.com/channels/654774470652723220/689220116801650811/935957666721849375">Discord post</a>
+		</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%5B%21%5D.zip">zip</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://web.archive.org/web/20221202204115id_/http://zxds.raxoft.cz/taps/misc/z80test-1.2.zip">zip</a>
+			<sub><sup>(original URL)</sup></sub> -
+			<a href="https://github.com/raxoft/z80test/releases/download/v1.2/z80test-1.2.zip">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
+		</td>
+	</tr>
+	<tr>
 		<td>v1.1a</td>
 		<td>2022-01-17</td>
 		<td>
