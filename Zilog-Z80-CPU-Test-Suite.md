@@ -130,6 +130,3 @@
 </table>
 
 ## Results on real hardware
-
-
-## Results on real hardware
