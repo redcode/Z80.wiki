@@ -54,7 +54,7 @@ This suite performs a series of tests to verify the [[MEMPTR]] documents <sup>_(
 
 ## Results on real hardware
 
-### GoldStar Z8400A PS
+### GoldStar Z8400APS
 
 _Tested by Ricardo Martínez Cantero_
 
