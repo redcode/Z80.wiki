@@ -75,3 +75,9 @@ _Tested by Ricardo Martínez Cantero_
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066795675846705223/imagen.png)
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066798763693318284/imagen.png)
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066798820018618429/imagen.png)
+
+### MME 80A-CPU / Profi
+
+[_Tested by azesmbog_](https://discord.com/channels/848534208129138738/848659427527360563/930131055376212009)
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2022-01-10%7D%7Bazesmbog%7D%7BProfi%3B%20CPU%20MME%2080A-CPU%7D.png)
