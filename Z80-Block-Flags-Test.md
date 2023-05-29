@@ -327,13 +327,19 @@ _Tested by Ricardo Martínez Cantero_
 
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066790139948441671/imagen.png)
 
+### v5.0: USSR T34VM1 / Profi
+
+[_Tested by azesmbog_](https://discord.com/channels/654774470652723220/689220116801650811/937474264309846096)
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0%20%282022-01-11%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-01-31%7D%7Bazesmbog%7D%7BProfi%3B%20CPU%20USSR%20T34VM1%7D.jpg)
+
 ### v5.0-beta: Sharp LH0080B / Profi
 
 [_Tested by azesmbog_](https://discord.com/channels/654774470652723220/689220116801650811/934799515888791613)
 
 The erroneous values are possibly due to the CPU being in turbo mode.
 
-![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0%20%282022-01-11%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-01-23%7D%7Bazesmbog%7D%7BProfi%3B%20CPU%20Sharp%20LH0080B%7D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0-beta%20%282022-01-11%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-01-23%7D%7Bazesmbog%7D%7BProfi%3B%20CPU%20Sharp%20LH0080B%7D.png)
 
 ### v5.0-beta: MME 80A-CPU / Profi
 
