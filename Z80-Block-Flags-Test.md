@@ -100,10 +100,7 @@
 		<td align="center">2: IN #00FE IO</td>
 	</tr>
 	<tr>
-		<td align="center">
-			Snow OFF<br>
-			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%2048K%20-%201%20-%20Snow%20Effect%20NOP%20-%20Snow%20OFF.gif">
-		</td>
+		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%2048K%20-%201%20-%20Snow%20Effect%20NOP%20-%20Snow%20OFF.gif"></td>
 		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%2048K%20-%202%20-%20IN%20%2300FE%20IO.gif"></td>
 	</tr>
 	<tr>
