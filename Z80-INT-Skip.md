@@ -147,11 +147,13 @@ It's running long blocks of the particular instruction or prefix bytes for rough
 		<td>v4.0</td>
 	</tr>
 	<tr>
-		<td>
+		<td valign="top">
 			Zilog NMOS<br>
-			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20INT%20Skip%20v4.1%20%282023-05-21%29%28Helcmanovsky%2C%20Peter%29.gif">
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20INT%20Skip%20v4.1%20%282023-05-21%29%28Helcmanovsky%2C%20Peter%29%20-%20Zilog%20NMOS.gif"><br>
+			Zilog CMOS<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20INT%20Skip%20v4.1%20%282023-05-21%29%28Helcmanovsky%2C%20Peter%29%20-%20Zilog%20CMOS.gif"><br>
 		</td>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20INT%20Skip%20v4.0%20%282023-05-21%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
+		<td valign="top"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20INT%20Skip%20v4.0%20%282023-05-21%29%28Helcmanovsky%2C%20Peter%29.gif"></td>
 	</tr>
 	<tr>
 		<td>vX.27K</td>
