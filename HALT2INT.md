@@ -143,5 +143,6 @@
 
 [_Tested by Matthew London_](https://discord.com/channels/654774470652723220/689220116801650811/1115997915387805706)
 
-The machine was pre-cooled. The test is shown at the end of the video. It was used to confirm that [BBG](https://github.com/redcode/ZXSpectrum/wiki/BBG) was run with late timings:  
+The machine was pre-cooled. The test is shown at the end of the video. It was used to confirm that [BBG](https://github.com/redcode/ZXSpectrum/wiki/BBG) was run with late timings:
+
 https://www.youtube.com/watch?v=b5GoVUWfksE
