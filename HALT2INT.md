@@ -136,3 +136,12 @@
 		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28alpha%29%20%282021-09-19%29%28Woodmass%2C%20Mark%29.gif"></td>
 	</tr>
 </table>
+
+## Results on real hardware
+
+### v3: SGS Z8400AB1 / ZX Spectrum 48K Issue 6A, ULA 6C001E-7
+
+[_Tested by Matthew London_](https://discord.com/channels/654774470652723220/689220116801650811/1115997915387805706)
+
+The machine was pre-cooled. The test is shown at the end of the video. It was used to confirm that [BBG](https://github.com/redcode/ZXSpectrum/wiki/BBG) was run with late timings:  
+https://www.youtube.com/watch?v=b5GoVUWfksE
