@@ -119,15 +119,35 @@
 		<td>From v2 to v3</td>
 		<td>From beta.2 to v1</td>
 	<tr>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20v2%20%282021-09-26%29%28Woodmass%2C%20Mark%29.gif"></td>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta.2%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29.gif"></td>
+		<td>
+			Early timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20v2%20%282021-09-26%29%28Woodmass%2C%20Mark%29%20-%20Early%20Timings.gif"><br>
+			Late timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20v2%20%282021-09-26%29%28Woodmass%2C%20Mark%29%20-%20Late%20Timings.gif"><br>
+		</td>
+		<td>
+			Early timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta.2%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29%20-%20Early%20Timings.gif"><br>
+			Late timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta.2%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29%20-%20Late%20Timings.gif"><br>
+		</td>
 	</tr>
 	<tr>
 		<td>beta.1</td>
 		<td>beta</td>
 	</tr>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta.1%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29.gif"></td>
-		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta%29%20%282021-09-19%29%28Woodmass%2C%20Mark%29.gif"></td>
+		<td>
+			Early timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta.1%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29%20-%20Early%20Timings.gif"><br>
+			Late timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta.1%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29%20-%20Late%20Timings.gif"><br>
+		</td>
+		<td>
+			Early timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta%29%20%282021-09-19%29%28Woodmass%2C%20Mark%29%20-%20Early%20Timings.gif"><br>
+			Late timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/HALT2INT%20%28beta%29%20%282021-09-19%29%28Woodmass%2C%20Mark%29%20-%20Late%20Timings.gif"><br>
+		</td>
 	</tr>
 	<tr>
 		<td>alpha</td>
