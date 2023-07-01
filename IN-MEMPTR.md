@@ -16,7 +16,7 @@
 
 ## Results on real hardware
 
-### SGS Z8400AB1 / ZX Spectrum + Issue 4B
+### SGS Z8400AB1 / ZX Spectrum + (Issue 4B)
 
 [_Tested by Arjun Nair_](https://discord.com/channels/654774470652723220/689220116801650811/922365513168986112)
 
