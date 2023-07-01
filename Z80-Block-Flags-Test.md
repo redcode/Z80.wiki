@@ -359,13 +359,13 @@ The erroneous values are possibly due to the CPU being in turbo mode.
 
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+%20%282022-01-06%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-01-09%7D%7Bazesmbog%7D%7BProfi%3B%20CPU%2080A-CPU%7D.png)
 
-### v4.0: SGS Z8400AB1 / ZX Spectrum + Issue 4B
+### v4.0: SGS Z8400AB1 / ZX Spectrum + (Issue 4B)
 
 [_Tested by Arjun Nair_](https://discord.com/channels/654774470652723220/689220116801650811/926856473907187752)
 
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.0%20%282022-01-01%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2021-01-01%7D%7BNair,%20Arjun%7D%7BZX%20Spectrum%20+%20Issue%204B%20%23A02-026084%3B%20CPU%20SGS%20Z8400AB1%3B%20ULA%206C001E-7%7D.jpg)
 
-### v4.0: SGS Z8400AB1 / ZX Spectrum 48K Issue 3B
+### v4.0: SGS Z8400AB1 / ZX Spectrum 48K (Issue 3B)
 
 [_Tested by Magnus Krook_](https://spectrumcomputing.co.uk/forums/viewtopic.php?p=83157#p83157)
 
@@ -383,7 +383,7 @@ The erroneous values are possibly due to the CPU being in turbo mode.
 
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.0%20%282022-01-01%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-01-04%7D%7BBeliansky,%20Anatoly%7D%7BSprinter%3B%20CPU%20Zilog%20Z84C1516FSC%7D%5Bsmall%5D.png)
 
-### v3.0+: SGS Z8400AB1 / ZX Spectrum + Issue 4B
+### v3.0+: SGS Z8400AB1 / ZX Spectrum + (Issue 4B)
 
 [_Tested by Arjun Nair_](https://discord.com/channels/654774470652723220/689220116801650811/926700063324012544)
 
@@ -392,19 +392,19 @@ With Kempston Joistick Interface attached:
 Without Kempston Joistick Interface attached:  
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v3.0+%20%282022-01-01%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2021-01-01%7D%7BNair,%20Arjun%7D%7BZX%20Spectrum%20+%20Issue%204B%20%23A02-026084%3B%20CPU%20SGS%20Z8400AB1%3B%20ULA%206C001E-7%7D%20%232%20without%20Kempston.jpg)
 
-### v2.0: Zilog Z8400APS / ZX Spectrum 48K Issue 4S
+### v2.0: Zilog Z8400APS / ZX Spectrum 48K (Issue 4S)
 
 [_Tested by Oli Wilkinson_](https://discord.com/channels/654774470652723220/689220116801650811/926402669835333694)
 
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0%20%282021-12-30%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2021-12-31%7D%7BWilkinson,%20Oli%7D%7BZX%20Spectrum%2048K%20Issue%204S%3B%20CPU%20Zilog%20Z8400APS%3B%20ULA%206C001E-7%7D.jpg)
 
-### v2.0: SGS Z8400AB1 / ZX Spectrum + Issue 4B
+### v2.0: SGS Z8400AB1 / ZX Spectrum + (Issue 4B)
 
 [_Tested by Arjun Nair_](https://discord.com/channels/654774470652723220/689220116801650811/926327809729769472)
 
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v2.0%20%282021-12-30%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2021-12-31%7D%7BNair,%20Arjun%7D%7BZX%20Spectrum%20+%20Issue%204B%20%23A02-026084%3B%20CPU%20SGS%20Z8400AB1%3B%20ULA%206C001E-7%7D.jpg)
 
-### v1.0: SGS Z8400AB1 / ZX Spectrum + Issue 4B
+### v1.0: SGS Z8400AB1 / ZX Spectrum + (Issue 4B)
 
 [_Tested by Arjun Nair_](https://discord.com/channels/654774470652723220/689220116801650811/925250719429324860)
 
