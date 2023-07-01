@@ -16,7 +16,7 @@
 
 ## Results on real hardware
 
-### Zilog Z8400APS / ZX Spectrum 48K Issue 4S
+### Zilog Z8400APS / ZX Spectrum 48K (Issue 4S)
 
 [_Tested by Oli Wilkinson_](https://discord.com/channels/654774470652723220/689220116801650811/892305259660185651)
 
