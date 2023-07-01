@@ -159,7 +159,7 @@
 
 ## Results on real hardware
 
-### v3: SGS Z8400AB1 / ZX Spectrum 48K Issue 6A, ULA 6C001E-7
+### v3: SGS Z8400AB1 / ZX Spectrum 48K (Issue 6A, ULA 6C001E-7)
 
 [_Tested by Matthew London_](https://discord.com/channels/654774470652723220/689220116801650811/1115997915387805706)
 
