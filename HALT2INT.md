@@ -171,4 +171,4 @@ https://www.youtube.com/watch?v=b5GoVUWfksE
 
 [_Tested by Víctor Iborra_](https://discord.com/channels/654774470652723220/689220116801650811/1126123228188905556)
 
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1126123227765293066/rn_image_picker_lib_temp_a078834f-5f27-442a-b8cf-b5e2b60c68c1.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/HALT2INT%20v3%20%282022-01-04%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-07-05%7D%7BIborra,%20Víctor%7D%7BZX%20Spectrum%20+2%20ES%7D%5Bsmall%5D.jpg)
