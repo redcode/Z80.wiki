@@ -114,8 +114,9 @@
 
 ## Expected results
 
+### ZX Spectrum 48K
+
 <table>
-	<tr><th colspan="2" rowspan="2">ZX Spectrum 48K</th></tr><tr></tr>
 	<tr>
 		<td>From v2 to v3</td>
 		<td>From beta.2 to v1</td>
