@@ -166,3 +166,9 @@
 The machine was pre-cooled. The test is shown at the end of the video. It was used to confirm that [BBG](https://github.com/redcode/ZXSpectrum/wiki/BBG) was run with late timings.
 
 https://www.youtube.com/watch?v=b5GoVUWfksE
+
+### v3: ZX Spectrum +2 (ES)
+
+[_Tested by Víctor Iborra_](https://discord.com/channels/654774470652723220/689220116801650811/1126123228188905556)
+
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1126123227765293066/rn_image_picker_lib_temp_a078834f-5f27-442a-b8cf-b5e2b60c68c1.png)
