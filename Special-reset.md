@@ -8,8 +8,7 @@ Although not mentioned in [[Zilog databooks|Technical literature#documents]] the
 
 The patent document should be downloaded to learn more about the intended application of the special reset. It enables breakpoints whilst debugging Z80 code that preserve the complete state of the system, except for PC which is easily saved. Nothing is put on the stack, unlike when taking a "snapshot" using the [[non-maskable interrupt|Interrupts#non-maskable-interrupt-nmi]] (possibly destroying data) and in any case the $\overline{\texttt{NMI}}$ pin might not be available. Sharing the same 64K address space means the memory containing the monitoring program is not available to the user during development but changes to assembly code to cater for this are normally trivial.
 
-> [!NOTE]
-> I used such a development system, a Zilog In-Circuit Emulator ([ICE](https://en.wikipedia.org/wiki/In-circuit_emulation)), whilst working for [Memotech](https://en.wikipedia.org/wiki/Memotech) at Oxford and Witney thirty years ago. I was unaware of the special reset and the crucial part it played in the ICE until a few weeks ago.
+> **Note**: I used such a development system, a Zilog In-Circuit Emulator ([ICE](https://en.wikipedia.org/wiki/In-circuit_emulation)), whilst working for [Memotech](https://en.wikipedia.org/wiki/Memotech) at Oxford and Witney thirty years ago. I was unaware of the special reset and the crucial part it played in the ICE until a few weeks ago.
 
 ## How the special reset is generated
 
