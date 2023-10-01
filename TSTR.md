@@ -12,5 +12,3 @@
 ## Description
 
 ## Expected results
-
-![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/TSTR%20%281998%29%28Gimeno%20Fortea,%20Pedro%29.gif)
