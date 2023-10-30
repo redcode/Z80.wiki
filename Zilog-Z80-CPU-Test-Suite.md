@@ -45,10 +45,15 @@
 	<tr>
 		<td>v1.1</td>
 		<td>2022-01-16</td>
-		<td><a href="Zilog Z80 CPU Test Suite v1.1 (2022-01-16)(Rak, Patrik)[!].zip">Discord post</a></td>
+		<td>
+			<a href="https://github.com/raxoft/z80test/tree/v1.1">GitHub commit</a>,
+			<a href="https://discord.com/channels/654774470652723220/689220116801650811/932246649089163294">Discord post</a>
+		</td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.1%20%282022-01-16%29%28Rak,%20Patrik%29%5B%21%5D.zip">zip</a>
-			<sub><sup>(hosted)</sup></sub>
+			<sub><sup>(hosted)</sup></sub> -
+			<strike><a href="https://github.com/raxoft/z80test/releases/download/v1.1/z80test-1.1.zip">zip</a></strike>
+			<sub><sup>(GitHub)</sup></sub>
 		</td>
 	</tr>
 	<tr>
