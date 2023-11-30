@@ -72,7 +72,7 @@ The following table shows the instructions that affect the state of the MEMPTR r
 			<a href="Instruction-set#lddr"><code>lddr</code></a>
 		</td>
 		<td>
-			<i>if</i> <code>(bc<sub>o</sub>)</code>:<br>
+			<i>if</i> <code>bc<sub>o</sub></code>:<br>
 				&emsp;<code>pc<sub>i</sub> + 1</code>
 		</td>
 	</tr>
@@ -181,36 +181,60 @@ The following table shows the instructions that affect the state of the MEMPTR r
 		<td><code>bc + 1</code></td>
 	</tr>
 	<tr>
-		<td>
-			<a href="Instruction-set#ini"><code>ini</code></a><br>
-			<a href="Instruction-set#inir"><code>inir</code></a>
-		</td>
+		<td><a href="Instruction-set#ini"><code>ini</code></a><br></td>
 		<td><code>bc<sub>i</sub> + 1</code></td>
 	</tr>
 	<tr>
+		<td><a href="Instruction-set#inir"><code>inir</code></a></td>
 		<td>
-			<a href="Instruction-set#ind"><code>ind</code></a><br>
-			<a href="Instruction-set#indr"><code>indr</code></a>
+			<i>if</i> <code>b<sub>o</sub></code>:<br>
+				&emsp;<code>pc<sub>i</sub> + 1</code><br>
+			<i>else</i>:<br>
+				&emsp;<code>bc<sub>i</sub> + 1</code>
 		</td>
+	</tr>
+	<tr>
+		<td><a href="Instruction-set#ind"><code>ind</code></a><br></td>
 		<td><code>bc<sub>i</sub> - 1</code></td>
+	</tr>
+	<tr>
+		<td><a href="Instruction-set#indr"><code>indr</code></a></td>
+		<td>
+			<i>if</i> <code>b<sub>o</sub></code>:<br>
+				&emsp;<code>pc<sub>i</sub> + 1</code><br>
+			<i>else</i>:<br>
+				&emsp;<code>bc<sub>i</sub> - 1</code>
+		</td>
 	</tr>
 	<tr>
 		<td><a href="Instruction-set#out-bytea"><code>out (BYTE),a</code></a></td>
 		<td><code>(a << 8) | ((BYTE + 1) & FFh)</code></td>
 	</tr>
 	<tr>
-		<td>
-			<a href="Instruction-set#outi"><code>outi</code></a><br>
-			<a href="Instruction-set#otir"><code>otir</code></a>
-		</td>
+		<td><a href="Instruction-set#outi"><code>outi</code></a><br></td>
 		<td><code>bc<sub>o</sub> + 1</code></td>
 	</tr>
 	<tr>
+		<td><a href="Instruction-set#otir"><code>otir</code></a></td>
 		<td>
-			<a href="Instruction-set#outd"><code>outd</code></a><br>
-			<a href="Instruction-set#otdr"><code>otdr</code></a>
+			<i>if</i> <code>b<sub>o</sub></code>:<br>
+				&emsp;<code>pc<sub>i</sub> + 1</code><br>
+			<i>else</i>:<br>
+				&emsp;<code>bc<sub>o</sub> + 1</code>
 		</td>
+	</tr>
+	<tr>
+		<td><a href="Instruction-set#outd"><code>outd</code></a><br></td>
 		<td><code>bc<sub>o</sub> - 1</code></td>
+	</tr>
+	<tr>
+		<td><a href="Instruction-set#otdr"><code>otdr</code></a></td>
+		<td>
+			<i>if</i> <code>b<sub>o</sub></code>:<br>
+				&emsp;<code>pc<sub>i</sub> + 1</code><br>
+			<i>else</i>:<br>
+				&emsp;<code>bc<sub>o</sub> - 1</code>
+		</td>
 	</tr>
 </table>
 
