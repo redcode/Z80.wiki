@@ -118,11 +118,14 @@
 		<td><a href="https://worldofspectrum.org/forums/discussion/34574">RAND USR that doesn't work in emulators and clones</a></td>
 	</tr>
 	<tr>
-		<td rowspan="2" valign="top"><a href="https://spectrumcomputing.co.uk/forums/">Spectrum Computing</a></td>
+		<td rowspan="3" valign="top"><a href="https://spectrumcomputing.co.uk/forums/">Spectrum Computing</a></td>
 		<td><a href="https://spectrumcomputing.co.uk/forums/viewtopic.php?t=6102">Z80 Block Flags Test for the "recently" discovered behavior of the block instructions of the Z80 CPU</a></td>
 	</tr>
 	<tr>
 		<td><a href="https://spectrumcomputing.co.uk/forums/viewtopic.php?t=7086">New discovery on Z80 interrupts</a></td>
+	</tr>
+	<tr>
+		<td><a href="https://spectrumcomputing.co.uk/forums/viewtopic.php?t=10555">New discovery on Z80 I/O block instructions</a></td>
 	</tr>
 	<tr>
 		<td rowspan="2" valign="top"><a href="https://zx-pk.ru/forum.php">ZX-PK.ru: Speccy наш выбор</a></td>
