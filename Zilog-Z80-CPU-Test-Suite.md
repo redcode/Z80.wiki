@@ -372,8 +372,6 @@
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1181205167488639006)
 
-[aaa](https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20Doc%20%5B1%20of%208%5D.jpg)
-
 <table>
 	<tr>
 		<td>z80doc.tap</td>
