@@ -107,93 +107,93 @@
 <table>
 	<tr><th colspan="3" rowspan="2">v1.2a</th></tr><tr></tr>
 	<tr>
-		<td>z80full.tap</td>
 		<td>z80doc.tap</td>
+		<td>z80docflags.tap</td>
+		<td>z80memptr.tap</td>
+	</tr>
+	<tr>
+		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2a%20%282023-12-02%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Doc.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2a%20%282023-12-02%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Doc%20Flags.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2a%20%282023-12-02%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20MEMPTR.gif"></td>
+	</tr>
+	<tr>
+		<td>z80full.tap</td>
 		<td>z80flags.tap</td>
+		<td>z80ccf.tap</td>
 	</tr>
 	<tr>
 		<td>
 			Zilog<br>
 			<img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2a%20%282023-12-02%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Full.gif">
 		</td>
-		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2a%20%282023-12-02%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Doc.gif"></td>
 		<td>
 			Zilog<br>
 			<img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2a%20%282023-12-02%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Flags.gif">
 		</td>
-	</tr>
-	<tr>
-		<td>z80docflags.tap</td>
-		<td>z80ccf.tap</td>
-		<td>z80memptr.tap</td>
-	</tr>
-	<tr>
-		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2a%20%282023-12-02%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Doc%20Flags.gif"></td>
 		<td>
 			Zilog<br>
 			<img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2a%20%282023-12-02%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20CCF.gif">
 		</td>
-		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2a%20%282023-12-02%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20MEMPTR.gif"></td>
 	</tr>
 	<tr><th colspan="3" rowspan="2">v1.2</th></tr><tr></tr>
 	<tr>
-		<td>z80full.tap</td>
 		<td>z80doc.tap</td>
+		<td>z80docflags.tap</td>
+		<td>z80memptr.tap</td>
+	</tr>
+	<tr>
+		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Doc.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Doc%20Flags.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20MEMPTR.gif"></td>
+	</tr>
+	<tr>
+		<td>z80full.tap</td>
 		<td>z80flags.tap</td>
+		<td>z80ccf.tap</td>
 	</tr>
 	<tr>
 		<td>
 			Zilog<br>
 			<img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Full.gif">
 		</td>
-		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Doc.gif"></td>
 		<td>
 			Zilog<br>
 			<img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Flags.gif">
 		</td>
-	</tr>
-	<tr>
-		<td>z80docflags.tap</td>
-		<td>z80ccf.tap</td>
-		<td>z80memptr.tap</td>
-	</tr>
-	<tr>
-		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Doc%20Flags.gif"></td>
 		<td>
 			Zilog<br>
 			<img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20CCF.gif">
 		</td>
-		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20MEMPTR.gif"></td>
 	</tr>
 	<tr><th colspan="3" rowspan="2">v1.0</th></tr><tr></tr>
 	<tr>
-		<td>z80full.tap</td>
 		<td>z80doc.tap</td>
+		<td>z80docflags.tap</td>
+		<td>z80memptr.tap</td>
+	</tr>
+	<tr>
+		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Doc.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Doc%20Flags.gif"></td>
+		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20MEMPTR.gif"></td>
+	</tr>
+	<tr>
+		<td>z80full.tap</td>
 		<td>z80flags.tap</td>
+		<td>z80ccf.tap</td>
 	</tr>
 	<tr>
 		<td>
 			Zilog<br>
 			<img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Full.gif">
 		</td>
-		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Doc.gif"></td>
 		<td>
 			Zilog<br>
 			<img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Flags.gif">
 		</td>
-	</tr>
-	<tr>
-		<td>z80docflags.tap</td>
-		<td>z80ccf.tap</td>
-		<td>z80memptr.tap</td>
-	</tr>
-	<tr>
-		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Doc%20Flags.gif"></td>
 		<td>
 			Zilog<br>
 			<img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20CCF.gif">
 		</td>
-		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20MEMPTR.gif"></td>
 	</tr>
 </table>
 
