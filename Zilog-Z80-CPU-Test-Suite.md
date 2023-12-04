@@ -201,7 +201,7 @@
 
 ### v1.2: Zilog / ZX Spectrum 48K (Issue 3B)
 
-[_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1180225031729582160)
+[_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1180906267817021460)
 
 <table>
 	<tr>
