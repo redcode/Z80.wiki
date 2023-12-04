@@ -199,6 +199,89 @@
 
 ## Results on real hardware
 
+### v1.2: Zilog / ZX Spectrum 48K (Issue 3B)
+
+[_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1180225031729582160)
+
+<table>
+	<tr>
+		<td>z80doc.tap</td>
+		<td>z80docflags.tap</td>
+		<td>z80memptr.tap</td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20%5B1%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20%5B2%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20%5B3%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20%5B4%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20%5B5%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20%5B6%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20%5B7%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20%5B8%20of%208%5D.jpg"><br>
+		</td>
+		<td valign="top">
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20Flags%20%5B1%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20Flags%20%5B2%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20Flags%20%5B3%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20Flags%20%5B4%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20Flags%20%5B5%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20Flags%20%5B6%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20Flags%20%5B7%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Doc%20Flags%20%5B8%20of%208%5D.jpg"><br>
+		</td>
+		<td valign="top">
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20MEMPTR%20%5B1%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20MEMPTR%20%5B2%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20MEMPTR%20%5B3%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20MEMPTR%20%5B4%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20MEMPTR%20%5B5%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20MEMPTR%20%5B6%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20MEMPTR%20%5B7%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20MEMPTR%20%5B8%20of%208%5D.jpg"><br>
+		</td>
+	</tr>
+	<tr>
+		<td>z80full.tap</td>
+		<td>z80flags.tap</td>
+		<td>z80ccf.tap</td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Full%20%5B1%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Full%20%5B2%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Full%20%5B3%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Full%20%5B4%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Full%20%5B5%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Full%20%5B6%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Full%20%5B7%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Full%20%5B8%20of%208%5D.jpg"><br>
+		</td>
+		<td valign="top">
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Flags%20%5B1%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Flags%20%5B2%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Flags%20%5B3%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Flags%20%5B4%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Flags%20%5B5%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Flags%20%5B6%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Flags%20%5B7%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20Flags%20%5B8%20of%208%5D.jpg"><br>
+		</td>
+		<td valign="top">
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20CCF%20%5B1%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20CCF%20%5B2%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20CCF%20%5B3%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20CCF%20%5B4%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20CCF%20%5B5%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20CCF%20%5B6%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20CCF%20%5B7%20of%208%5D.jpg"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20CCF%20%5B8%20of%208%5D.jpg"><br>
+		</td>
+	</tr>
+	<tr><td colspan="3">z80ccfscr.tap</td></tr>
+	<tr><td colspan="3"><a target="_blank" href="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20CCF%20Scr.mp4">Video</a></td></tr>
+</table>
+
 ### v1.2: NEC D780C-1 / ZX Spectrum 48K (Issue 3, ULA 6C001E-6)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1180225031729582160)
