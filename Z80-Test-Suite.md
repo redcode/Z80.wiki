@@ -56,7 +56,7 @@ This suite performs a series of tests to verify the [[MEMPTR]] documents <sup>_(
 
 ### GoldStar Z8400APS
 
-_Tested by Ricardo Martínez Cantero_
+[_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066780796435837058)
 
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066780796012199996/imagen.png)
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066783700261548112/imagen.png)
@@ -67,7 +67,7 @@ _Tested by Ricardo Martínez Cantero_
 
 ### Mostek MK3880N-4
 
-_Tested by Ricardo Martínez Cantero_
+[_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066794919571763220)
 
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066794919303315497/imagen.png)
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066794981551001641/imagen.png)
