@@ -462,3 +462,12 @@
 	<tr><td>z80ccfscr.tap</td></tr>
 	<tr><td><img src="https://cdn.discordapp.com/attachments/981509193439780895/1066785169626894446/imagen.png"></td></tr>
 </table>
+
+### v1.2: Mostek MK3880N-4
+
+[_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066790668871151677)
+
+<table>
+	<tr><td>z80ccfscr.tap</td></tr>
+	<tr><td><img src="https://cdn.discordapp.com/attachments/981509193439780895/1066790668975997070/imagen.png"></td></tr>
+</table>
