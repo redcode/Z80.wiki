@@ -79,7 +79,7 @@
 
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066776930130604152/imagen.png)
 
-### 2023-04-30 version: GSS Z8400APS
+### 2023-04-30 version: GSS Z8400APS/8511
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1180906267817021460)
 
