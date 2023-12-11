@@ -83,7 +83,16 @@
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1180906267817021460)
 
-The test fails because it needs 48K timings and the testing machine is 128K.
+The test fails because it requires 48K timings and the testing machine has 128K timings.
 
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1183803760703709184/IFF2_48.jpg)
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1183803761630662736/IFF2_128.jpg)
+
+### Zilog Z8400APS/8622 / ZX Spectrum +2 (ES, Z70500 Iss 3)
+
+[_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1183834634233053284)
+
+The test fails because it requires 48K timings and the testing machine has +2 timings.
+
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1183834631708098580/IFF2_Zilog_48.jpg)
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1183834632660209734/IFF2_Zilog_128.jpg)
