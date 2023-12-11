@@ -73,7 +73,7 @@
 
 ## Results on real hardware
 
-### 2021 versions: GoldStar Z8400A PS
+### 2021 versions: GoldStar Z8400APS
 
 _Tested by Ricardo Martínez Cantero_
 
