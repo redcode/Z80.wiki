@@ -73,12 +73,6 @@
 
 ## Results on real hardware
 
-### 2021 versions: GoldStar Z8400APS
-
-[_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066776930306768936)
-
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066776930130604152/imagen.png)
-
 ### 2023-04-30 version: GSS Z8400APS/8511 / ZX Spectrum + 128K (ES, Version 2-1, ULA 7K010E5)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1180906267817021460)
@@ -88,7 +82,7 @@ The test fails because it requires 48K timings and the testing machine has 128K 
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1183803760703709184/IFF2_48.jpg)
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1183803761630662736/IFF2_128.jpg)
 
-### Zilog Z8400APS/8622 / ZX Spectrum +2 (ES, Z70500 Iss 3)
+### 2023-04-30 version: Zilog Z8400APS/8622 / ZX Spectrum +2 (ES, Z70500 Iss 3)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1183834634233053284)
 
@@ -96,3 +90,9 @@ The test fails because it requires 48K timings and the testing machine has +2 ti
 
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1183834631708098580/IFF2_Zilog_48.jpg)
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1183834632660209734/IFF2_Zilog_128.jpg)
+
+### 2021 versions: GoldStar Z8400APS
+
+[_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066776930306768936)
+
+![img](https://cdn.discordapp.com/attachments/981509193439780895/1066776930130604152/imagen.png)
