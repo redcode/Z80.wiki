@@ -75,6 +75,6 @@
 
 ### 2021 versions: GoldStar Z8400APS
 
-_Tested by Ricardo Martínez Cantero_
+[_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066776930306768936)
 
 ![img](https://cdn.discordapp.com/attachments/981509193439780895/1066776930130604152/imagen.png)
