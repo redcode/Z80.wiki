@@ -13,6 +13,7 @@
 * [[HALT Contention Test]]
 * [[HALT2INT]]
 * [[IFF2 Bug]]
+* [[IFF2 Bug 128K]]
 * [[IN-MEMPTR]]
 * [[LD A,R Test 2]]
 * [[SCF]]
