@@ -180,17 +180,17 @@ It's running long blocks of the particular instruction or prefix bytes for rough
 
 ## Results on real hardware
 
-### v4.1: Zilog Z8400APS/8622 / ZX Spectrum +2 (ES, Z70500 Iss 3)
-
-[_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1183847969020194836)
-
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1183847966352613406/plus2_int.jpg)
-
 ### v4.1: GSS Z8400APS/8511 / ZX Spectrum + 128K (ES, Version 2-1, ULA 7K010E5)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1183847969020194836)
 
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1183847967770300537/toast_int.jpg)
+
+### v4.1: Zilog Z8400APS/8622 / ZX Spectrum +2 (ES, Z70500 Iss 3)
+
+[_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1183847969020194836)
+
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1183847966352613406/plus2_int.jpg)
 
 ### v2.1: USSR T34VM1
 
