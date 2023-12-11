@@ -453,3 +453,12 @@
 	<tr><td colspan="3">z80ccfscr.tap</td></tr>
 	<tr><td colspan="3"><a target="_blank" href="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20Scr.mp4">Video</a></td></tr>
 </table>
+
+### v1.2: GoldStar Z8400APS
+
+[_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066785169782100009)
+
+<table>
+	<tr><td>z80ccfscr.tap</td></tr>
+	<tr><td><img src="https://cdn.discordapp.com/attachments/981509193439780895/1066785169626894446/imagen.png"></td></tr>
+</table>
