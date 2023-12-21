@@ -15,4 +15,4 @@
 
 ## Expected results
 
-![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Instruction%20Set%20Exerciser%20for%20Spectrum%202%20v0.1%20%282012-11-27%29%28Rak%2C%20Patrik%29.gif)
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20Instruction%20Set%20Exerciser%20for%20Spectrum%202%20v0.1%20%282012-11-27%29%28Rak%2C%20Patrik%29%20-%20Zilog.gif)
