@@ -368,7 +368,7 @@
 	<tr><td colspan="3"><a target="_blank" href="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D%20CCF%20Scr.mp4">Video</a></td></tr>
 </table>
 
-### v1.2: NEC D780C-1 / ZX Spectrum 48K (ES, Issue 6A)
+### v1.2: NEC D780C-1 / ZX Spectrum + (ES, Issue 6A)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1181205167488639006)
 
