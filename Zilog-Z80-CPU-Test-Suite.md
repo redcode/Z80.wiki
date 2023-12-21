@@ -368,7 +368,7 @@
 	<tr><td colspan="3"><a target="_blank" href="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D%20CCF%20Scr.mp4">Video</a></td></tr>
 </table>
 
-### v1.2: NEC D780C-1 / ZX Spectrum + (ES, Issue 6A)
+### v1.2: NEC D780C-1 / ZX Spectrum + (ES Issue 6A)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1181205167488639006)
 
@@ -470,4 +470,59 @@
 <table>
 	<tr><td>z80ccfscr.tap</td></tr>
 	<tr><td><img src="https://cdn.discordapp.com/attachments/981509193439780895/1066790668975997070/imagen.png"></td></tr>
+</table>
+
+### v1.0: Zilog Z8400APS / ZX Spectrum + (Issue 4B, ULA 6C001E-6)
+
+[_Tested by José Ismael Sánchez Ordiñana_](https://jisanchez.com/test-a-dos-placas-de-zx-spectrum)
+
+<table>
+	<tr>
+		<td>z80memptr.tap</td>
+		<td>z80full.tap</td>
+		<td>z80ccf.tap</td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20Issue%204B%3B%20CPU%20Zilog%20Z8400APS%3B%20ULA%206C001E-6%7D%20MEMPTR%20%5B1%20of%202%5D.png"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20Issue%204B%3B%20CPU%20Zilog%20Z8400APS%3B%20ULA%206C001E-6%7D%20MEMPTR%20%5B2%20of%202%5D.png"><br>
+		</td>
+		<td valign="top">
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20Issue%204B%3B%20CPU%20Zilog%20Z8400APS%3B%20ULA%206C001E-6%7D%20Full%20%5B1%20of%202%5D.png"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20Issue%204B%3B%20CPU%20Zilog%20Z8400APS%3B%20ULA%206C001E-6%7D%20Full%20%5B2%20of%202%5D.png"><br>
+		</td>
+		<td valign="top">
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20Issue%204B%3B%20CPU%20Zilog%20Z8400APS%3B%20ULA%206C001E-6%7D%20CCF%20%5B1%20of%202%5D.png"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20Issue%204B%3B%20CPU%20Zilog%20Z8400APS%3B%20ULA%206C001E-6%7D%20CCF%20%5B2%20of%202%5D.png"><br>
+		</td>
+	</tr>
+</table>
+
+### v1.0: NEC D780C-1 / ZX Spectrum + (ES Issue 6A)
+
+[_Tested by José Ismael Sánchez Ordiñana_](https://jisanchez.com/test-a-dos-placas-de-zx-spectrum)
+
+<table>
+	<tr>
+		<td>z80full.tap</td>
+		<td>z80ccf.tap</td>
+	</tr>
+	<tr>
+		<td valign="top">
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20Full%20%5B1%20of%202%5D.png"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20Full%20%5B2%20of%202%5D.png"><br>
+		</td>
+		<td valign="top">
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B01%20of%2010%5D.png"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B02%20of%2010%5D.png"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B03%20of%2010%5D.png"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B04%20of%2010%5D.png"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B05%20of%2010%5D.png"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B06%20of%2010%5D.png"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B07%20of%2010%5D.png"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B08%20of%2010%5D.png"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B09%20of%2010%5D.png"><br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-08%7D%7BSánchez%20Ordi%C3%B1ana,%20Jos%C3%A9%20Ismael%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B10%20of%2010%5D.png"><br>
+		</td>
+	</tr>
 </table>
