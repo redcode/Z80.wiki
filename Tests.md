@@ -30,5 +30,5 @@
 * [[Z80 Instruction Set Exerciser for Spectrum 2]]
 * [[Z80 INT Skip]] &nbsp;[:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 * [[Z80 Test Suite]]
-* [[Z80 XCF Flavor]] &nbsp;[:octocat:](https://github.com/redcode/Z80-XCF-Flavor)
+* [[Z80 XCF Flavor]] &nbsp;[:octocat:](https://github.com/redcode/Z80_XCF_Flavor)
 * [[Zilog Z80 CPU Test Suite]] &nbsp;[:octocat:](https://github.com/raxoft/z80test)
