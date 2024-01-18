@@ -105,7 +105,7 @@
 ## Expected results
 
 <table>
-	<tr><th colspan="3" rowspan="2">v1.2a (Zilog behavior)</th></tr><tr></tr>
+	<tr><th colspan="3" rowspan="2">v1.2a (for Zilog NMOS/CMOS)</th></tr><tr></tr>
 	<tr>
 		<td>z80doc.tap</td>
 		<td>z80docflags.tap</td>
@@ -135,7 +135,7 @@
 			<img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2a%20%282023-12-02%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20CCF.gif">
 		</td>
 	</tr>
-	<tr><th colspan="3" rowspan="2">v1.2 (Zilog behavior)</th></tr><tr></tr>
+	<tr><th colspan="3" rowspan="2">v1.2 (for Zilog NMOS/CMOS)</th></tr><tr></tr>
 	<tr>
 		<td>z80doc.tap</td>
 		<td>z80docflags.tap</td>
@@ -165,7 +165,7 @@
 			<img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20CCF.gif">
 		</td>
 	</tr>
-	<tr><th colspan="3" rowspan="2">v1.0 (Zilog behavior)</th></tr><tr></tr>
+	<tr><th colspan="3" rowspan="2">v1.0 (for Zilog NMOS/CMOS)</th></tr><tr></tr>
 	<tr>
 		<td>z80doc.tap</td>
 		<td>z80docflags.tap</td>
