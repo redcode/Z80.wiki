@@ -109,4 +109,5 @@ This is near impossible to fail at FPGA or emulator, as it would need to add ran
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1036354092508909568)
 
-https://www.youtube.com/watch?v=3W9TN3YrUDs
+* **48K mode:** https://www.youtube.com/watch?v=Qz0HrpdBr2Q
+* **128K mode:** https://www.youtube.com/watch?v=3W9TN3YrUDs
