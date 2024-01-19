@@ -69,14 +69,14 @@
 
 ## Results on real hardware
 
-### Zilog / ZX Spectrum +2A (ES)
-
-[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1036372812102901780)
-
-https://www.youtube.com/watch?v=BxfWfghsbYU
-
 ### Zilog / ZX Spectrum +2A (ES, SN S039755)
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1036372812102901780)
 
 https://www.youtube.com/watch?v=YWb1OU0Udok
+
+### Zilog / ZX Spectrum +2A (ES)
+
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1036372812102901780)
+
+https://www.youtube.com/watch?v=BxfWfghsbYU
