@@ -105,7 +105,7 @@ This is near impossible to fail at FPGA or emulator, as it would need to add ran
 
 ## Results on real hardware
 
-### (Zilog?) / ZX Spectrum +2A (ES) - 128K mode
+### Zilog / ZX Spectrum +2A (ES) - 128K mode
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1036354092508909568)
 
