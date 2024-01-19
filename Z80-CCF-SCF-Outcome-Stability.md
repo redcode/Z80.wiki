@@ -102,3 +102,11 @@ This is near impossible to fail at FPGA or emulator, as it would need to add ran
 		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20CCF-SCF%20Outcome%20Stability%20%28alpha%29%20%282022-01-31%29%28Helcmanovsky,%20Peter%29.gif"></td>
 	</tr>
 </table>
+
+## Results on real hardware
+
+### _Zilog?_ / ZX Spectrum +2A (ES) - 128K mode
+
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1036354092508909568)
+
+https://www.youtube.com/watch?v=3W9TN3YrUDs
