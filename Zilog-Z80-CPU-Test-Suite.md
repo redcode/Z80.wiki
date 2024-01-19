@@ -282,6 +282,18 @@
 	<tr><td colspan="3"><a target="_blank" href="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20CCF%20Scr.mp4">Video</a></td></tr>
 </table>
 
+### v1.2: Zilog / ZX Spectrum +2A (ES, SN S039755)
+
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1036366738889117697)
+
+z80ccfscr.tap: https://www.youtube.com/watch?v=tjJLg37eYJ4
+
+### v1.2: Zilog / ZX Spectrum +2A (ES)
+
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1036370285877801030)
+
+z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
+
 ### v1.2: NEC D780C-1 / ZX Spectrum 48K (Issue 3, ULA 6C001E-6)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1180225031729582160)
