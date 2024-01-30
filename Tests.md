@@ -24,12 +24,12 @@
 * [[Z80 Block Flags Test]] &nbsp;[:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 * [[Z80 CCF/SCF Outcome Stability]] &nbsp;[:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 * [[Z80 DDFD3]]
+* [[Z80 Illegal Instructions Test]]
 * [[Z80 IM1 vs JR]]
 * [[Z80 Initial Condition Retriever]]
 * [[Z80 Instruction Set Exerciser for Spectrum]] &nbsp;[:earth_africa:](https://mdfs.net/Software/Z80/Exerciser/Spectrum)
 * [[Z80 Instruction Set Exerciser for Spectrum 2]]
 * [[Z80 INT Skip]] &nbsp;[:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 * [[Z80 Test Suite]]
-* [[Z80 Illegal Instructions Test]]
 * [[Z80 XCF Flavor]] &nbsp;[:octocat:](https://github.com/redcode/Z80_XCF_Flavor)
 * [[Zilog Z80 CPU Test Suite]] &nbsp;[:octocat:](https://github.com/raxoft/z80test)
