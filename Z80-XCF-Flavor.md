@@ -12,14 +12,14 @@
 	<tr>
 	<tr>
 		<td>v1.2</td>
-		<td>2024-01-29</td>
+		<td>2024-01-30</td>
 		<td><a href="https://github.com/redcode/Z80_XCF_Flavor/tree/v1.2">GitHub commit</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20XCF%20Flavor%20v1.2%20%282024-01-29%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%5B%21%5D.tar.xz">tar.xz</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20XCF%20Flavor%20v1.2%20%282024-01-30%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%5B%21%5D.tar.xz">tar.xz</a>
 			<sub><sup>(hosted)</sup></sub> -
-			<a href="https://zxe.io/software/Z80_XCF_Flavor/download/Z80_XCF_Flavor-1.2-2024-01-29.tar.xz">tar.xz</a>
+			<a href="https://zxe.io/software/Z80_XCF_Flavor/download/Z80_XCF_Flavor-1.2-2024-01-30.tar.xz">tar.xz</a>
 			<sub><sup>(original URL)</sup></sub> -
-			<a href="https://github.com/redcode/Z80_XCF_Flavor/releases/download/v1.2/Z80_XCF_Flavor-1.2-2024-01-29.tar.xz">tar.xz</a>
+			<a href="https://github.com/redcode/Z80_XCF_Flavor/releases/download/v1.2/Z80_XCF_Flavor-1.2-2024-01-30.tar.xz">tar.xz</a>
 			<sub><sup>(GitHub)</sup></sub>
 		</td>
 	</tr>
@@ -83,11 +83,11 @@ The program exists to BASIC after printing the results. To run it again, type `R
 	<tr>
 		<td valign="top">
 			Zilog<br>
-			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20XCF%20Flavor%20v1.2%20%282024-01-29%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Zilog.gif"><br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20XCF%20Flavor%20v1.2%20%282024-01-30%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Zilog.gif"><br>
 			NEC NMOS<br>
-			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20XCF%20Flavor%20v1.2%20%282024-01-29%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20NEC%20NMOS.gif"><br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20XCF%20Flavor%20v1.2%20%282024-01-30%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20NEC%20NMOS.gif"><br>
 			ST CMOS (according to David Banks)<br>
-			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20XCF%20Flavor%20v1.2%20%282024-01-29%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20ST%20CMOS%20%28According%20to%20David%20Banks%29.gif">
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20XCF%20Flavor%20v1.2%20%282024-01-30%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20ST%20CMOS%20%28According%20to%20David%20Banks%29.gif">
 		</td>
 		<td valign="top">
 			Zilog<br>
