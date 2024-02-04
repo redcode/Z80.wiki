@@ -33,3 +33,7 @@
 * [[Z80 Test Suite]]
 * [[Z80 XCF Flavor]] &nbsp;[:octocat:](https://github.com/redcode/Z80_XCF_Flavor)
 * [[Zilog Z80 CPU Test Suite]] &nbsp;[:octocat:](https://github.com/raxoft/z80test)
+
+### Other
+
+* [[JSMoo's Z80 Tests]] &nbsp;[:octocat:](https://github.com/raddad772/jsmoo/tree/main/misc/tests/GeneratedTests/z80)
