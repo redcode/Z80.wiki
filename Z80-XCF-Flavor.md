@@ -12,14 +12,14 @@
 	<tr>
 	<tr>
 		<td>v1.3</td>
-		<td>2024-02-03</td>
+		<td>2024-02-04</td>
 		<td><a href="https://github.com/redcode/Z80_XCF_Flavor/tree/v1.3">GitHub commit</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20XCF%20Flavor%20v1.3%20%282024-02-03%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%5B%21%5D.tar.xz">tar.xz</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20XCF%20Flavor%20v1.3%20%282024-02-04%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%5B%21%5D.tar.xz">tar.xz</a>
 			<sub><sup>(hosted)</sup></sub> -
-			<a href="https://zxe.io/software/Z80_XCF_Flavor/download/Z80_XCF_Flavor-1.3-2024-02-03.tar.xz">tar.xz</a>
+			<a href="https://zxe.io/software/Z80_XCF_Flavor/download/Z80_XCF_Flavor-1.3-2024-02-04.tar.xz">tar.xz</a>
 			<sub><sup>(original URL)</sup></sub> -
-			<a href="https://github.com/redcode/Z80_XCF_Flavor/releases/download/v1.3/Z80_XCF_Flavor-1.3-2024-02-03.tar.xz">tar.xz</a>
+			<a href="https://github.com/redcode/Z80_XCF_Flavor/releases/download/v1.3/Z80_XCF_Flavor-1.3-2024-02-04.tar.xz">tar.xz</a>
 			<sub><sup>(GitHub)</sup></sub>
 		</td>
 	</tr>
@@ -81,7 +81,7 @@
 
 Z80 XCF Flavor displays the values of YF and XF after the execution of `ccf` and `scf` for every possible combination of states of Q, F, and A. The left column represents the values of each factor (`1` is used to indicate that bits 5 and 3 in the factor are set to 1, due to the limited space on the ZX Spectrum screen). The central columns labeled "Any Zilog", "NEC NMOS", and "ST CMOS" show the reference values of YF and XF on those CPU variants for both `ccf` and `scf`. Finally, the two columns on the right display the values of YF and XF obtained on the host CPU for `ccf` and `scf` separately.
 
-The program exists to BASIC after printing the results. To run it again, type `RUN 2` (v1.1 or later) or <code>RANDOMIZE&nbsp;USR&nbsp;32768</code>.
+The program exists to BASIC after printing the results. To run it again, type `RUN 2` (v1.1 or later) or `RANDOMIZE USR 32768`.
 
 > [!IMPORTANT]
 > It is essential to note that this program does not conduct an exhaustive check of how each Z80 instruction affects Q. Instead, it uses the minimum necessary to test each combination of states. Its purpose is to detect real hardware behavior, not to validate the complete Q implementation of an emulator. For the latter, it is recommended to use the `z80ccf.tap` tape included in Patrik Rak's [[Zilog Z80 CPU Test Suite]].
@@ -96,11 +96,11 @@ The program exists to BASIC after printing the results. To run it again, type `R
 	<tr>
 		<td valign="top">
 			Zilog<br>
-			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20XCF%20Flavor%20v1.3%20%282024-02-03%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Zilog.gif"><br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20XCF%20Flavor%20v1.3%20%282024-02-04%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Zilog.gif"><br>
 			NEC NMOS<br>
-			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20XCF%20Flavor%20v1.3%20%282024-02-03%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20NEC%20NMOS.gif"><br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20XCF%20Flavor%20v1.3%20%282024-02-04%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20NEC%20NMOS.gif"><br>
 			ST CMOS (according to David Banks)<br>
-			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20XCF%20Flavor%20v1.3%20%282024-02-03%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20ST%20CMOS%20%28According%20to%20David%20Banks%29.gif">
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Z80%20XCF%20Flavor%20v1.3%20%282024-02-04%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20ST%20CMOS%20%28According%20to%20David%20Banks%29.gif">
 		</td>
 		<td valign="top">
 			Zilog<br>
