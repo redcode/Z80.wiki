@@ -1,4 +1,6 @@
 ### CP/M
+* [[Diagnostics I]]
+* [[Diagnostics II]]
 * [[Z80 Instruction Set Exerciser]]
 
 ### CPC
