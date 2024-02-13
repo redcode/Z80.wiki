@@ -1,4 +1,4 @@
-# Articles
+## Articles
 
 | Title | Date | Author |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | [Why the Z-80's Data Pins Are Scrambled](https://www.righto.com/2014/09/why-z-80s-data-pins-are-scrambled.html)                                            | 2014-09 | [Shirriff, Ken](http://www.righto.com/p/about-ken-shirriff.html) |
 | [Z80 Special Reset](http://primrosebank.net/computers/z80/z80_special_reset.htm)                                                                           | 2014-12 | Brewer, Tony |
 
-# Documents
+## Documents
 
 | Title | Edition | Date | Author(s) | Download |
 | --- | --- | --- | --- | --- |
@@ -84,7 +84,7 @@
 | Zilog Z80 CPU Specifications                                     |                  | 1997-09-21 | Young, Sean                                            | [doc](https://zxe.io/depot/documents/technical/Zilog%20Z80%20CPU%20Specifications%20%281997-09-21%29%28Young,%20Sean%29%28en%29%5B%21%5D.doc) |
 | Zilog Z80 Instructions Sorted by Opcode                          | v0.2             | 1998-09    | Young, Sean                                            | [txt](https://zxe.io/depot/documents/technical/Zilog%20Z80%20Instructions%20Sorted%20by%20Opcode%20v0.2%20%281998-09%29%28Young,%20Sean%29%28en%29%5B%21%5D.txt) |
 
-# Patents
+## Patents
 
 | No. | Topics | Filed | Granted | Owner | Download |
 | --- | --- | --- | --- | --- | --- |
@@ -92,7 +92,7 @@
 | US4486827   | [[Special reset]].                   | 1982-01-18 | 1984-12-04 | Zilog | [pdf](https://zxe.io/depot/documents/patents/US4486827.pdf) |
 | US6502181B1 | Zilog eZ80 CPU.                      | 1999-09-17 | 2002-12-31 | Zilog | [pdf](https://zxe.io/depot/documents/patents/US6502181B1.pdf) |
 
-# Important forum threads
+## Important forum threads
 
 <table>
 	<tr>
