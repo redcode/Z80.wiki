@@ -1,4 +1,4 @@
-## Articles
+# Articles
 
 | Title | Date | Author |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | [Why the Z-80's Data Pins Are Scrambled](https://www.righto.com/2014/09/why-z-80s-data-pins-are-scrambled.html)                                            | 2014-09 | [Shirriff, Ken](http://www.righto.com/p/about-ken-shirriff.html) |
 | [Z80 Special Reset](http://primrosebank.net/computers/z80/z80_special_reset.htm)                                                                           | 2014-12 | Brewer, Tony |
 
-## Documents
+# Documents
 
 | Title | Edition | Date | Author(s) | Download |
 | --- | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | 1982/83 Z80 Designers Guide                                      |                  | 1982-06    | Mostek                                                 | [pdf](https://zxe.io/depot/documents/technical/1982-83%20Z80%20Designers%20Guide%20%281982-06%29%28Mostek%29%28en%29.pdf) |
 | 1983/84 Data Book                                                |                  | 1983       | Zilog                                                  | [pdf](https://zxe.io/depot/documents/technical/1983-84%20Data%20Book%20%281983%29%28Zilog%29%28%2300-2034-03%29%28en%29.pdf) |
 | 1985 Data Book                                                   |                  | 1985       | Zilog                                                  | [pdf](https://zxe.io/depot/documents/technical/1985%20Data%20Book%20%281985%29%28Zilog%29%28%2300-2034-04%29%28en%29.pdf) |
+| 1986 Semiconductor Data Book (MOS Edition)                       |                  | 1986-03    | Sharp                                                  | [pdf](https://zxe.io/depot/documents/technical/1986%20Semiconductor%20Data%20Book%20%28MOS%20Edition%29%20%281986-03%29%28Sharp%29%28%23HT-088C%29%28en%29.pdf) |
 | 1990 8-Bit Microprocessor: TLCS-Z80, 85                          |                  | 1990-06    | Toshiba                                                | [pdf](https://zxe.io/depot/documents/technical/1990%208-Bit%20Microprocessor%20-%20TLCS-Z80,%2085%20%281990-06%29%28Toshiba%29%28%23CSM-4402%29%28en%29.pdf) |
 | 1990-91 Microcomputers Data Book                                 |                  | 1990-10    | Sharp                                                  | [pdf](https://zxe.io/depot/documents/technical/1990-91%20Microcomputers%20Data%20Book%20%281990-10%29%28Sharp%29%28%23WT243C%29%28en%29.pdf) |
 | Decoding Z80 Opcodes                                             |                  | 2004-08    | Dinu, Cristian                                         | [htm](https://zxe.io/depot/documents/technical/Decoding%20Z80%20Opcodes%20%282004-08%29%28Dinu,%20Cristian%29%28en%29%5B%21%5D.htm) |
@@ -84,7 +85,7 @@
 | Zilog Z80 CPU Specifications                                     |                  | 1997-09-21 | Young, Sean                                            | [doc](https://zxe.io/depot/documents/technical/Zilog%20Z80%20CPU%20Specifications%20%281997-09-21%29%28Young,%20Sean%29%28en%29%5B%21%5D.doc) |
 | Zilog Z80 Instructions Sorted by Opcode                          | v0.2             | 1998-09    | Young, Sean                                            | [txt](https://zxe.io/depot/documents/technical/Zilog%20Z80%20Instructions%20Sorted%20by%20Opcode%20v0.2%20%281998-09%29%28Young,%20Sean%29%28en%29%5B%21%5D.txt) |
 
-## Patents
+# Patents
 
 | No. | Topics | Filed | Granted | Owner | Download |
 | --- | --- | --- | --- | --- | --- |
@@ -92,7 +93,7 @@
 | US4486827   | [[Special reset]].                   | 1982-01-18 | 1984-12-04 | Zilog | [pdf](https://zxe.io/depot/documents/patents/US4486827.pdf) |
 | US6502181B1 | Zilog eZ80 CPU.                      | 1999-09-17 | 2002-12-31 | Zilog | [pdf](https://zxe.io/depot/documents/patents/US6502181B1.pdf) |
 
-## Important forum threads
+# Important forum threads
 
 <table>
 	<tr>
