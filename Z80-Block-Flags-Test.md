@@ -315,17 +315,17 @@ It's possible the behaviour will be different for different Z80 clones or techno
 
 ## Results on real hardware
 
-### v5.0: GoldStar Z8400APS
+### v5.0 (2022-02-17): GoldStar Z8400APS
 
-_Tested by Ricardo Martínez Cantero_
+[_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066784531803275395)
 
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066784532033982464/imagen.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0%20%282022-02-17%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20GoldStar%20Z8400APS%7D.png)
 
-### v5.0: Mostek MK3880N-4
+### v5.0 (2022-02-17): Mostek MK3880N-4
 
-_Tested by Ricardo Martínez Cantero_
+[_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066790140153958510)
 
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066790139948441671/imagen.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0%20%282022-02-17%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20Mostek%20MK3880N-4%7D.png)
 
 ### v5.0: USSR T34VM1 / Profi
 
