@@ -184,22 +184,22 @@ It's running long blocks of the particular instruction or prefix bytes for rough
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1183847969020194836)
 
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1183847967770300537/toast_int.jpg)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20INT%20Skip%20v4.1%20%282023-05-21%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2023-12-11%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20128K%20ES%20Version%202-1%3B%20CPU%20GSS%20Z8400APS%3B%20ULA%207K010E5%7D.jpg)
 
 ### v4.1: Zilog Z8400APS/8622 / ZX Spectrum +2 (ES Z70500 Iss 3)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1183847969020194836)
 
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1183847966352613406/plus2_int.jpg)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20INT%20Skip%20v4.1%20%282023-05-21%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2023-12-11%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+2%20ES%20Z70500%20Iss%203%3B%20CPU%20Zilog%20Z8400APS%7D.jpg)
 
-### v2.1: USSR T34VM1
+### v2.1: USSR T34VM1 / Profi
 
 [_Tested by azesmbog_](https://discord.com/channels/654774470652723220/689220116801650811/944537179873493034)
 
-![img](https://cdn.discordapp.com/attachments/689220116801650811/944537179735097364/unknown.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20INT%20Skip%20v2.1%20%282022-02-19%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-02-19%7D%7Bazesmbog%7D%7BProfi%3B%20USSR%20T34VM1%7D.png)
 
-### v2.0: USSR T34VM1
+### v2.0: USSR T34VM1 / Profi
 
 [_Tested by azesmbog_](https://discord.com/channels/654774470652723220/689220116801650811/944510023265046538)
 
-![img](https://cdn.discordapp.com/attachments/689220116801650811/944510022799470592/unknown.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20INT%20Skip%20v2.0%20%282022-02-19%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-02-19%7D%7Bazesmbog%7D%7BProfi%3B%20USSR%20T34VM1%7D.png)
