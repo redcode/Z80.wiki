@@ -75,12 +75,12 @@
 
 ### 2023-04-30 version: GSS Z8400APS/8511 / ZX Spectrum + 128K (ES Version 2-1, ULA 7K010E5)
 
-[_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1180906267817021460)
+[_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1183803763169972305)
 
 The test fails because it requires 48K timings and the testing machine has 128K timings.
 
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1183803760703709184/IFF2_48.jpg)
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1183803761630662736/IFF2_128.jpg)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/IFF2%20Bug%20%282023-04-30%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-12-11%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20128K%20ES%20Version%202-1%3B%20CPU%20GSS%20Z8400APS%3B%20ULA%207K010E5%7D%2048K%20mode.jpg)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/IFF2%20Bug%20%282023-04-30%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-12-11%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20128K%20ES%20Version%202-1%3B%20CPU%20GSS%20Z8400APS%3B%20ULA%207K010E5%7D%20128K%20mode.jpg)
 
 ### 2023-04-30 version: Zilog Z8400APS/8622 / ZX Spectrum +2 (ES Z70500 Iss 3)
 
@@ -88,11 +88,11 @@ The test fails because it requires 48K timings and the testing machine has 128K 
 
 The test fails because it requires 48K timings and the testing machine has +2 timings.
 
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1183834631708098580/IFF2_Zilog_48.jpg)
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1183834632660209734/IFF2_Zilog_128.jpg)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/IFF2%20Bug%20%282023-04-30%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-12-11%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+2%20ES%20Z70500%20Iss%203%3B%20CPU%20Zilog%20Z8400APS%7D%2048K%20mode.jpg)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/IFF2%20Bug%20%282023-04-30%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-12-11%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+2%20ES%20Z70500%20Iss%203%3B%20CPU%20Zilog%20Z8400APS%7D%20128K%20mode.jpg)
 
-### 2021 versions: GoldStar Z8400APS
+### 2012-08-16 version: GoldStar Z8400APS
 
 [_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066776930306768936)
 
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066776930130604152/imagen.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/IFF2%20Bug%20%282012-08-16%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20GoldStar%20Z8400APS%7D.png)
