@@ -54,27 +54,27 @@ This suite performs a series of tests to verify the [[MEMPTR]] documents <sup>_(
 
 ## Results on real hardware
 
-### GoldStar Z8400APS
+### GoldStar Z8400APS / ZX Spectrum 48K Issue 3B (recreated)
 
 [_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066780796435837058)
 
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066780796012199996/imagen.png)
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066783700261548112/imagen.png)
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066783807472152596/imagen.png)
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066784175975317634/imagen.png)
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066784259152560179/imagen.png)
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066784008345768147/imagen.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20GoldStar%20Z8400APS%7D%20Flags%20%5B1%20of%203%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20GoldStar%20Z8400APS%7D%20Flags%20%5B2%20of%203%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20GoldStar%20Z8400APS%7D%20Flags%20%5B3%20of%203%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20GoldStar%20Z8400APS%7D%20MEMPTR%20%5B1%20of%203%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20GoldStar%20Z8400APS%7D%20MEMPTR%20%5B2%20of%203%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20GoldStar%20Z8400APS%7D%20MEMPTR%20%5B3%20of%203%5D.png)
 
-### Mostek MK3880N-4
+### Mostek MK3880N-4 / ZX Spectrum 48K Issue 3B (recreated)
 
 [_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066794919571763220)
 
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066794919303315497/imagen.png)
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066794981551001641/imagen.png)
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066795036097925171/imagen.png)
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066795675846705223/imagen.png)
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066798763693318284/imagen.png)
-![img](https://cdn.discordapp.com/attachments/981509193439780895/1066798820018618429/imagen.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20Mostek%20MK3880N-4%7D%20Flags%20%5B1%20of%203%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20Mostek%20MK3880N-4%7D%20Flags%20%5B2%20of%203%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20Mostek%20MK3880N-4%7D%20Flags%20%5B3%20of%203%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20Mostek%20MK3880N-4%7D%20MEMPTR%20%5B1%20of%203%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20Mostek%20MK3880N-4%7D%20MEMPTR%20%5B2%20of%203%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20Mostek%20MK3880N-4%7D%20MEMPTR%20%5B3%20of%203%5D.png)
 
 ### MME 80A-CPU / Profi
 
