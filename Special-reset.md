@@ -100,7 +100,7 @@ Tests indicate that there is a significant difference between special resets whe
 0011  xxx          Not in halt state
 0012  HALT
 0013  LD (8000),A  Special reset during fetch from 0013 **
-0015  DB 80        Fetch from 0015, opcode ignored, 0000 -> PC
+0015  DB 80        Fetch from 0015, opcode ignored, 0000 -> PC ***
 0000  xxx          Fetch from 0000, starts 17T after start of fetch from 0013
 
   * Address pushed onto stack = 0013
