@@ -1,0 +1,1 @@
+This article has been moved to the [[Z80 Special Reset]] page.
