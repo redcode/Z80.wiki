@@ -8,7 +8,7 @@
 | [The Z-80 Has a 4-Bit ALU. Here's How It Works](https://www.righto.com/2013/09/the-z-80-has-4-bit-alu-heres-how-it.html)                                   | 2013-09 | [Shirriff, Ken](http://www.righto.com/p/about-ken-shirriff.html) |
 | [The Z-80's 16-Bit Increment/Decrement Circuit Reverse Engineered](https://www.righto.com/2013/11/the-z-80s-16-bit-incrementdecrement.html)                | 2013-11 | [Shirriff, Ken](http://www.righto.com/p/about-ken-shirriff.html) |
 | [Why the Z-80's Data Pins Are Scrambled](https://www.righto.com/2014/09/why-z-80s-data-pins-are-scrambled.html)                                            | 2014-09 | [Shirriff, Ken](http://www.righto.com/p/about-ken-shirriff.html) |
-| [Z80 Special Reset](http://primrosebank.net/computers/z80/z80_special_reset.htm) <sub><sup>(old article, most recent version is [here](Z80-Special-Reset))</sup></sub>                                                                           | 2014-12 | Brewer, Tony |
+| [Z80 Special Reset](http://primrosebank.net/computers/z80/z80_special_reset.htm) <sub><sup>(old article, latest version is [here](Z80-Special-Reset))</sup></sub>                                                                           | 2014-12 | Brewer, Tony |
 
 # Documents
 
