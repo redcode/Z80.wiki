@@ -2,9 +2,9 @@ In May 2022, I (Tony Brewer) discovered a Z80 bug that is present in the real CP
 
 A description and explanation of the **Z80 special reset when halted bug** follows.
 
-Usually the program counter (PC) is incremented during cycle M1T1 of the opcode fetch. $\overline{\texttt{HALT}}$ goes low on the falling edge of CLK in M1T4 of the `HALT` instruction, which stops PC from incrementing so that the same opcode after `HALT` is fetched and ignored again and again until a reset or interrupt occurs.
+Usually the program counter (PC) is incremented during cycle M1T1 of the opcode fetch. The $\overline{\texttt{HALT}}$ output goes low on the falling edge of CLK in M1T4 of the `HALT` instruction, which stops PC from incrementing so that the same opcode after `HALT` is fetched and ignored again and again until an exit condition occurs (reset or interrupt accepted).
 
-When a special reset occurs when halted, PC does not increment during the first valid opcode fetch after HALT and is one less than it should be for the remainder of the instruction. $\overline{\texttt{RESET}}$ going low causes $\overline{\texttt{HALT}}$ to go high immediately and PC increments normally for each subsequent opcode or immediate fetch. Thus for multi-byte instructions after `HALT` the first opcode is read twice and it replaces either the correct second opcode or the first immediate byte if there is no prefix.
+If a special reset occurs when halted, the HALT state is exited immediately and the opcode of the instruction after HALT is fetched and executed with no delay. However, PC does not increment during the first opcode fetch after HALT and is one less than it should be for the remainder of the instruction. $\overline{\texttt{RESET}}$ going low causes $\overline{\texttt{HALT}}$ to go high immediately and PC increments normally for each subsequent opcode or immediate fetch. Thus for multi-byte instructions after `HALT` the first opcode is read twice and it replaces either the correct second opcode or the first immediate byte if there is no prefix.
 
 Instructions such as `LD r,n` load register r with the `LD r,n` opcode instead of n.
 
