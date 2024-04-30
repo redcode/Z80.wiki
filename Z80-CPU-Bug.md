@@ -4,7 +4,7 @@ Usually the program counter (PC) is incremented during cycle M1T1 of the opcode 
 
 If a special reset occurs when halted, the HALT state is exited immediately and the opcode of the instruction after HALT is fetched and executed with no delay. However, PC does not increment during the first opcode fetch after HALT and is one less than it should be for the remainder of the instruction. $\overline{\texttt{RESET}}$ going low causes $\overline{\texttt{HALT}}$ to go high immediately and PC increments normally for each subsequent opcode or immediate fetch.
 
-Thus for multi-byte instructions after `HALT` the first opcode is read twice and it replaces either the correct second opcode or the first immediate byte if there is no prefix. This is the bug.
+Thus for multi-byte instructions after `HALT` the first opcode is read twice and it replaces either the correct second opcode or the first immediate byte if there is no prefix. This is the bug and it is unavoidable, as a special reset always happens after the T-state when PC is incremented.
 
 Instructions such as `LD r,n` load register r with the `LD r,n` opcode instead of n.
 
