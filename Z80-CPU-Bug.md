@@ -1,5 +1,3 @@
-## Special reset during the HALT state
-
 In May 2022, I (Tony Brewer) discovered a Z80 bug that is present in the real CPU. It can occur if there is a special reset when the Z80 is halted. The bug was first found in 2014 without fully realising it is a bug. If you are unfamiliar with the special reset, I suggest reading the [Special reset](Z80-Special-Reset) page.
 
 A description and explanation of the **Z80 special reset when halted bug** follows.
@@ -20,6 +18,6 @@ All `ED XX` instructions are executed as `ED ED`, a harmless 8T `NOP`.
 
 Single-byte instructions after `HALT` are not affected by this bug and execute normally if non-branching.
 
-Jumps, calls and returns during which Special Reset occurs do not branch. If preceded by `HALT`, `CALL` pushes an incorrect return address that is one too low and `CALL/DJNZ/JR/JP nn` load the wrong branch address into WZ, which is preserved after the Special Reset takes place as are all registers except PC.
+Jumps, calls and returns during which special reset occurs do not branch. If preceded by `HALT`, `CALL/RST` push an incorrect return address that is one too low and `CALL/DJNZ/JR/JP nn` load the wrong branch address into WZ, which is preserved after the special reset takes place as are all registers except PC.
 
 The bug can be studied most easily perhaps by using Visual [Z80 Remix](https://floooh.github.io/visualz80remix/).
