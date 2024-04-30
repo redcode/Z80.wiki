@@ -1,6 +1,6 @@
 ## Special reset during the HALT state
 
-Tony Brewer discovered a Z80 bug that is present in the real CPU. It can occur if there is a Special Reset when the Z80 is halted. The bug was first found in 2014 without fully realising it is a bug. If you are unfamiliar with the Special Reset, I suggest reading the [Special reset](Z80-Special-Reset) page.
+Tony Brewer [discovered](https://stardot.org.uk/forums/viewtopic.php?p=357136#p357136) a Z80 bug that is present in the real CPU. It can occur if there is a Special Reset when the Z80 is halted. The bug was first found in 2014 without fully realising it is a bug. If you are unfamiliar with the Special Reset, I suggest reading the [Special reset](Z80-Special-Reset) page.
 
 A description and explanation of the Z80 Special Reset when halted bug follows.
 
