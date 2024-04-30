@@ -18,6 +18,6 @@ All `ED XX` instructions are executed as `ED ED`, a harmless 8T `NOP`.
 
 Single-byte instructions after `HALT` are not affected by this bug and execute normally if non-branching.
 
-Jumps, calls and returns during which special reset occurs do not branch. If preceded by `HALT`, `CALL/RST` push an incorrect return address that is one too low and `CALL/DJNZ/JR/JP nn` load the wrong branch address into WZ, which is preserved after the special reset takes place as are all registers except PC.
+Jumps, calls and returns during which special reset occurs do not branch. `CALL/RST` push an incorrect return address that is one too low and `CALL/DJNZ/JR/JP nn` load the wrong branch address into WZ, which is preserved after the special reset takes place as are all registers except PC.
 
 The bug can be studied most easily perhaps by using Visual [Z80 Remix](https://floooh.github.io/visualz80remix/).
