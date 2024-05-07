@@ -38,4 +38,4 @@
 
 ### Other
 
-* [[JSMoo's Z80 Tests]] &nbsp;[:octocat:](https://github.com/raddad772/jsmoo/tree/main/misc/tests/GeneratedTests/z80)
+* [[JSMoo JSON Tests]] &nbsp;[:octocat:](https://github.com/raddad772/jsmoo-json-tests)
