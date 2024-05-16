@@ -198,6 +198,18 @@ The program exists to BASIC after printing the results. To run it again, type `R
 
 ## Results on real hardware
 
+### v1.5: NEC D780C-1 / ZX Spectrum 48K (Issue 3, ULA 6C001E-6)
+
+[_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1240610267159593010)
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20XCF%20Flavor%20v1.5%20%282024-02-06%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Testing%20%7B2024-05-16%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D.jpg)
+
+### v1.5: NEC D780C-1 / ZX Spectrum + (ES Issue 6A)
+
+[_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1240610267159593010)
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20XCF%20Flavor%20v1.5%20%282024-02-06%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Testing%20%7B2024-05-16%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D.jpg)
+
 ### beta: Zilog / ZX Spectrum +2A (ES, SN S039755)
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1036372812102901780)
