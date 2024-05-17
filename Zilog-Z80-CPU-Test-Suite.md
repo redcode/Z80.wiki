@@ -484,6 +484,15 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 	<tr><td><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20Mostek%20MK3880N-4%7D%20CCF%20Scr.png"></td></tr>
 </table>
 
+### v1.2: ST Z84C00AB6 / ZX Spectrum 48K Issue 3B (recreated)
+
+_Tested by Ricardo Martínez Cantero_
+
+<table>
+	<tr><td>z80ccfscr.tap</td></tr>
+	<tr><td><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-06-24%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20CCF%20Scr.png"></td></tr>
+</table>
+
 ### v1.0: Zilog Z8400APS / ZX Spectrum + (Issue 4B, ULA 6C001E-6)
 
 [_Tested by José Ismael Sánchez Ordiñana_](https://jisanchez.com/test-a-dos-placas-de-zx-spectrum)
