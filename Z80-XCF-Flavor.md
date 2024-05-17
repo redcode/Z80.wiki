@@ -210,7 +210,7 @@ The program exists to BASIC after printing the results. To run it again, type `R
 
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20XCF%20Flavor%20v1.5%20%282024-02-06%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Testing%20%7B2024-05-16%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%5Bsmall%5D.jpg)
 
-### beta: ST Z84C00AB6 / ZX Spectrum 48K Issue 3B (recreated)
+### beta: ST Z84C00AB6 / ZX Spectrum 48K (Issue 3B recreated)
 
 _Tested by Ricardo Martínez Cantero_
 
