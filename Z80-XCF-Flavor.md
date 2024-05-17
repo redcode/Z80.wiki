@@ -215,10 +215,10 @@ The program exists to BASIC after printing the results. To run it again, type `R
 _Tested by Ricardo Martínez Cantero_
 
 Loaded with DivMMC:  
-![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20XCF%20Flavor%20%28beta%29%20%282022-02-17%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Testing%20%7B2022-06-21%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20%20loaded%20with%20DivMMC.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20XCF%20Flavor%20%28beta%29%20%282022-02-17%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Testing%20%7B2022-06-21%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20loaded%20with%20DivMMC.png)
 
 Loaded with MaxDuino:  
-![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20XCF%20Flavor%20%28beta%29%20%282022-02-17%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Testing%20%7B2022-06-24%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20%20loaded%20with%20MaxDuino.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20XCF%20Flavor%20%28beta%29%20%282022-02-17%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Testing%20%7B2022-06-24%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20loaded%20with%20MaxDuino.png)
 
 ### beta: Zilog / ZX Spectrum +2A (ES, SN S039755)
 
