@@ -466,7 +466,7 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 	<tr><td colspan="3"><a target="_blank" href="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20Scr.mp4">Video</a></td></tr>
 </table>
 
-### v1.2: GoldStar Z8400APS / ZX Spectrum 48K Issue 3B (recreated)
+### v1.2: GoldStar Z8400APS / ZX Spectrum 48K (Issue 3B recreated)
 
 [_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066785169782100009)
 
@@ -475,7 +475,7 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 	<tr><td><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20GoldStar%20Z8400APS%7D%20CCF%20Scr.png"></td></tr>
 </table>
 
-### v1.2: Mostek MK3880N-4 / ZX Spectrum 48K Issue 3B (recreated)
+### v1.2: Mostek MK3880N-4 / ZX Spectrum 48K (Issue 3B recreated)
 
 [_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066790668871151677)
 
@@ -484,7 +484,7 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 	<tr><td><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20Mostek%20MK3880N-4%7D%20CCF%20Scr.png"></td></tr>
 </table>
 
-### v1.2: ST Z84C00AB6 / ZX Spectrum 48K Issue 3B (recreated)
+### v1.2: ST Z84C00AB6 / ZX Spectrum 48K (Issue 3B recreated)
 
 _Tested by Ricardo Martínez Cantero_
 
