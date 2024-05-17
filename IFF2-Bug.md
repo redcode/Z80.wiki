@@ -91,7 +91,7 @@ The test fails because it requires 48K timings and the testing machine has +2 ti
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/IFF2%20Bug%20%282023-04-30%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-12-11%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+2%20ES%20Z70500%20Iss%203%3B%20CPU%20Zilog%20Z8400APS%7D%2048K%20mode.jpg)
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/IFF2%20Bug%20%282023-04-30%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-12-11%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+2%20ES%20Z70500%20Iss%203%3B%20CPU%20Zilog%20Z8400APS%7D%20128K%20mode.jpg)
 
-### 2021-09-19 version: ST Z84C00AB6 / ZX Spectrum 48K Issue 3B (recreated)
+### 2021-09-19 version: ST Z84C00AB6 / ZX Spectrum 48K (Issue 3B recreated)
 
 _Tested by Ricardo Martínez Cantero_
 
@@ -101,7 +101,7 @@ Loaded with DivMMC:
 Loaded with MaxDuino:  
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/IFF2%20Bug%20%282021-09-19%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2022-06-24%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20loaded%20with%20MaxDuino.png)
 
-### 2012-08-16 version: GoldStar Z8400APS / ZX Spectrum 48K Issue 3B (recreated)
+### 2012-08-16 version: GoldStar Z8400APS / ZX Spectrum 48K (Issue 3B recreated)
 
 [_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066776930306768936)
 
