@@ -99,7 +99,7 @@ Loaded with DivMMC:
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/IFF2%20Bug%20%282021-09-19%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2022-06-21%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20loaded%20with%20DivMMC.png)
 
 Loaded with MaxDuino:  
-![img](https://zxe.io/depot/testing/ZX%20Spectrum/IFF2%20Bug%20%282021-09-19%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2022-06-21%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20loaded%20with%20MaxDuino.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/IFF2%20Bug%20%282021-09-19%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2022-06-24%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20loaded%20with%20MaxDuino.png)
 
 ### 2012-08-16 version: GoldStar Z8400APS / ZX Spectrum 48K Issue 3B (recreated)
 
