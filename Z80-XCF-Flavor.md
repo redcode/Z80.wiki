@@ -198,6 +198,12 @@ The program exists to BASIC after printing the results. To run it again, type `R
 
 ## Results on real hardware
 
+### v1.6: ST Z84C00HB6 / ZX Spectrum +2B
+
+[_Tested by David Banks_](https://github.com/redcode/Z80_XCF_Flavor/issues/2#issuecomment-2119224073)
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20XCF%20Flavor%20v1.6%20%282024-05-19%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Testing%20%7B2024-05-19%7D%7BBanks,%20David%7D%7BZX%20Spectrum%20+2B%3B%20ST%20Z84C00HB6%7D.jpg)
+
 ### v1.5: NEC D780C-1 / ZX Spectrum 48K (Issue 3, ULA 6C001E-6)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1240610267159593010)
