@@ -343,6 +343,7 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 	</tr>
 	<tr>
 		<td valign="top">
+			The CRC errors do not match those expected (due to unstable flag behavior).<br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D%20Full%20%5B1%20of%208%5D.jpg"><br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D%20Full%20%5B2%20of%208%5D.jpg"><br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D%20Full%20%5B3%20of%208%5D.jpg"><br>
@@ -353,6 +354,7 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D%20Full%20%5B8%20of%208%5D.jpg"><br>
 		</td>
 		<td valign="top">
+			The CRC errors do not match those expected (due to unstable flag behavior).<br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D%20Flags%20%5B1%20of%208%5D.jpg"><br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D%20Flags%20%5B2%20of%208%5D.jpg"><br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D%20Flags%20%5B3%20of%208%5D.jpg"><br>
@@ -363,6 +365,7 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D%20Flags%20%5B8%20of%208%5D.jpg"><br>
 		</td>
 		<td valign="top">
+			The CRC errors do not match those expected (due to unstable flag behavior).<br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D%20CCF%20%5B01%20of%2011%5D.jpg"><br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D%20CCF%20%5B02%20of%2011%5D.jpg"><br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D%20CCF%20%5B03%20of%2011%5D.jpg"><br>
@@ -450,7 +453,7 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20Flags%20%5B8%20of%208%5D.jpg"><br>
 		</td>
 		<td valign="top">
-			Only the CRC of test 126 (<code>POP+PUSH AF</code>) does not match the expected one.<br>
+			Only the CRC error of test 126 (<code>POP+PUSH AF</code>) does not match the expected one.<br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B01%20of%2011%5D.jpg"><br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B02%20of%2011%5D.jpg"><br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B03%20of%2011%5D.jpg"><br>
