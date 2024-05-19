@@ -107,9 +107,9 @@
 <table>
 	<tr><th colspan="3" rowspan="2">v1.2a (for Zilog NMOS/CMOS)</th></tr><tr></tr>
 	<tr>
-		<td>z80doc.tap</td>
-		<td>z80docflags.tap</td>
-		<td>z80memptr.tap</td>
+		<td><code>z80doc.tap</code></td>
+		<td><code>z80docflags.tap</code></td>
+		<td><code>z80memptr.tap</code></td>
 	</tr>
 	<tr>
 		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2a%20%282023-12-02%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Doc.gif"></td>
@@ -117,9 +117,9 @@
 		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2a%20%282023-12-02%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20MEMPTR.gif"></td>
 	</tr>
 	<tr>
-		<td>z80full.tap</td>
-		<td>z80flags.tap</td>
-		<td>z80ccf.tap</td>
+		<td><code>z80full.tap</code></td>
+		<td><code>z80flags.tap</code></td>
+		<td><code>z80ccf.tap</code></td>
 	</tr>
 	<tr>
 		<td>
@@ -137,9 +137,9 @@
 	</tr>
 	<tr><th colspan="3" rowspan="2">v1.2 (for Zilog NMOS/CMOS)</th></tr><tr></tr>
 	<tr>
-		<td>z80doc.tap</td>
-		<td>z80docflags.tap</td>
-		<td>z80memptr.tap</td>
+		<td><code>z80doc.tap</code></td>
+		<td><code>z80docflags.tap</code></td>
+		<td><code>z80memptr.tap</code></td>
 	</tr>
 	<tr>
 		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Doc.gif"></td>
@@ -147,9 +147,9 @@
 		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20MEMPTR.gif"></td>
 	</tr>
 	<tr>
-		<td>z80full.tap</td>
-		<td>z80flags.tap</td>
-		<td>z80ccf.tap</td>
+		<td><code>z80full.tap</code></td>
+		<td><code>z80flags.tap</code></td>
+		<td><code>z80ccf.tap</code></td>
 	</tr>
 	<tr>
 		<td>
@@ -167,9 +167,9 @@
 	</tr>
 	<tr><th colspan="3" rowspan="2">v1.0 (for Zilog NMOS/CMOS)</th></tr><tr></tr>
 	<tr>
-		<td>z80doc.tap</td>
-		<td>z80docflags.tap</td>
-		<td>z80memptr.tap</td>
+		<td><code>z80doc.tap</code></td>
+		<td><code>z80docflags.tap</code></td>
+		<td><code>z80memptr.tap</code></td>
 	</tr>
 	<tr>
 		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20Doc.gif"></td>
@@ -177,9 +177,9 @@
 		<td><img src="https://zxe.io/software/Z80/tests/screenshots/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Zilog%20-%20MEMPTR.gif"></td>
 	</tr>
 	<tr>
-		<td>z80full.tap</td>
-		<td>z80flags.tap</td>
-		<td>z80ccf.tap</td>
+		<td><code>z80full.tap</code></td>
+		<td><code>z80flags.tap</code></td>
+		<td><code>z80ccf.tap</code></td>
 	</tr>
 	<tr>
 		<td>
@@ -205,9 +205,9 @@
 
 <table>
 	<tr>
-		<td>z80doc.tap</td>
-		<td>z80docflags.tap</td>
-		<td>z80memptr.tap</td>
+		<td><code>z80doc.tap</code></td>
+		<td><code>z80docflags.tap</code></td>
+		<td><code>z80memptr.tap</code></td>
 	</tr>
 	<tr>
 		<td valign="top">
@@ -242,9 +242,9 @@
 		</td>
 	</tr>
 	<tr>
-		<td>z80full.tap</td>
-		<td>z80flags.tap</td>
-		<td>z80ccf.tap</td>
+		<td><code>z80full.tap</code></td>
+		<td><code>z80flags.tap</code></td>
+		<td><code>z80ccf.tap</code></td>
 	</tr>
 	<tr>
 		<td valign="top">
@@ -278,7 +278,7 @@
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20CCF%20%5B8%20of%208%5D.jpg"><br>
 		</td>
 	</tr>
-	<tr><td colspan="3">z80ccfscr.tap</td></tr>
+	<tr><td colspan="3"><code>z80ccfscr.tap</code></td></tr>
 	<tr><td colspan="3"><a target="_blank" href="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-01%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%2048K%20Issue%203B%3B%20CPU%20Zilog%7D%20CCF%20Scr.mp4">Video</a></td></tr>
 </table>
 
@@ -300,9 +300,9 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 
 <table>
 	<tr>
-		<td>z80doc.tap</td>
-		<td>z80docflags.tap</td>
-		<td>z80memptr.tap</td>
+		<td><code>z80doc.tap</code></td>
+		<td><code>z80docflags.tap</code></td>
+		<td><code>z80memptr.tap</code></td>
 	</tr>
 	<tr>
 		<td valign="top">
@@ -337,9 +337,9 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 		</td>
 	</tr>
 	<tr>
-		<td>z80full.tap</td>
-		<td>z80flags.tap</td>
-		<td>z80ccf.tap</td>
+		<td><code>z80full.tap</code></td>
+		<td><code>z80flags.tap</code></td>
+		<td><code>z80ccf.tap</code></td>
 	</tr>
 	<tr>
 		<td valign="top">
@@ -386,9 +386,9 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 
 <table>
 	<tr>
-		<td>z80doc.tap</td>
-		<td>z80docflags.tap</td>
-		<td>z80memptr.tap</td>
+		<td><code>z80doc.tap</code></td>
+		<td><code>z80docflags.tap</code></td>
+		<td><code>z80memptr.tap</code></td>
 	</tr>
 	<tr>
 		<td valign="top">
@@ -423,9 +423,9 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 		</td>
 	</tr>
 	<tr>
-		<td>z80full.tap</td>
-		<td>z80flags.tap</td>
-		<td>z80ccf.tap</td>
+		<td><code>z80full.tap</code></td>
+		<td><code>z80flags.tap</code></td>
+		<td><code>z80ccf.tap</code></td>
 	</tr>
 	<tr>
 		<td valign="top">
@@ -439,6 +439,7 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20Full%20%5B8%20of%208%5D.jpg"><br>
 		</td>
 		<td valign="top">
+			The CRC errors do not match those expected (due to unstable flag behavior).<br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20Flags%20%5B1%20of%208%5D.jpg"><br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20Flags%20%5B2%20of%208%5D.jpg"><br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20Flags%20%5B3%20of%208%5D.jpg"><br>
@@ -449,6 +450,7 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20Flags%20%5B8%20of%208%5D.jpg"><br>
 		</td>
 		<td valign="top">
+			Only the CRC of test 126 (<code>POP+PUSH AF</code>) does not match the expected one.<br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B01%20of%2011%5D.jpg"><br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B02%20of%2011%5D.jpg"><br>
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B03%20of%2011%5D.jpg"><br>
@@ -462,7 +464,7 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20%5B11%20of%2011%5D.jpg"><br>
 		</td>
 	</tr>
-	<tr><td colspan="3">z80ccfscr.tap</td></tr>
+	<tr><td colspan="3"><code>z80ccfscr.tap</code></td></tr>
 	<tr><td colspan="3"><a target="_blank" href="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-12-04%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20ES%20Issue%206A%3B%20CPU%20NEC%20D780C-1%7D%20CCF%20Scr.mp4">Video</a></td></tr>
 </table>
 
@@ -471,7 +473,7 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 [_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066785169782100009)
 
 <table>
-	<tr><td>z80ccfscr.tap</td></tr>
+	<tr><td><code>z80ccfscr.tap</code></td></tr>
 	<tr><td><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20GoldStar%20Z8400APS%7D%20CCF%20Scr.png"></td></tr>
 </table>
 
@@ -480,7 +482,7 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 [_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066790668871151677)
 
 <table>
-	<tr><td>z80ccfscr.tap</td></tr>
+	<tr><td><code>z80ccfscr.tap</code></td></tr>
 	<tr><td><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20Mostek%20MK3880N-4%7D%20CCF%20Scr.png"></td></tr>
 </table>
 
@@ -489,7 +491,7 @@ z80ccfscr.tap: https://www.youtube.com/watch?v=tCfukdhpNvI
 _Tested by Ricardo Martínez Cantero_
 
 <table>
-	<tr><td>z80ccfscr.tap</td></tr>
+	<tr><td><code>z80ccfscr.tap</code></td></tr>
 	<tr><td><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-06-24%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20CCF%20Scr.png"></td></tr>
 </table>
 
@@ -499,9 +501,9 @@ _Tested by Ricardo Martínez Cantero_
 
 <table>
 	<tr>
-		<td>z80memptr.tap</td>
-		<td>z80full.tap</td>
-		<td>z80ccf.tap</td>
+		<td><code>z80memptr.tap</code></td>
+		<td><code>z80full.tap</code></td>
+		<td><code>z80ccf.tap</code></td>
 	</tr>
 	<tr>
 		<td valign="top">
@@ -525,8 +527,8 @@ _Tested by Ricardo Martínez Cantero_
 
 <table>
 	<tr>
-		<td>z80full.tap</td>
-		<td>z80ccf.tap</td>
+		<td><code>z80full.tap</code></td>
+		<td><code>z80ccf.tap</code></td>
 	</tr>
 	<tr>
 		<td valign="top">
