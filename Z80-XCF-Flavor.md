@@ -222,24 +222,30 @@ The program exists to BASIC after printing the results. To run it again, type `R
 
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20XCF%20Flavor%20v1.5%20%282024-02-06%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Testing%20%7B2024-05-18%7D%7BBanks,%20David%7D%7BZX%20Spectrum%20+2B%3B%20ST%20Z84C00HB6%7D.jpg)
 
-### beta: ST Z84C00AB6 / ZX Spectrum 48K (Issue 3B recreated)
+### beta (2022-04-17): ST Z84C00AB6 / ZX Spectrum 48K (Issue 3B recreated)
 
 _Tested by Ricardo Martínez Cantero_
 
 Loaded with DivMMC:  
-![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20XCF%20Flavor%20%28beta%29%20%282022-02-17%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Testing%20%7B2022-06-21%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20loaded%20with%20DivMMC.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20XCF%20Flavor%20%28beta%29%20%282022-04-17%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Testing%20%7B2022-06-21%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20loaded%20with%20DivMMC.png)
 
 Loaded with MaxDuino:  
-![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20XCF%20Flavor%20%28beta%29%20%282022-02-17%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Testing%20%7B2022-06-24%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20loaded%20with%20MaxDuino.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20XCF%20Flavor%20%28beta%29%20%282022-04-17%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Testing%20%7B2022-06-24%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20loaded%20with%20MaxDuino.png)
 
-### beta: Zilog / ZX Spectrum +2A (ES, SN S039755)
+### beta (2022-02-17): Zilog / ZX Spectrum +2A (ES, SN S039755)
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1036372812102901780)
 
 https://www.youtube.com/watch?v=YWb1OU0Udok
 
-### beta: Zilog / ZX Spectrum +2A (ES)
+### beta (2022-02-17): Zilog / ZX Spectrum +2A (ES)
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1036372812102901780)
 
 https://www.youtube.com/watch?v=BxfWfghsbYU
+
+### beta (2022-02-17): USSR KR1858VM3 / Profi
+
+[_Tested by azesmbog_](https://discord.com/channels/654774470652723220/689220116801650811/1064236369897078804)
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20XCF%20Flavor%20%28beta%29%20%282022-02-17%29%28Sainz%20de%20Baranda%20y%20Go%C3%B1i,%20Manuel%29%20-%20Testing%20%7B2023-01-15%7D%7Bazesmbog%7D%7BProfi%3B%20CPU%20USSR%20KR1858VM3%7D.jpg)
