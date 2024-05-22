@@ -294,6 +294,16 @@
 
 `z80ccfscr.tap`: https://www.youtube.com/watch?v=tCfukdhpNvI
 
+### v1.2: Zilog Z84C0020FEC (Unknown computer, using a Zilog Z80 CPU QFP44 to DIP40 adapter)
+
+[_Unknown tester_](https://discord.com/channels/654774470652723220/689220116801650811/1059920598291198073)
+
+<table>
+	<tr><td><code>z80ccfscr.tap</code></td></tr>
+	<tr><td><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-0x%7D%7B-%7D%7BCPU%20Zilog%20Z84C0020FEC%7D%20CCF%20Scr.jpg"></td></tr>
+</table>
+
+
 ### v1.2: NEC D780C-1 / ZX Spectrum 48K (Issue 3, ULA 6C001E-6)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1180225031729582160)
