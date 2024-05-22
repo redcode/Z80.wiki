@@ -498,13 +498,13 @@ _Tested by Ricardo Martínez Cantero_
 	<tr><td><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-06-24%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20CCF%20Scr.png"></td></tr>
 </table>
 
-### v1.2: USSR KR1858VM3
+### v1.2: USSR KR1858VM3 / Profi
 
-[_Tested by azesmbog](https://discord.com/channels/654774470652723220/689220116801650811/1063902008744091748)
+[_Tested by azesmbog_](https://discord.com/channels/654774470652723220/689220116801650811/1063902008744091748)
 
 <table>
 	<tr><td><code>z80ccfscr.tap</code></td></tr>
-	<tr><td><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-01-14%7D%7Bazesmbog%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20ST%20Z84C00AB6%7D%20CCF%20Scr.png"></td></tr>
+	<tr><td><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2%20%282022-01-26%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-01-14%7D%7Bazesmbog%7D%7BProfi%3B%20CPU%20USSR%20KR1858VM3%7D%20CCF%20Scr.jpg"></td></tr>
 </table>
 
 
