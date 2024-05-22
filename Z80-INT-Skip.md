@@ -180,17 +180,23 @@ It's running long blocks of the particular instruction or prefix bytes for rough
 
 ## Results on real hardware
 
+### v4.1: Zilog Z8400APS/8622 / ZX Spectrum +2 (ES Z70500 Iss 3)
+
+[_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1183847969020194836)
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20INT%20Skip%20v4.1%20%282023-05-21%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2023-12-11%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+2%20ES%20Z70500%20Iss%203%3B%20CPU%20Zilog%20Z8400APS%7D.jpg)
+
 ### v4.1: GSS Z8400APS/8511 / ZX Spectrum + 128K (ES Version 2-1, ULA 7K010E5)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1183847969020194836)
 
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20INT%20Skip%20v4.1%20%282023-05-21%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2023-12-11%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20128K%20ES%20Version%202-1%3B%20CPU%20GSS%20Z8400APS%3B%20ULA%207K010E5%7D.jpg)
 
-### v4.1: Zilog Z8400APS/8622 / ZX Spectrum +2 (ES Z70500 Iss 3)
+### v4.1: ST Z84C00HB6 / ZX Spectrum +2B
 
-[_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1183847969020194836)
+[_Tested by David Banks_](https://github.com/redcode/Z80_XCF_Flavor/issues/2#issuecomment-2124580904)
 
-![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20INT%20Skip%20v4.1%20%282023-05-21%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2023-12-11%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+2%20ES%20Z70500%20Iss%203%3B%20CPU%20Zilog%20Z8400APS%7D.jpg)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20INT%20Skip%20v4.1%20%282023-05-21%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2024-05-22%7D%7BBanks,%20David%7D%7BZX%20Spectrum%20+2B%3B%20ST%20Z84C00HB6%7D.jpg)
 
 ### v2.1: USSR T34VM1 / Profi
 
