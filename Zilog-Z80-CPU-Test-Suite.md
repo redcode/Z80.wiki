@@ -544,6 +544,15 @@ _Tested by Ricardo Martínez Cantero_
 	</tr>
 </table>
 
+### v1.0: MME 80A-CPU / Profi
+
+[_Tested by azesmbog_](https://discord.com/channels/654774470652723220/689220116801650811/929689979679023144)
+
+<table>
+	<tr><td><code>z80ccf.tap</code></td></tr>
+	<tr><td><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.0%20%282012-12-08%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-09%7D%7Bazesmbog%7D%7BProfi%3B%20CPU%20MME%2080A-CPU%7D%20CCF.png"></td></tr>
+</table>
+
 ### v1.0: NEC D780C-1 / ZX Spectrum + (ES Issue 6A)
 
 [_Tested by José Ismael Sánchez Ordiñana_](https://jisanchez.com/test-a-dos-placas-de-zx-spectrum)
