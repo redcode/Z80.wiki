@@ -521,11 +521,14 @@ _Tested by Ricardo Martínez Cantero_
 
 [_Tested by azesmbog_](https://discord.com/channels/654774470652723220/689220116801650811/932721028180897812)
 
-The errors are not shown in the image but are possibly related to unstable or unexpected I/O values.
-
 <table>
 	<tr><td><code>z80full.tap</code></td></tr>
-	<tr><td><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.1a%20%282022-01-17%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-17%7D%7Bazesmbog%7D%7BProfi%3B%20CPU%20MME%2080A-CPU%7D%20Full.png"></td></tr>
+	<tr>
+		<td>
+			The errors are not shown in the image but are possibly related to unstable or unexpected I/O values.<br>
+			<img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.1a%20%282022-01-17%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2022-01-17%7D%7Bazesmbog%7D%7BProfi%3B%20CPU%20MME%2080A-CPU%7D%20Full.png">
+		</td>
+	</tr>
 </table>
 
 ### v1.1rc1: MME 80A-CPU / Profi
