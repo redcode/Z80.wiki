@@ -93,12 +93,16 @@
 | US4486827   | [[Special reset]].                   | 1982-01-18 | 1984-12-04 | Zilog | [pdf](https://zxe.io/depot/documents/patents/US4486827.pdf) |
 | US6502181B1 | Zilog eZ80 CPU.                      | 1999-09-17 | 2002-12-31 | Zilog | [pdf](https://zxe.io/depot/documents/patents/US6502181B1.pdf) |
 
-## Important forum threads
+## Important threads
 
 <table>
 	<tr>
-		<th>Forum</th>
+		<th>Website</th>
 		<th>Thread</th>
+	</tr>
+	<tr>
+		<td><a href="https://zxpress.ru">ZXPRESS</a></td>
+		<td><a href="https://zxpress.ru/zxnet/zxnet.pc/5909">команда BIT n,(HL)</a></td>
 	</tr>
 	<tr>
 		<td rowspan="3" valign="top"><a href="https://spectrumcomputing.co.uk/forums/">Spectrum Computing</a></td>
@@ -142,3 +146,9 @@
 		<td><a href="https://zxpress.ru/zxnet/zxnet.pc/5909">команда BIT n,(HL)</a></td>
 	</tr>
 </table>
+
+## Important articles, discussions and issues on GitHub
+
+* [SCF/CCF flags test incorrect or incomplete](https://github.com/redcode/Z80_XCF_Flavor/issues/2)
+* [Undocumented Flags](https://github.com/hoglet67/Z80Decoder/wiki/Undocumented-Flags)
+* [Unstable CCF SCF Behaviour](https://github.com/hoglet67/Z80Decoder/wiki/Unstable-CCF-SCF-Behaviour)
