@@ -355,9 +355,10 @@ The erroneous values are possibly due to the CPU being in turbo mode.
 
 ### v4.1+: MME 80A-CPU / Profi
 
-[_Tested by azesmbog_](https://discord.com/channels/848534208129138738/848659427527360563/929714926900088883)
+_Tested by azesmbog_ ([1](https://discord.com/channels/654774470652723220/689220116801650811/929659645017096212), [2](https://discord.com/channels/848534208129138738/848659427527360563/929714926900088883))
 
-![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+%20%282022-01-06%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-01-09%7D%7Bazesmbog%7D%7BProfi%3B%20CPU%2080A-CPU%7D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+%20%282022-01-06%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-01-09%7D%7Bazesmbog%7D%7BProfi%3B%20CPU%2080A-CPU%7D%20%231%20without%20Kempston.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v4.1+%20%282022-01-06%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-01-09%7D%7Bazesmbog%7D%7BProfi%3B%20CPU%2080A-CPU%7D%20%232%20with%20Kempston.png)
 
 ### v4.0: SGS Z8400AB1 / ZX Spectrum + (Issue 4B)
 
