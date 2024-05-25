@@ -93,59 +93,27 @@
 | US4486827   | [[Special reset]].                   | 1982-01-18 | 1984-12-04 | Zilog | [pdf](https://zxe.io/depot/documents/patents/US4486827.pdf) |
 | US6502181B1 | Zilog eZ80 CPU.                      | 1999-09-17 | 2002-12-31 | Zilog | [pdf](https://zxe.io/depot/documents/patents/US6502181B1.pdf) |
 
-## Important forum threads
+## Discussions, wikis and forum threads
 
-<table>
-	<tr>
-		<th>Forum</th>
-		<th>Thread</th>
-	</tr>
-	<tr>
-		<td rowspan="3" valign="top"><a href="https://spectrumcomputing.co.uk/forums/">Spectrum Computing</a></td>
-		<td><a href="https://spectrumcomputing.co.uk/forums/viewtopic.php?t=6102">Z80 Block Flags Test for the "recently" discovered behavior of the block instructions of the Z80 CPU</a></td>
-	</tr>
-	<tr>
-		<td><a href="https://spectrumcomputing.co.uk/forums/viewtopic.php?t=7086">New discovery on Z80 interrupts</a></td>
-	</tr>
-	<tr>
-		<td><a href="https://spectrumcomputing.co.uk/forums/viewtopic.php?t=10555">New discovery on Z80 I/O block instructions</a></td>
-	</tr>
-	<tr>
-		<td rowspan="2" valign="top"><a href="https://stardot.org.uk/forums/">StarDot</a></td>
-		<td><a href="https://stardot.org.uk/forums/viewtopic.php?f=3&t=15464">Z80 Protocol Decoder</a></td>
-	</tr>
-	<tr>
-		<td><a href="https://stardot.org.uk/forums/viewtopic.php?t=24662">New discovery on Z80 interrupts</a></td>
-	</tr>
-	<tr>
-		<td rowspan="4" valign="top"><a href="https://worldofspectrum.org/forums/">World of Spectrum</a></td>
-		<td><a href="https://worldofspectrum.org/forums/discussion/20345">MEMPTR tests for emulator authors</a></td>
-	</tr>
-	<tr>
-		<td><a href="https://worldofspectrum.org/forums/discussion/41704">SCF/CCF flags - new discovery</a></td>
-	</tr>
-	<tr>
-		<td><a href="https://worldofspectrum.org/forums/discussion/41834">New Z80 CPU emulation tester</a></td>
-	</tr>
-	<tr>
-		<td><a href="https://worldofspectrum.org/forums/discussion/34574">RAND USR that doesn't work in emulators and clones</a></td>
-	</tr>
-	<tr>
-		<td rowspan="2" valign="top"><a href="https://zx-pk.ru/forum.php">ZX-PK.ru: Speccy наш выбор</a></td>
-		<td><a href="https://zx-pk.ru/threads/2506-komanda-bit-n-(hl).html">команда BIT n,(HL)</a></td>
-	</tr>
-	<tr>
-		<td><a href="https://zx-pk.ru/threads/2586-prosba-realshchikam-ot-emulyatorshchikov.html">Просьба реальщикам от эмуляторщиков</a></td>
-	</tr>
-	<tr>
-		<td><a href="https://zxpress.ru">ZXPRESS</a></td>
-		<td><a href="https://zxpress.ru/zxnet/zxnet.pc/5909">команда BIT n,(HL)</a></td>
-	</tr>
-</table>
-
-## Important articles, discussions and issues on GitHub
-
-* [SCF/CCF flags test incorrect or incomplete](https://github.com/redcode/Z80_XCF_Flavor/issues/2)
-* [David Bank's Z80Decoder wiki](https://github.com/hoglet67/Z80Decoder/wiki)
-	* [Undocumented Flags](https://github.com/hoglet67/Z80Decoder/wiki/Undocumented-Flags)
-	* [Unstable CCF SCF Behaviour](https://github.com/hoglet67/Z80Decoder/wiki/Unstable-CCF-SCF-Behaviour)
+* GitHub
+	* [SCF/CCF flags test incorrect or incomplete](https://github.com/redcode/Z80_XCF_Flavor/issues/2)
+	* [David Bank's Z80Decoder wiki](https://github.com/hoglet67/Z80Decoder/wiki)
+		* [Undocumented Flags](https://github.com/hoglet67/Z80Decoder/wiki/Undocumented-Flags)
+		* [Unstable CCF SCF Behaviour](https://github.com/hoglet67/Z80Decoder/wiki/Unstable-CCF-SCF-Behaviour)
+* [Spectrum Computing](https://spectrumcomputing.co.uk/forums/)
+	* [Z80 Block Flags Test for the "recently" discovered behavior of the block instructions of the Z80 CPU](https://spectrumcomputing.co.uk/forums/viewtopic.php?t=6102)
+	* [New discovery on Z80 interrupts](https://spectrumcomputing.co.uk/forums/viewtopic.php?t=7086)
+	* [New discovery on Z80 I/O block instructions](https://spectrumcomputing.co.uk/forums/viewtopic.php?t=10555)
+* [StarDot](https://stardot.org.uk/forums/)
+	* [Z80 Protocol Decoder](https://stardot.org.uk/forums/viewtopic.php?f=3&t=15464)
+	* [New discovery on Z80 interrupts](https://stardot.org.uk/forums/viewtopic.php?t=24662)
+* [World of Spectrum](https://worldofspectrum.org/forums/)
+	* [MEMPTR tests for emulator authors](https://worldofspectrum.org/forums/discussion/20345)
+	* [SCF/CCF flags - new discovery](https://worldofspectrum.org/forums/discussion/41704)
+	* [New Z80 CPU emulation tester](https://worldofspectrum.org/forums/discussion/41834)
+	* [RAND USR that doesn't work in emulators and clones](https://worldofspectrum.org/forums/discussion/34574)
+* [ZX-PK.ru: Speccy наш выбор](https://zx-pk.ru/forum.php)
+	* [команда BIT n,(HL)](https://zx-pk.ru/threads/2506-komanda-bit-n-(hl).html)
+	* [Просьба реальщикам от эмуляторщиков](https://zx-pk.ru/threads/2586-prosba-realshchikam-ot-emulyatorshchikov.html)
+* [ZXPRESS](https://zxpress.ru)
+	* [команда BIT n,(HL)](https://zxpress.ru/zxnet/zxnet.pc/5909)
