@@ -146,5 +146,6 @@
 ## Important articles, discussions and issues on GitHub
 
 * [SCF/CCF flags test incorrect or incomplete](https://github.com/redcode/Z80_XCF_Flavor/issues/2)
-* [Undocumented Flags](https://github.com/hoglet67/Z80Decoder/wiki/Undocumented-Flags)
-* [Unstable CCF SCF Behaviour](https://github.com/hoglet67/Z80Decoder/wiki/Unstable-CCF-SCF-Behaviour)
+* [David Bank's Z80Decoder wiki](https://github.com/hoglet67/Z80Decoder/wiki)
+	* [Undocumented Flags](https://github.com/hoglet67/Z80Decoder/wiki/Undocumented-Flags)
+	* [Unstable CCF SCF Behaviour](https://github.com/hoglet67/Z80Decoder/wiki/Unstable-CCF-SCF-Behaviour)
