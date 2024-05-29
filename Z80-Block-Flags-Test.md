@@ -321,6 +321,12 @@ It's possible the behaviour will be different for different Z80 clones or techno
 
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0%20%282022-02-17%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2023-01-22%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%20Issue%203B%20%28recreated%29%3B%20CPU%20GoldStar%20Z8400APS%7D.png)
 
+### v5.0 (2022-02-17): NEC D70008AC-6 / ZX Spectrum +2B
+
+[_Tested by David Banks_](https://github.com/redcode/Z80_XCF_Flavor/issues/2#issuecomment-2134702449)
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20Block%20Flags%20Test%20v5.0%20%282022-02-17%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2024-05-28%7D%7BBanks,%20David%7D%7BZX%20Spectrum%20+2B%3B%20NEC%20D70008AC-6%7D.jpg)
+
 ### v5.0 (2022-02-17): Mostek MK3880N-4 / ZX Spectrum 48K Issue 3B (recreated)
 
 [_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/981509193439780895/1066790140153958510)
