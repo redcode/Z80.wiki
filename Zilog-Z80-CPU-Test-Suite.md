@@ -199,6 +199,15 @@
 
 ## Results on real hardware
 
+### v1.2a: NEC D70008AC-6 / ZX Spectrum +2B
+
+[_Tested by David Banks_](https://github.com/redcode/Z80_XCF_Flavor/issues/2#issuecomment-2134702449)
+
+<table>
+	<tr><td><code>z80ccfscr.tap</code></td></tr>
+	<tr><td><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Zilog%20Z80%20CPU%20Test%20Suite%20v1.2a%20%282023-12-02%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2024-05-28%7D%7BBanks,%20David%7D%7BZX%20Spectrum%20+2B%3B%20NEC%20D70008AC-6%7D%20CCF%20Scr.jpg"></td></tr>
+</table>
+
 ### v1.2: Zilog / ZX Spectrum 48K (Issue 3B)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1180906267817021460)
