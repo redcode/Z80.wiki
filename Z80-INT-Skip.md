@@ -192,6 +192,12 @@ It's running long blocks of the particular instruction or prefix bytes for rough
 
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20INT%20Skip%20v4.1%20%282023-05-21%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2023-12-11%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+%20128K%20ES%20Version%202-1%3B%20CPU%20GSS%20Z8400APS%3B%20ULA%207K010E5%7D.jpg)
 
+### v4.1: NEC D70008AC-6 / ZX Spectrum +2B
+
+[_Tested by David Banks_](https://github.com/redcode/Z80_XCF_Flavor/issues/2#issuecomment-2134702449)
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Z80%20INT%20Skip%20v4.1%20%282023-05-21%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2024-05-28%7D%7BBanks,%20David%7D%7BZX%20Spectrum%20+2B%3B%20NEC%20D70008AC-6%7D.jpg)
+
 ### v4.1: ST Z84C00HB6 / ZX Spectrum +2B
 
 [_Tested by David Banks_](https://github.com/redcode/Z80_XCF_Flavor/issues/2#issuecomment-2124580904)
