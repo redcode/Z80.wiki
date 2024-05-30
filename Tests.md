@@ -1,4 +1,4 @@
-### Acorn Z80 Second processor
+### Acorn Z80 Second Processor
 
 * [Unstable CCF/SCF Behaviour Test Program](https://github.com/hoglet67/Z80Decoder/wiki/Unstable-CCF-SCF-Behaviour)
 
