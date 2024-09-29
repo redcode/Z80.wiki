@@ -115,5 +115,6 @@
 * [ZX-PK.ru: Speccy наш выбор](https://zx-pk.ru/forum.php)
 	* [команда BIT n,(HL)](https://zx-pk.ru/threads/2506-komanda-bit-n-(hl).html)
 	* [Просьба реальщикам от эмуляторщиков](https://zx-pk.ru/threads/2586-prosba-realshchikam-ot-emulyatorshchikov.html)
+	* [Реверс-инжиниринг Z80](https://zx-pk.ru/threads/34173-revers-inzhiniring-z80.html)
 * [ZXPRESS](https://zxpress.ru)
 	* [команда BIT n,(HL)](https://zxpress.ru/zxnet/zxnet.pc/5909)
