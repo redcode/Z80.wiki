@@ -83,7 +83,7 @@ If a special reset pulse occurs when /HALT is low the HALT state is exited immed
 
 Therefore apart from which registers are preserved it can be seen that there is another difference between a normal and a special reset during the HALT state: the latter executes an instruction between the `HALT` and the actual reset. This could be used to save PC without the need for an external register. `CALL` pushes a return address but the two memory reads to get the address of the subroutine are a waste of time as it is never actually called. `RST` is a better choice as it is single-byte and faster. `RST 18` was used during tests but any of the eight restarts would do as the address is effectively redundant and `RST 00` is perhaps the most appropriate.
 
-Tests indicate that there is a significant difference between special resets when unhalted and halted. For the latter the HALT state prevents PC from incrementing during M1T1 at the start of the opcode fetch after `HALT` and PC is one less than it should be for the remainder of the instruction, e.g. `RST` pushes its own address onto the stack. When unhalted PC will be one more and correct. Three examples from testing are shown below. 
+Tests indicate that there is a significant difference between special resets when unhalted and halted. For the latter the HALT state prevents PC from incrementing during M1T1 at the start of the opcode fetch after `HALT` and PC is one less than it should be for the remainder of the instruction. **This is a Z80 CPU hardware bug.** When unhalted PC will be one more and correct. Three examples from testing are shown below. 
 
 ```
 0011  xxx          Not in halt state
@@ -181,7 +181,7 @@ The Z80 special reset has been tested and works as described in the patent. A di
 
 ## Thanks
 
-A very special thank you to [Dave Stevenson](http://www.primrosebank.net/about.htm) for not only hosting the [original article](http://primrosebank.net/computers/z80/z80_special_reset.htm) and allowing his [MTX Plus<sup>+</sup>](http://www.primrosebank.net/computers/mtx/projects/mtxplus/mtxplus.htm) project to be delayed but also for performing all the tests and reporting the results, often without being told what they were all about. The whole process took far longer than anticipated and throughout Dave was remarkably patient and good-humoured.
+A very special thank you to [Dave Stevenson](http://www.primrosebank.net/about.htm) for not only hosting the [original article](http://primrosebank.net/computers/z80/z80_special_reset.htm) and allowing his [MTX Plus<sup>+</sup>](http://www.primrosebank.net/computers/mtx/projects/mtxplus/mtxplus.htm) project to be delayed but also for performing all the tests and reporting the results often without being told what they were all about. The whole process took far longer than anticipated and throughout Dave was remarkably patient and good-humoured.
 
 _Tony Brewer  
 December 2014 (revised November 2022)_
