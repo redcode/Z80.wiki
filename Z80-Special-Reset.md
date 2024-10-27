@@ -13,7 +13,7 @@ The patent document should be downloaded to learn more about the intended applic
 
 ## How the special reset is generated
 
-![imagen](http://primrosebank.net/computers/z80/control/sr/z80_special_reset_1.gif)
+![z80_special_reset_1](https://github.com/user-attachments/assets/276b007a-b3a2-45cb-b8c9-9f2ae64a217b)
 
 Very precise timing is required to generate a special reset signal. The figure above shows a Z80 instruction [[opcode fetch|Machine cycles#Opcode fetch]] (M1 cycle). To be special /RESET must be low only at the rising edge of clock state M1T2 as shown in red (the low pulse width is illustrative). A reset will be normal if /RESET is low at any rising edge of CLK other than M1T2. The results of tests with reset pulses 1T and 2T long during M1 cycles are shown below. (Other M-cycles were not considered as a special reset during these is impossible.)
 
@@ -38,7 +38,7 @@ Note that a reset pulse that is very short (much less than 1T long) will still g
 
 Below is a modified version of Fig. 11 from the patent with changes made for clarity and consistency. The external logic with two D-type flip-flops is just one way to create the special reset pulse (note that M1 here is /M1 inverted). During testing the special reset signal was a registered output from a [programmable logic device (PLD)](https://en.wikipedia.org/wiki/Programmable_logic_device) clocked on the falling edge of CLK, enabled when /M1 is low and /MREQ is high.
 
-![imagen](http://primrosebank.net/computers/z80/control/sr/z80_special_reset_2.gif)
+![z80_special_reset_2](https://github.com/user-attachments/assets/dfc3cd63-0b00-4add-8743-62ff29c0d975)
 
 As there is only one reset pin the Z80 designers needed to include extra circuitry to distinguish between the two reset functions. Inside the chip are the equivalent of three D-type flip-flops, two with enable and one with enable and clear. The RESI f-f samples the /RESET input on every rising edge of CLK, the normal reset f-f samples RESI on every falling edge of CLK except in M1T2 and the special reset f-f samples RESI on the falling edge in M1T2 only.
 
