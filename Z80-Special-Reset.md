@@ -178,7 +178,7 @@ Tests used a variety of different CPUs from Zilog, [Mostek](https://en.wikipedia
 
 ## Conclusions
 
-The Z80 special reset has been tested and works as described in the patent. A difference was detected in the program counter just before the special reset takes effect depending on whether the CPU was halted or unhalted. Normal reset pulses less than 3T long were also tested successfully.
+The Z80 special reset has been tested and works as described in the patent. Normal reset pulses less than 3T long were also tested successfully. A difference was detected in the program counter just before the special reset takes effect depending on whether the CPU was unhalted or halted and incorrect data can be read or written if the latter. 
 
 ## Thanks
 
