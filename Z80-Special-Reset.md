@@ -83,7 +83,7 @@ If a special reset pulse occurs when /HALT is low the HALT state is exited immed
 
 Therefore apart from which registers are preserved it can be seen that there is another difference between a normal and a special reset during the HALT state: the latter executes an instruction between the `HALT` and the actual reset. This could be used to save PC without the need for an external register. `CALL` pushes a return address but the two memory reads to get the address of the subroutine are a waste of time as it is never actually called. `RST` is a better choice as it is single-byte and faster. `RST 18` was used during tests but any of the eight restarts would do as the address is effectively redundant and `RST 00` is perhaps the most appropriate.
 
-Tests indicate that there is a significant difference between special resets when unhalted and halted. For the latter the HALT state prevents PC from incrementing during M1T1 at the start of the opcode fetch after `HALT` so PC is one less than it should be for the remainder of the instruction. Although not recognized as such at the time **this is a Z80 CPU hardware bug that affects multi-byte instructions**. Three examples from testing are shown below. 
+Tests indicate that there is a significant difference between special resets when unhalted and halted. For the latter the HALT state prevents PC from incrementing during M1T1 at the start of the opcode fetch after `HALT` so PC is one less than it should be for the remainder of the instruction. This is a **Z80 CPU hardware bug** that affects multi-byte instructions and can write the wrong data to a register or data to the wrong address. Three examples from testing are shown below. 
 
 ```
 0011  xxx          Not in halt state
@@ -100,13 +100,14 @@ Tests indicate that there is a significant difference between special resets whe
 
 0011  xxx          Not in halt state
 0012  HALT
-0013  LD (8000),A  Special reset during fetch from 0013 **
-0015  DB 80        Fetch from 0015, opcode ignored, 0000 -> PC ***
+0013  LD (8000),A  Special reset during fetch from 0013 ** ***
+0015  DB 80        Fetch from 0015, opcode ignored, 0000 -> PC ****
 0000  xxx          Fetch from 0000, starts 17T after start of fetch from 0013
 
-  * Address pushed onto stack = 0013
- ** HALT low at rising and falling edges of M1T1 and M1T2
-*** High byte of address read as opcode but ignored
+   *  Address pushed onto stack = 0013
+  **  HALT low at rising and falling edges of M1T1 and M1T2
+ ***  A written to (0032) not (8000) !
+****  High byte of address read as opcode but ignored
 ```
 
 The state of /HALT at the rising edge of CLK when /RESET is low could be stored so that the special reset routines know whether or not PC should be incremented before resuming normal program execution. An alternative solution that would work when halted or unhalted would be to store the value of PC when /RESET is low and replace all opcodes with `NOP` until there is a fetch from address zero. However memory cycles would have to be continually examined to ensure the special reset pulse does not occur immediately after a prefix fetch.
