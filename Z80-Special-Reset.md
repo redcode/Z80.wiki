@@ -178,7 +178,7 @@ Tests used a variety of different CPUs from Zilog, [Mostek](https://en.wikipedia
 
 ## Conclusions
 
-The Z80 special reset has been tested and works as described in the patent. A hardware bug was discovered when the special reset occurs after a HALT instruction. Normal reset pulses less than 3T long were tested successfully. 
+The Z80 special reset has been tested and works as described in the patent. A hardware bug was discovered when the special reset occurs after a HALT instruction. Normal reset pulses less than three clock cycles long were tested successfully. 
 
 ## Thanks
 
