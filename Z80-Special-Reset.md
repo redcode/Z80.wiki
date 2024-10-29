@@ -83,7 +83,7 @@ If a special reset pulse occurs when /HALT is low the HALT state is exited immed
 
 Therefore apart from which registers are preserved it can be seen that there is another difference between a normal and a special reset during the HALT state: the latter executes an instruction between the `HALT` and the actual reset. This could be used to save PC without the need for an external register. `CALL` pushes a return address but the two memory reads to get the address of the subroutine are a waste of time as it is never actually called. `RST` is a better choice as it is single-byte and faster. `RST 18` was used during tests but any of the eight restarts would do as the address is effectively redundant and `RST 00` is perhaps the most appropriate.
 
-Tests indicate that there is a significant difference between special resets when unhalted and halted. For the latter the HALT state prevents PC from incrementing during M1T1 at the start of the opcode fetch after `HALT` so PC is one less than it should be for the remainder of the instruction. This is a **Z80 CPU hardware bug** that affects multi-byte instructions. Three examples from testing are shown below. 
+Tests indicate that there is a significant difference between special resets when unhalted and halted. For the latter the HALT state prevents PC from incrementing during M1T1 at the start of the opcode fetch after `HALT` so PC is one less than it should be for the remainder of the instruction. This is a **Z80 CPU hardware bug** that corrupts the data or address during multi-byte instructions. Three examples from testing are shown below. 
 
 ```
 0011  xxx          Not in halt state
@@ -178,7 +178,7 @@ Tests used a variety of different CPUs from Zilog, [Mostek](https://en.wikipedia
 
 ## Conclusions
 
-The Z80 special reset has been tested and works as described in the patent. A difference was detected in the program counter depending on whether the CPU was unhalted or halted and incorrect data can be read or written if the latter. Normal reset pulses less than 3T long were also tested successfully. 
+The Z80 special reset has been tested and works as described in the patent. A hardware bug was discovered when the special reset occurs after a HALT instruction. Normal reset pulses less than 3T long were also tested successfully. 
 
 ## Thanks
 
