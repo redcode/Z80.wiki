@@ -12,7 +12,7 @@ The patent document should be downloaded to learn more about the intended applic
 
 ![z80_special_reset_1](https://github.com/user-attachments/assets/276b007a-b3a2-45cb-b8c9-9f2ae64a217b)
 
-Very precise timing is required to generate a special reset signal. The figure above shows a Z80 instruction [[opcode fetch|Machine cycles#Opcode fetch]] (M1 cycle). To be special /RESET must be low only at the rising edge of clock state M1T2 as shown in red (the low pulse width is illustrative). A reset will be normal if /RESET is low at any rising edge of CLK other than M1T2. The results of tests with reset pulses 1T and 2T long during M1 cycles are shown below. Other M-cycles were not considered as a special reset during these is impossible.
+Very precise timing is required to generate a special reset signal. The figure above shows a Z80 instruction [[opcode fetch|Machine cycles#Opcode fetch]] (M1 cycle). To be special /RESET must be low only at the rising edge of clock state M1T2 as shown in red (the low pulse width is illustrative). A reset will be normal if /RESET is low at any rising edge of CLK other than M1T2. The results of tests with reset pulses 1T and 2T long during M1 cycles are shown below. Other M cycles were not considered as a special reset during these is impossible.
 
 ```
 RESET low at rising edge of   Type of
