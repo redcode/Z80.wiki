@@ -106,8 +106,6 @@ Tests show there is a significant difference between special resets when unhalte
  ***  High byte of address read as opcode but ignored
 ```
 
-The state of /HALT at the rising edge of CLK when /RESET is low could be stored so that the special reset routines know whether or not PC should be incremented before resuming normal program execution. An alternative solution that would work when halted or unhalted would be to store the value of PC when /RESET is low and replace all opcodes with `NOP` until there is a fetch from address zero. However memory cycles would have to be continually examined to ensure the special reset pulse does not occur immediately after a prefix fetch.
-
 If the special reset pulse occurs when /HALT is high during a `HALT` opcode fetch then PC is incremented at the end of the fetch and /HALT goes low very briefly. If the special reset pulse occurs when /HALT is low during a `HALT` fetch (two consecutive `HALT` instructions) then /HALT goes high before the rising edge of M1T3, PC is not incremented at the end of the fetch and /HALT goes low again very briefly. Examples of program execution in both cases are shown below.
 
 ```
