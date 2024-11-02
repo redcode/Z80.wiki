@@ -76,7 +76,7 @@ An interesting situation arises when there is a special reset pulse after a `HAL
 
 The answer is no. When /HALT is low PC has already been incremented and the opcode fetched is for the instruction after `HALT`. The HALT state stops this instruction from being executed and PC from incrementing so this opcode is read again and again until an exit condition occurs. An interrupt when halted pushes PC onto the stack unchanged as it is already the correct return address. This is no different from an interrupt when not halted as /INT and /NMI are sampled and accepted at the end of an instruction by which time PC has incremented. (**N.B.** What _["The Undocumented Z80 Documented"](https://zxe.io/depot/documents/technical/Undocumented%20Z80%20Documented,%20The%20v0.91%20%282005-09-18%29%28Young,%20Sean%29%28en%29%5B%21%5D.pdf)_ says about `HALT` and PC is wrong.)
 
-If a special reset pulse occurs when /HALT is low the HALT state is exited and the opcode of the instruction after `HALT` is fetched and executed with no delay. This is possible because special reset is sampled on the rising edge of M1T2 and the opcode is sampled on the rising edge of M1T3. (Tests show that /HALT goes high after the falling edge of M1T2.) Once the instruction after `HALT` is completed there is an opcode fetch of the next instruction then a fetch from address zero as already described.
+If a special reset pulse occurs when /HALT is low the HALT state is exited and the opcode of the instruction after `HALT` is fetched and executed with no delay. This is possible because special reset is sampled on the rising edge of M1T2 and the opcode is sampled on the rising edge of M1T3. Tests show that /HALT goes high after the falling edge of M1T2. Once the instruction after `HALT` is completed there is an opcode fetch of the next instruction then a fetch from address zero as already described.
 
 Therefore apart from which registers are zeroed it can be seen that there is another difference between a normal and a special reset during the HALT state: the latter executes an instruction between the `HALT` and the actual reset. This could be used to save PC without the need for an external register. `CALL` pushes a return address but the two memory reads to get the address of the subroutine are a waste of time as it is never actually called. `RST` is a better choice as it is single-byte and faster. `RST 18` was used during tests but any of the eight restarts would do as the address is effectively redundant and `RST 00` is perhaps the most appropriate.
 
@@ -85,26 +85,25 @@ Tests show there is a significant difference between special resets when unhalte
 ```
 0011  xxx          Not in halt state
 0012  HALT
-0013  RST 18       Special reset during fetch from 0013 * **
+0013  RST 18       Special reset during fetch from 0013 *
 0018  xxx          Fetch from 0018, opcode ignored, 0000 -> PC
 0000  xxx          Fetch from 0000, starts 15T after start of fetch from 0013
 
 0011  xxx          Not in halt state
 0012  HALT
-0013  PUSH AF      Special reset during fetch from 0013 **
+0013  PUSH AF      Special reset during fetch from 0013
 0013  PUSH AF      Fetch from 0013 again, opcode ignored, 0000 -> PC
 0000  xxx          Fetch from 0000, starts 15T after start of first fetch from 0013
 
 0011  xxx          Not in halt state
 0012  HALT
-0013  LD (8000),A  Special reset during fetch from 0013 ** ***
-0015  DB 80        Fetch from 0015, opcode ignored, 0000 -> PC ****
+0013  LD (8000),A  Special reset during fetch from 0013 **
+0015  DB 80        Fetch from 0015, opcode ignored, 0000 -> PC ***
 0000  xxx          Fetch from 0000, starts 17T after start of fetch from 0013
 
    *  Address pushed onto stack = 0013
-  **  HALT low at rising and falling edges of M1T1 and M1T2
- ***  A written to (0032) not (8000) !
-****  High byte of address read as opcode but ignored
+  **  A written to (0032) not (8000) !
+ ***  High byte of address read as opcode but ignored
 ```
 
 The state of /HALT at the rising edge of CLK when /RESET is low could be stored so that the special reset routines know whether or not PC should be incremented before resuming normal program execution. An alternative solution that would work when halted or unhalted would be to store the value of PC when /RESET is low and replace all opcodes with `NOP` until there is a fetch from address zero. However memory cycles would have to be continually examined to ensure the special reset pulse does not occur immediately after a prefix fetch.
