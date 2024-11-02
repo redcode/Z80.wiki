@@ -111,17 +111,14 @@ If the special reset pulse occurs when /HALT is high during a `HALT` opcode fetc
 ```
 0011  xxx          Not in halt state
 0012  HALT         Special reset during fetch from 0012
-0013  xxx          Fetch from 0013, opcode ignored, 0000 -> PC *
+0013  xxx          Fetch from 0013, opcode ignored, 0000 -> PC
 0000  xxx          Fetch from 0000, starts 8T after start of fetch from 0012
 
 0011  xxx          Not in halt state
 0012  HALT
-0013  HALT         Special reset during first fetch from 0013 **
-0013  HALT         Fetch from 0013 again, opcode ignored, 0000 -> PC *
+0013  HALT         Special reset during first fetch from 0013
+0013  HALT         Fetch from 0013 again, opcode ignored, 0000 -> PC
 0000  xxx          Fetch from 0000, starts 8T after start of first fetch from 0013
-
- * HALT low at rising edge of M1T1 only
-** HALT low at rising and falling edges of M1T1 and M1T2
 ```
 
 ## How the tests were done
