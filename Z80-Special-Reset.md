@@ -29,7 +29,7 @@ RESET low at rising edge of   Type of
                   X    X       Normal
 ```
 
-Note that a reset pulse that is very short (much less than 1T long) will still generate a reset provided the minimum /RESET to rising edge of CLK setup and hold times are met. For the Z80A these are 60 ns and 0 ns respectively for the NMOS version or 60 ns and 10 ns respectively for the CMOS version. (The 10 ns hold time for CMOS also applies to /WAIT, /BUSREQ and /INT.)
+Note that a reset pulse that is very short (much less than 1T long) will still generate a reset provided the minimum /RESET to rising edge of CLK setup and hold times are met. For the Z80A these are 60 ns and 0 ns respectively for the NMOS version or 60 ns and 10 ns respectively for the CMOS version.
 
 ## How the CPU detects the special reset
 
