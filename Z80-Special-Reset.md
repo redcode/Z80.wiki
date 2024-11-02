@@ -39,7 +39,7 @@ Below is a modified version of Fig. 11 from the patent with changes made for cla
 
 As there is only one reset pin the Z80 designers included extra circuitry to distinguish between the two reset functions. Inside the chip are the equivalent of three D-type flip-flops, two with enable and one with enable and clear. The RESI f-f samples the /RESET input on every rising edge of CLK, the normal reset f-f samples RESI on every falling edge of CLK except in M1T2 and the special reset f-f samples RESI on the falling edge in M1T2 only.
 
-/NRES acts as an asynchronous clear for the special reset f-f. After /RESET goes low during M1T1 RESI goes high on the rising edge of M1T2 and CLRPC goes high on the falling edge. If /RESET is still low at the next rising edge (at the start of M1T3) /NRES will go low on the falling edge and clear CLRPC. Similarly if /RESET is low at the rising edges of both M1T1 and M1T2 /NRES will prevent CLRPC going high.
+/NRES acts as an asynchronous clear for the special reset f-f. After /RESET goes low during M1T1 RESI goes high on the rising edge of M1T2 and CLRPC goes high on the falling edge. If /RESET is still low at the next rising edge (at the start of M1T3) /NRES will go low on the falling edge and clear CLRPC. If /RESET is low at the rising edges of both M1T1 and M1T2 /NRES will prevent CLRPC going high.
 
 Therefore a 2T reset pulse is guaranteed to produce a normal reset at any time provided the minimum setup and hold times are met and the tests shown earlier prove this to be the case. However an asynchronous reset signal cannot be relied upon to always meet the setup time. It might not be detected until almost a whole clock cycle after becoming active which is why databooks say /RESET should be low for at least 3T.
 
