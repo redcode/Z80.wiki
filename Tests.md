@@ -22,6 +22,7 @@
 * [[IFF2 Bug]]
 * [[IFF2 Bug 128K]]
 * [[IN-MEMPTR]]
+* [[INI H and C Flags Clearing Test]]
 * [[LD A,R Test 2]]
 * [[SCF]]
 * [[SCF Tests]]
