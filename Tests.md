@@ -11,6 +11,9 @@
 * [[Z80 CCF Screen]]
 * [[Z80 XCF Flavor|Z80 XCF Flavor (CPC)]] &nbsp;[:octocat:](https://github.com/cpcitor/Z80_XCF_Flavor_CPC)
 
+### Master System
+* SMS Z80 Instruction Exerciser &nbsp;[:octocat:](https://github.com/maxim-zhao/zexall-sms)
+
 ### ZX Spectrum
 * [[ED777F]]
 * [[FDDD]]
