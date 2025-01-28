@@ -6,6 +6,7 @@
 * [[Diagnostics I]]
 * [[Diagnostics II]]
 * [[Z80 Instruction Set Exerciser]]
+* [[Z80 Processor Type Detection]] &nbsp;[:octocat:](https://github.com/skiselev/z80-tests)
 
 ### CPC
 * [[Z80 CCF Screen]]
