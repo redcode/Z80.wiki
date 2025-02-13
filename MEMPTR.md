@@ -169,7 +169,7 @@ The following table shows the instructions that affect the state of the MEMPTR r
 	</tr>
 	<tr>
 		<td><a href="Instruction-set#in-abyte"><code>in a,(BYTE)</code></a></td>
-		<td><code>((a << 8) | BYTE) + 1</code></td>
+		<td><code>((a<sub>i</sub> << 8) | BYTE) + 1</code></td>
 	</tr>
 	<tr>
 		<td>
