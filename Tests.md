@@ -16,6 +16,7 @@
 * [[SMS Z80 Instruction Exerciser]] &nbsp;[:octocat:](https://github.com/maxim-zhao/zexall-sms)
 
 ### ZX Spectrum
+* [[CPD-Test]]
 * [[ED777F]]
 * [[FDDD]]
 * [[FDDD2]]
