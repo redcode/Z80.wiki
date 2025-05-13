@@ -117,5 +117,6 @@
 	* [Просьба реальщикам от эмуляторщиков](https://zx-pk.ru/threads/2586-prosba-realshchikam-ot-emulyatorshchikov.html)
 	* [Реверс-инжиниринг Z80](https://zx-pk.ru/threads/34173-revers-inzhiniring-z80.html)
 	* [Загадка плавающих флагов `SCF/CCF` раскрыта!](https://zx-pk.ru/threads/35936-zagadka-plavayushchikh-flagov-scf-ccf-raskryta!.html)
+	* [CPD-Test для проверки изменения регистра MEMPTR инструкциями. Проверьте на реале плз](https://zx-pk.ru/threads/36139-cpd-test-dlya-proverki-izmeneniya-registra-memptr-instruktsiyami-proverte-na-reale-plz.html)
 * [ZXPRESS](https://zxpress.ru)
 	* [команда `BIT n,(HL)`](https://zxpress.ru/zxnet/zxnet.pc/5909)
