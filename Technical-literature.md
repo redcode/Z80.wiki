@@ -100,6 +100,8 @@
 	* [David Bank's Z80Decoder wiki](https://github.com/hoglet67/Z80Decoder/wiki)
 		* [Undocumented Flags](https://github.com/hoglet67/Z80Decoder/wiki/Undocumented-Flags)
 		* [Unstable `CCF/SCF` Behaviour](https://github.com/hoglet67/Z80Decoder/wiki/Unstable-CCF-SCF-Behaviour)
+* [SMS Power!](https://www.smspower.org/forums)
+	* [Z80 chip differences on Sega 8-bit platforms](https://www.smspower.org/forums/20531-Z80ChipDifferencesOnSega8BitPlatforms)
 * [Spectrum Computing](https://spectrumcomputing.co.uk/forums/)
 	* [Z80 Block Flags Test for the "recently" discovered behavior of the block instructions of the Z80 CPU](https://spectrumcomputing.co.uk/forums/viewtopic.php?t=6102)
 	* [New discovery on Z80 interrupts](https://spectrumcomputing.co.uk/forums/viewtopic.php?t=7086)
