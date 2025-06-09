@@ -45,15 +45,15 @@ Therefore a 2T reset pulse is guaranteed to produce a normal reset at any time p
 
 ## After the special reset is detected
 
-CLRPC going high is no guarantee that the reset will be special but if not cleared by /NRES CLRPC will stay high until the falling edge of T2 in the next M1 cycle. The patent shows CLRPC sampled on the rising edge of M1T2 at which time the type of reset is not in doubt and PC will be zeroed if CLRPC is set. However an opcode fetch from address zero must wait until the following M1 cycle as the incremented PC has already been placed on the address bus and /M1 has gone low. Thus following the instruction when /RESET is active there is an M1 cycle in which the opcode of the next instruction is fetched (but ignored). This extra M1 cycle is needed to complete the previous instruction due to fetch-execute overlap and is also when PC is zeroed.
+CLRPC going high is no guarantee that the reset will be special but if not cleared by /NRES CLRPC will stay high until the falling edge of T2 in the next M1 cycle. The patent shows CLRPC sampled on the rising edge of M1T2 at which time the type of reset is not in doubt and PC will be zeroed if CLRPC is set. However an opcode fetch from address zero must wait until the following M1 cycle as the incremented PC has already been placed on the address bus and /M1 has gone low. Thus following the instruction when /RESET is active there is an M1 cycle in which the opcode of the next instruction is fetched (but ignored). This extra M1 cycle is needed to complete the previous instruction due to fetch-execute overlap and is also when PC is zeroed (during M1T1).
 
 The patent describes external circuitry with a multiplexer that zeroes the data bus to ensure the opcode is read as a NOP (although test results indicate the opcode is ignored anyway) and a 16-bit register that holds the last value of PC before it changes to zero. This is the address to which the CPU should jump after the special reset routines have finished and so the instruction here must not be executed before then. Of course if the special reset was generated at a pre-determined breakpoint this continuation address would be known beforehand.
 
-To summarize the instruction in which the special reset pulse occurs is completed and due to the fetch-execute overlap the following opcode is fetched and ignored then the opcode at address zero is fetched and executed. No return address is pushed automatically onto the stack as the special reset is not an interrupt and if PC is not saved during the reset or the breakpoint specified in advance the CPU will not know the correct address to resume normal program execution.
+To summarize the instruction in which the special reset pulse occurs is completed and due to the fetch-execute overlap the following opcode is fetched and ignored then the opcode at address zero is fetched and executed. No return address is pushed automatically onto the stack as the special reset is not an interrupt and if PC is not saved during the reset or the breakpoint specified in advance the CPU will not know the correct address to resume normal program execution. If there is a continuous sequence of special reset pulses the opcode fetch from address zero will not occur until after the sequence has ended. 
 
 ## Prefixed instructions and the special reset
 
-Tests have shown that the special reset is accepted in the first or second M1 cycle of an instruction prefixed by `CB` the only difference being that the reset takes effect 4T sooner when /RESET is low during the second. Identical behaviour is assumed for the other prefixes `DD`, `ED` and `FD`. Thus the next M1 cycle after an accepted special reset pulse might not always be an opcode fetch of a new instruction. Prefixed instructions are followed by a disregarded opcode fetch in the same way as non-prefixed ones and two examples of program execution are shown below. 
+Tests have shown that the special reset is accepted in the first or second M1 cycle of an instruction prefixed by `CB` the only difference being that the reset takes effect 4T sooner when /RESET is low during the second. Identical behaviour is assumed for the other prefixes `DD`, `ED` and `FD`. Thus the next M1 cycle after an accepted special reset pulse might not always be an opcode fetch of a new instruction. Prefixed instructions are followed by a disregarded opcode fetch in the same way as non-prefixed ones and two examples of program execution are shown below. PC is zeroed during M1T1 of the first dummy fetch.
 
 ```
 PC    Instruction  Comments
@@ -69,10 +69,6 @@ PC    Instruction  Comments
       xxx = don't care
       All addresses are in hexadecimal 
 ```
-
-## A sequence of special reset pulses
-
-If there is a continuous sequence of special reset pulses the opcode fetch from address zero will not occur until after the sequence has ended. The gap between the first and second pulses is the time of the instruction in which the first pulse occurs or 4T less if it has a prefix. Thereafter the gap between pulses is 4T as this is the time of the dummy opcode fetch needed to complete an instruction due to fetch-execute overlap. A special reset pulse during this dummy fetch will generate another dummy fetch during which a special reset pulse will generate another dummy fetch and so on.
 
 ## Halt and the special reset
 
