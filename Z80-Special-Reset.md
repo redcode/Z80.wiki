@@ -72,7 +72,7 @@ PC    Instruction  Comments
 
 ## A sequence of special reset pulses
 
-A continuous sequence of special reset pulses prevents the reset from taking place and an opcode fetch from address zero will not happen until after the sequence has ended. The gap between the first and second pulses is the time of the instruction in which the first pulse occurs or 4T less if it has a prefix. Thereafter the gap between pulses is 4T as this is the time of the dummy opcode fetch needed to complete an instruction due to fetch-execute overlap. A special reset pulse during this dummy fetch will generate another dummy fetch during which a special reset pulse will generate another dummy fetch and so on.
+If there is a continuous sequence of special reset pulses the opcode fetch from address zero will not occur until after the sequence has ended. The gap between the first and second pulses is the time of the instruction in which the first pulse occurs or 4T less if it has a prefix. Thereafter the gap between pulses is 4T as this is the time of the dummy opcode fetch needed to complete an instruction due to fetch-execute overlap. A special reset pulse during this dummy fetch will generate another dummy fetch during which a special reset pulse will generate another dummy fetch and so on.
 
 ## Halt and the special reset
 
