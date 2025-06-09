@@ -51,10 +51,6 @@ The patent describes external circuitry with a multiplexer that zeroes the data 
 
 To summarize the instruction in which the special reset pulse occurs is completed and due to the fetch-execute overlap the following opcode is fetched and ignored then the opcode at address zero is fetched and executed. No return address is pushed automatically onto the stack as the special reset is not an interrupt and if PC is not saved during the reset or the breakpoint specified in advance the CPU will not know the correct address to resume normal program execution.
 
-## A sequence of special reset pulses
-
-A continuous sequence of special reset pulses prevents the reset from taking place and an opcode fetch from address zero will not happen until after the sequence has ended. The gap between the first and second pulses is the time of the instruction in which the first pulse occurs. Thereafter the gap between pulses is 4T as this is the time of the dummy opcode fetch needed to complete an instruction due to fetch-execute overlap. A special reset pulse during this dummy fetch will generate another dummy fetch during which a special reset pulse will generate another dummy fetch and so on.
-
 ## Prefixed instructions and the special reset
 
 Tests have shown that the special reset is accepted in the first or second M1 cycle of an instruction prefixed by `CB` the only difference being that the reset takes effect 4T sooner when /RESET is low during the second. Identical behaviour is assumed for the other prefixes `DD`, `ED` and `FD`. Thus the next M1 cycle after an accepted special reset pulse might not always be an opcode fetch of a new instruction. Prefixed instructions are followed by a disregarded opcode fetch in the same way as non-prefixed ones and two examples of program execution are shown below. 
@@ -73,6 +69,10 @@ PC    Instruction  Comments
       xxx = don't care
       All addresses are in hexadecimal 
 ```
+
+## A sequence of special reset pulses
+
+A continuous sequence of special reset pulses prevents the reset from taking place and an opcode fetch from address zero will not happen until after the sequence has ended. The gap between the first and second pulses is the time of the instruction in which the first pulse occurs or 4T less if it has a prefix. Thereafter the gap between pulses is 4T as this is the time of the dummy opcode fetch needed to complete an instruction due to fetch-execute overlap. A special reset pulse during this dummy fetch will generate another dummy fetch during which a special reset pulse will generate another dummy fetch and so on.
 
 ## Halt and the special reset
 
