@@ -29,6 +29,7 @@
 * [[IN-MEMPTR]]
 * [[INI H and C Flags Clearing Test]]
 * [[LD A,R Test 2]]
+* [MEMPTR Snake](https://spectrumcomputing.co.uk/entry/31198/ZX-Spectrum/MEMPTR_Snake)
 * [[SCF]]
 * [[SCF Tests]]
 * [[Super HALT Invaders Test]]
