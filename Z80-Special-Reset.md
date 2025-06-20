@@ -176,4 +176,4 @@ The Z80 special reset has been tested and works as described in the patent. A ha
 A very special thank you to [Dave Stevenson](http://www.primrosebank.net/about.htm) for not only hosting the [original article](http://primrosebank.net/computers/z80/z80_special_reset.htm) and allowing his [MTX Plus<sup>+</sup>](http://www.primrosebank.net/computers/mtx/projects/mtxplus/mtxplus.htm) project to be delayed but also for performing all the tests and reporting the results often without being told what they were all about. The whole process took far longer than anticipated and throughout Dave was remarkably patient and good-humoured.
 
 _Tony Brewer  
-December 2014 (revised November 2022 and November 2024)_
+December 2014 (revised 2022,2024,2025)_
