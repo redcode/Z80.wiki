@@ -319,6 +319,8 @@ WZRD3:
 	RET
 ```
 
+<!--
+
 ```assembly
 ;
 ;WZRDF is 'fast' WZ read routine
@@ -423,5 +425,7 @@ WZRDF6:
 	LD L,A			;HL = WZ[13:0]
 	RET
 ```
+
+-->
 
 ## Tests
