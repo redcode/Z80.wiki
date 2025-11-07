@@ -262,31 +262,36 @@ The following table shows the instructions that affect the state of the MEMPTR r
 
 ```assembly
 ;
-;WZRD is 'slow' WZ read routine
-;put instruction to be tested at WZRD0
-;
+;WZRD is 'slow' routine that reads WZ[13:0]
+;place instruction to be tested at WZRD0
+;or use JP (IX) / JP (IY) to jump to WZRD
+;after test instruction if it is elsewhere
+
 WZRD:
 	DI
 WZRD0:
-	LD A,(0000H)		;Instruction under test
+	LD A,(3456H)		;instruction under test
+	NOP			;allow for 4-byte instruction
 ;
 ;read WZ[13] immediately after test instruction
 ;
-	BIT 0,(HL)		;F[5] = WZ[13] {F[3] = WZ[11]}
+	BIT 0,(HL)		;F[5] = WZ[13], F[3] = WZ[11]
 	LD D,20H		;D = 1 << 5 = WZ[13] bit mask
 	PUSH AF
 	POP BC			;C[5] = WZ[13]
 	LD A,C
 	AND D			;A = 20H or 00H if WZ[13] = 1 or 0
-	LD E,A			;Save WZ[13]
+	LD E,A			;save WZ[13]
 ;
 ;patch JR instruction below
 ;
 	RRCA			;A = 10H or 00H
 	RRCA			;A = 08H or 00H
 	OR D			;A = 28H or 20H = JR Z or JR NZ opcode
-	LD (WZRD2),A		;write opcode
+	LD HL,WZRD2
+	LD (HL),A		;write opcode
 ;
+;find WZ[12:0] by using following method:
 ;decrement WZ using CPD until WZ[13] flips
 ;
 	LD HL,0			;initialise WZ[12:0] counter to 0
@@ -296,62 +301,63 @@ WZRD1:
 ;
 ;read WZ[13] after decrementing
 ;
-	BIT 0,(HL)		;F[5] = WZ[13] {F[3] = WZ[11]}
+	BIT 0,(HL)		;F[5] = WZ[13], F[3] = WZ[11]
 	PUSH AF
 	POP BC			;C[5] = WZ[13]
 	LD A,C
 	AND D			;NZ or Z if WZ[13] = 1 or 0
 WZRD2:
-	JR Z,WZRD3		;Or JR NZ,... jump if WZ[13] flipped
+	JR Z,WZRD3		;or JR NZ,... jump if WZ[13] flipped
 	JP (IX)			;loop to WZRD1
 ;
-;WZ[13] flipped so WZ counting has finished
-;As HL = !WZ[12:0] invert it and add WZ[13]
+;WZ[13] flipped so WZ[12:0] counting finished
+;invert HL = !WZ[12:0] and add WZ[13]
 ;
 WZRD3:
 	LD A,H
-	CPL			;A = WZ[12:8]
-	OR E			;A = WZ[13:8]
+	CPL
+	OR E
 	LD H,A			;H = WZ[13:8]			
 	LD A,L
-	CPL			;A = WZ[7:0]
+	CPL
 	LD L,A			;HL = WZ[13:0]
 	RET
 ```
 
-<!--
-
 ```assembly
 ;
-;WZRDF is 'fast' WZ read routine
-;put instruction to be tested at WZRDF0
+;WZRDF is 'fast' routine that reads WZ[13:0]
+;place instruction to be tested at WZRDF0
+;or use JP (IX) / JP (IY) to jump to WZRDF
+;after test instruction if it is elsewhere
 ;
 WZRDF:
 	DI
 WZRDF0:
-	LD A,(0000H)		;Instruction under test
+	LD A,(3456H)		;instruction under test
+	NOP			;allow for 4-byte instruction
 ;
 ;read WZ[13] immediately after test instruction
 ;
-	BIT 0,(HL)		;F[5] = WZ[13] {F[3] = WZ[11]}
+	BIT 0,(HL)		;F[5] = WZ[13], F[3] = WZ[11]
 	LD D,20H		;D = 1 << 5 = WZ[13] bit mask
 	PUSH AF
 	POP BC			;C[5] = WZ[13]
 	LD A,C
 	AND D			;A = 20H or 00H if WZ[13] = 1 or 0
-	LD E,A			;Save WZ[13]
+	LD E,A			;save WZ[13]
 ;
-;patch JR instructions below
+;patch JR instruction below
 ;
 	RRCA			;A = 10H or 00H
 	RRCA			;A = 08H or 00H
 	OR D			;A = 28H or 20H = JR Z or JR NZ opcode
-	LD (WZRDF2),A		;write opcode 1
 	XOR 08H			;A = 20H or 28H = JR NZ or JR Z opcode
-	LD (WZRDF5),A		;write opcode 2
+	LD HL,WZRDF4
+	LD (HL),A		;write JR opcode
 ;
-;decrement WZ using block of CPD instructions until WZ[13] flips
-;block size = 25 but could be changed as desired
+;find WZ[12:0] by using following method:
+;decrement WZ using block of 25 CPDs until WZ[13] flips
 ;
 	LD HL,0FFFFH		;initialise WZ[12:0] counter to -1
 	LD IX,WZRDF1		;IX = loop address
@@ -384,21 +390,30 @@ WZRDF1:
 ;
 ;read WZ[13] after decrementing
 ;
-	BIT 0,(HL)		;F[5] = WZ[13] {F[3] = WZ[11]}
+	BIT 0,(HL)		;F[5] = WZ[13], F[3] = WZ[11]
 	PUSH AF
 	POP BC			;C[5] = WZ[13]
 	LD A,C
-	AND D			;NZ or Z if WZ[13] = 1 or 0
-WZRDF2:
-	JR Z,WZRDF3		;Or JR NZ,... jump if WZ[13] flipped
-	JP (IX)			;loop to WZRDF1
+	AND D
+	XOR E			;A = 20H if WZ[13] flipped, else A = 00H
+	ADD A,A			;A = 40H or 00H
+;
+	DB 0DDH
+	ADD A,L			;ADD A,IXL
+	DB 0DDH
+	LD L,A			;LD IXL,A
+;
+	JP (IX)			;jump to WZRDF1 or WZRDF1+40H = WZRDF2
+
+;WZRDF1 & WZRDF2 must be in same 256-byte page,
+;i.e. high byte of address is same for both
 ;
 ;WZ[13] flipped during CPD block
 ;increment WZ until WZ[13] flips back
 ;
+WZRDF2:
+	LD IX,WZRDF3		;IX = loop address
 WZRDF3:
-	LD IX,WZRDF4		;IX = loop address
-WZRDF4:
 	CPI			;inc HL and WZ
 ;
 ;read WZ[13] after incrementing
@@ -408,24 +423,22 @@ WZRDF4:
 	POP BC			;C[5] = WZ[13]
 	LD A,C
 	AND D			;NZ or Z if WZ[13] = 1 or 0
+WZRDF4:
+	JR NZ,WZRDF5		;or JR Z,... jump if WZ[13] flipped
+	JP (IX)			;jump to WZRDF3
+;
+;WZ[13] flipped so WZ[12:0] counting finished
+;invert HL = !WZ[12:0] and add WZ[13]
+;
 WZRDF5:
-	JR NZ,WZRDF6		;Or JR Z,... jump if WZ[13] flipped
-	JP (IX)			;loop to WZRDF4
-;
-;WZ[13] flipped so WZ counting has finished
-;As HL = !WZ[12:0] invert it and add WZ[13]
-;
-WZRDF6:
 	LD A,H
-	CPL			;A = WZ[12:8]
-	OR E			;A = WZ[13:8]
+	CPL
+	OR E
 	LD H,A			;H = WZ[13:8]			
 	LD A,L
-	CPL			;A = WZ[7:0]
+	CPL
 	LD L,A			;HL = WZ[13:0]
 	RET
 ```
-
--->
 
 ## Tests
