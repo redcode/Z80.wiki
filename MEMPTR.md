@@ -404,8 +404,8 @@ WZRDF1:
 	LD L,A			;LD IXL,A
 ;
 	JP (IX)			;jump to WZRDF1 or WZRDF1+40H = WZRDF2
-
-;WZRDF1 & WZRDF2 must be in same 256-byte page,
+;
+;WZRDF1 & WZRDF2 must be in same 256-byte page!
 ;i.e. high byte of address is same for both
 ;
 ;WZ[13] flipped during CPD block
