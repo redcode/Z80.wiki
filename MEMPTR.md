@@ -262,7 +262,7 @@ The following table shows the instructions that affect the state of the MEMPTR r
 
 ### Slow reading routine
 
-This routine was originaly [posted](https://stardot.org.uk/forums/viewtopic.php?p=211961#p211961) by Tony Brewer on stardot.
+This routine was originally [posted](https://stardot.org.uk/forums/viewtopic.php?p=211961#p211961) by Tony Brewer on stardot.
 
 ```assembly
 ;
@@ -330,7 +330,9 @@ WZRD3:
 
 ### Fast reading routine
 
-This routine was originaly [posted](https://stardot.org.uk/forums/viewtopic.php?p=212364#p212364) by Tony Brewer on stardot.
+This routine was originally [posted](https://stardot.org.uk/forums/viewtopic.php?p=212364#p212364) by Tony Brewer on stardot.
+
+N.B. WZRDF1 and WZRDF2 must be in the same 256-byte page (high byte of address the same).
 
 ```assembly
 ;
