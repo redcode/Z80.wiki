@@ -260,6 +260,10 @@ The following table shows the instructions that affect the state of the MEMPTR r
 
 ## Reading MEMPTR
 
+### Slow reading routine
+
+This routine was originaly [posted](https://stardot.org.uk/forums/viewtopic.php?p=211961#p211961) by Tony Brewer on stardot.
+
 ```assembly
 ;
 ;WZRD is 'slow' routine that reads WZ[13:0]
@@ -323,6 +327,10 @@ WZRD3:
 	LD L,A			;HL = WZ[13:0]
 	RET
 ```
+
+### Fast reading routine
+
+This routine was originaly [posted](https://stardot.org.uk/forums/viewtopic.php?p=212364#p212364) by Tony Brewer on stardot.
 
 ```assembly
 ;
