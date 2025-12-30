@@ -10,6 +10,6 @@
 
 ## Internal operation
 
-## Maskable interrupt acknowledge
+## Maskable interrupt acknowledge (INTA)
 
-## Non-maskable interrupt acknowledge
+## Non-maskable interrupt acknowledge (NMIA)
