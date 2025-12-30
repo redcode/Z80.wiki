@@ -6,7 +6,7 @@
 
 ### Hardware topics
 
-* [[CPU bugs]](Z80-CPU-bug)
+* [CPU bugs](Z80-CPU-bug)
 * [[Interrupts]]
 * [[Machine cycles]]
 * [[MEMPTR]] (AKA WZ)
