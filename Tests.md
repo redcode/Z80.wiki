@@ -16,6 +16,9 @@
 * [[SMS Z80 Instruction Exerciser]] &nbsp;[:octocat:](https://github.com/maxim-zhao/zexall-sms)
 
 ### ZX Spectrum
+
+All tests listed in this subsection are included in the [ZX Spectrum test collection](https://github.com/redcode/ZXSpectrum/wiki/Tests), which is available for download on the [wiki](https://github.com/redcode/ZXSpectrum/wiki) of the [ZXSpectrum library](https://github.com/redcode/ZXSpectrum).
+
 * [[CPD-Test]]
 * [[ED777F]]
 * [[FDDD]]
