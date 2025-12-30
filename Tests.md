@@ -17,8 +17,6 @@
 
 ### ZX Spectrum
 
-All tests listed in this subsection are included in the [ZX Spectrum test collection](https://github.com/redcode/ZXSpectrum/wiki/Tests), which is available for download on the [wiki](https://github.com/redcode/ZXSpectrum/wiki) of the [ZXSpectrum library](https://github.com/redcode/ZXSpectrum).
-
 * [[CPD-Test]]
 * [[ED777F]]
 * [[FDDD]]
@@ -52,6 +50,9 @@ All tests listed in this subsection are included in the [ZX Spectrum test collec
 * [[Z80 Test Suite]]
 * [[Z80 XCF Flavor]] &nbsp;[:octocat:](https://github.com/redcode/Z80_XCF_Flavor)
 * [[Zilog Z80 CPU Test Suite]] &nbsp;[:octocat:](https://github.com/raxoft/z80test)
+
+> [!NOTE]
+> All ZX Spectrum tests are included in the [ZX Spectrum test collection](https://github.com/redcode/ZXSpectrum/wiki/Tests), which is available for download on the [wiki](https://github.com/redcode/ZXSpectrum/wiki) of the [ZXSpectrum library](https://github.com/redcode/ZXSpectrum).
 
 ### Other
 
