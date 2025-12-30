@@ -7,6 +7,7 @@
 ### Hardware topics
 
 * [[Interrupts]]
+* [[Machine cycles]]
 * [[MEMPTR]] (AKA WZ)
 * [[Special reset]]
 
