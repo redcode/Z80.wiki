@@ -8,6 +8,14 @@ The Z80 CPU responds to an NMI request by pushing PC onto the stack and jumping 
 
 The Z80 CPU does not accept a second NMI during the NMI response. Therefore, it is not possible to chain two NMI responses in a row without executing at least one instruction between them.
 
+M-cycle type | T-states
+------------ | --------
+NMIA         | 5
+Memory Write | 3
+Memory Write | 3
+
+
+
 ## Maskable interrupt (INT)
 
 The maskable interrupt is enabled and disabled by using, respectively, the instructions `ei` and `di`, which control the state of the interrupt enable flip-flops (IFF1 and IFF2). The Z80 CPU does not accept this kind of interrupt during an `ei` instruction. This allows ISRs to return without the danger of being interrupted immediately after re-enabling interrupts if the /INT line is still active, which could cause a stack overflow.
@@ -26,9 +34,24 @@ An instruction supplied via the data bus is executed. Its first byte is read dur
 
 An internal `rst 38h` is executed. The interrupt response data (IRD) read from the data bus during the INT acknowledge cycle is ignored.
 
+M-cycle type | T-states
+------------ | --------
+INTA         | 7
+Memory Write | 3
+Memory Write | 3
+
+
 ### Mode 2
 
 An indirect call is executed. The pointer to the ISR is loaded from the memory address formed by taking the I register as the most significant byte, and the interrupt response vector (IRD) read from the data bus as the least significant byte.
 
 > [!NOTE]
 > Zilog's official documentation states that the least significant bit of the interrupt response vector _"must be a zero"_, since the address formed _"is used to get two adjacent bytes to form a complete 16-bit service routine starting address and the addresses must always start in even locations"_. However, Sean Young's confirmed that there is no such limitation; the CPU fetches the ISR pointer from the specified location regardless of the value of bit 0 of the IRD.
+
+M-cycle type | T-states
+------------ | --------
+INTA         | 7
+Memory Write | 3
+Memory Write | 3
+Memory Read  | 3
+Memory Read  | 3
