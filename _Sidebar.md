@@ -1,10 +1,10 @@
 [Wiki Home](Home)
 
-### Library usage
+#### Library usage
 
 * [[Installation]]
 
-### Hardware topics
+#### Hardware topics
 
 * [CPU bugs](Z80-CPU-bug)
 * [[Interrupts]]
@@ -12,7 +12,7 @@
 * [[MEMPTR]] (AKA WZ)
 * [[Special reset]]
 
-### Accompanying material
+#### Accompanying material
 
 * [[Simulators]]
 * [[Technical literature]]
