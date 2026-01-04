@@ -6,11 +6,16 @@
 
 #### Hardware topics
 
-* [CPU bugs](Z80-CPU-bug)
+* [[CPU bugs]]
 * [[Interrupts]]
 * [[Machine cycles]]
 * [[MEMPTR]] (AKA WZ)
 * [[Special reset]]
+
+#### Tony Brewer's articles
+
+* [[Z80 Special Reset]]
+* [[Z80 CPU Bug]]
 
 #### Accompanying material
 
