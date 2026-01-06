@@ -11,6 +11,7 @@
 * [[Machine cycles]]
 * [[MEMPTR]] (AKA WZ)
 * [[Special reset]]
+* [[CPU models]]
 
 #### Tony Brewer's articles
 
