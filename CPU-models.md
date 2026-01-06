@@ -1,0 +1,54 @@
+## Zilog
+
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
+Z8400BPS | NMOS | 6 MHz | DIP-40 | :white_check_mark:
+Z0840004PSC | NMOS | 4 MHz | DIP-40 | :white_check_mark:
+
+## Goldstar
+
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
+Z8400APS | NMOS | 4 MHz | DIP-40 | :white_check_mark:
+Z8400BPS | NMOS | 6 MHz | DIP-40 | :white_check_mark:
+
+## Mostek
+
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
+MK3880N-4IRL | NMOS | 4 MHz (?) | DIP-40 | :white_check_mark:
+
+## NEC
+
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
+D780C-1 | NMOS | 4 MHz | DIP-40 | :x:
+D780C-2 | NMOS | 6 MHz | DIP-40 | :white_check_mark:
+
+## SGS
+
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
+Z8400AB1 | NMOS | 4 MHz | DIP-40 | :white_check_mark:
+
+## SGS-Ates
+
+## SGS-Thomson (ST)
+
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
+Z84C00AB6 | CMOS | 4 MHz | DIP-40 | :white_check_mark:
+
+## Sharp
+
+## Rohm
+
+## Toshiba
+
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
+TMPZ84C00AP-6 | CMOS | 6 MHz | DIP-40 | :white_check_mark:
+
+## DDR
+
+## USSR
