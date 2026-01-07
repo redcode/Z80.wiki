@@ -13,6 +13,7 @@
 * [[MEMPTR]] (AKA WZ)
 * [[Special reset]]
 * [[Undocumented behaviors]]
+* [[Undocumented instructions]]
 
 #### Tony Brewer's articles
 
