@@ -64,6 +64,10 @@ Z8400BPSD | | 6 MHz | DIP-40 | :x:
 Z8400BVS | | | | :x:
 Z8400HPS | | 8 MHz | DIP-40 | :x:
 Z8400HVS | | | | :x:
+Z84C00-4CE | | | | :x:
+Z84C00-4CS | | | | :x:
+Z84C00-4PE | | | | :x:
+Z84C00-4PS | | | | :x:
 Z84C0004DEE | | | | :x:
 Z84C0004FEC | | | | :x:
 Z84C0004FSC | | | | :x:
@@ -71,9 +75,36 @@ Z84C0004PEC | CMOS | 4 MHz | DIP-40 | :x:
 Z84C0004PSC | CMOS | 4 MHz | DIP-40 | :x:
 Z84C0004VEC | | | | :x:
 Z84C0004VSC | CMOS | 4 MHz | LCC-44 | :x:
-
-
-
+Z84C0006DEE | | | | :x:
+Z84C0006FEC | CMOS | 6.17 MHz | QFP-44 | :x:
+Z84C0006FSC | | | | :x:
+Z84C0006PEC | CMOS | 6.17 MHz | DIP-40 | :x:
+Z84C0006PSC | CMOS | 6.17 MHz | DIP-40 | :x:
+Z84C0006VEC | CMOS | 6.17 MHz | LCC-44 | :x:
+Z84C0006VSC | CMOS | 6.17 MHz | LCC-44 | :x:
+Z84C0008FEC | CMOS | 8 MHz | QFP-44 | :x:
+Z84C0008FSC | | | | :x:
+Z84C0008PEC | CMOS | 8 MHz | DIP-40 | :x:
+Z84C0008PSC | | | | :x:
+Z84C0008VEC | CMOS | 8 MHz | LCC-44 | :x:
+Z84C0008VSC | CMOS | 8 MHz | LCC-44 | :x:
+Z84C0010FEC | CMOS | 10 MHz | QFP-44 | :x:
+Z84C0010FSC | | | | :x:
+Z84C0010PEC | CMOS | 10 MHz | DIP-40 | :x:
+Z84C0010PSC | | | | :x:
+Z84C0010VEC | | | | :x:
+Z84C0010VSC | | | | :x:
+Z84C0020FEC | CMOS | 20 MHz | QFP-44 | :x:
+Z84C0020FSC | | | | :x:
+Z84C0020PEC | CMOS | 20 MHz | DIP-40 | :x:
+Z84C0020PSC | | | | :x:
+Z84C0020VEC | CMOS | 20 MHz | LCC-44 | :x:
+Z84C0020VSC | | | | :x:
+Z84C00CE | | | | :x:
+Z84C00CS | | | | :x:
+Z84C00PE | | | | :x:
+Z84C00PS | | | | :x:
+Z84C0110VEC | CMOS | 10 MHz | LCC-44 | :x:
 
 ## Goldstar
 
