@@ -113,6 +113,12 @@ Model | Technology | Frequency | Packaging | Have
 Z8400APS | NMOS | 4 MHz | DIP-40 | :white_check_mark:
 Z8400BPS | NMOS | 6 MHz | DIP-40 | :white_check_mark:
 
+## Kawasaki
+
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
+KL5C8400C | CMOS | 33 MHz | QFP-44 | :x:
+
 ## Mostek
 
 Model | Technology | Frequency | Packaging | Have
