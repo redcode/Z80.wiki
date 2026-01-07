@@ -17,9 +17,9 @@ Z8400BPS | NMOS | 6 MHz | DIP-40 | :white_check_mark:
 Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
 MK3880N | NMOS | 2.5 MHz | DIP-40 | :x:
-MK3880N | NMOS | 2.5 MHz | CerDIP-40 | :x:
 MK3880N-4 | NMOS | 4 MHz | DIP-40 | :x:
 MK3880N-4IRL | NMOS | 4 MHz (?) | DIP-40 | :white_check_mark:
+MK3880P | NMOS | 2.5 MHz | CerDIP-40 | :x:
 MK3880P-4 | NMOS | 4 MHz | CerDIP-40 | :x:
 MK3880P-10 | NMOS | 2.5 MHz | CerDIP-40 | :x:
 MK3880P-20 | NMOS | 2.5 MHz | CerDIP-40 | :x:
