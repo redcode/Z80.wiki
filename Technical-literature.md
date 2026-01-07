@@ -2,12 +2,12 @@
 
 | Title | Date | Author |
 | --- | --- | --- |
-| [Down to the silicon: How the Z80's Registers Are Implemented](https://www.righto.com/2014/10/how-z80s-registers-are-implemented-down.html)                | 2014-10 | [Shirriff, Ken](http://www.righto.com/p/about-ken-shirriff.html) |
+| [Down to the silicon: How the Z80's Registers Are Implemented](https://www.righto.com/2014/10/how-z80s-registers-are-implemented-down.html)                | 2014-10 | Shirriff, Ken |
 | [Interrupt Behaviour of the Z80 CPU](http://z80.info/interrup.htm)                                                                                         |         | Flammenkamp, Achim |
-| [Reverse-Engineering the Z-80: The Silicon for Two Interesting Gates Explained](https://www.righto.com/2013/09/understanding-z-80-processor-one-gate.html) | 2013-09 | [Shirriff, Ken](http://www.righto.com/p/about-ken-shirriff.html) |
-| [The Z-80 Has a 4-Bit ALU. Here's How It Works](https://www.righto.com/2013/09/the-z-80-has-4-bit-alu-heres-how-it.html)                                   | 2013-09 | [Shirriff, Ken](http://www.righto.com/p/about-ken-shirriff.html) |
-| [The Z-80's 16-Bit Increment/Decrement Circuit Reverse Engineered](https://www.righto.com/2013/11/the-z-80s-16-bit-incrementdecrement.html)                | 2013-11 | [Shirriff, Ken](http://www.righto.com/p/about-ken-shirriff.html) |
-| [Why the Z-80's Data Pins Are Scrambled](https://www.righto.com/2014/09/why-z-80s-data-pins-are-scrambled.html)                                            | 2014-09 | [Shirriff, Ken](http://www.righto.com/p/about-ken-shirriff.html) |
+| [Reverse-Engineering the Z-80: The Silicon for Two Interesting Gates Explained](https://www.righto.com/2013/09/understanding-z-80-processor-one-gate.html) | 2013-09 | Shirriff, Ken |
+| [The Z-80 Has a 4-Bit ALU. Here's How It Works](https://www.righto.com/2013/09/the-z-80-has-4-bit-alu-heres-how-it.html)                                   | 2013-09 | Shirriff, Ken |
+| [The Z-80's 16-Bit Increment/Decrement Circuit Reverse Engineered](https://www.righto.com/2013/11/the-z-80s-16-bit-incrementdecrement.html)                | 2013-11 | Shirriff, Ken |
+| [Why the Z-80's Data Pins Are Scrambled](https://www.righto.com/2014/09/why-z-80s-data-pins-are-scrambled.html)                                            | 2014-09 | Shirriff, Ken |
 | [Z80 Special Reset](http://primrosebank.net/computers/z80/z80_special_reset.htm) <sub><sup>(old article, the latest version is [here](Z80-Special-Reset))</sup></sub>                                                                           | 2014-12 | Brewer, Tony |
 
 ## Documents
