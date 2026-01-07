@@ -6,7 +6,7 @@
 
 #### Library internals
 
-* [[Nomenclature]]
+* [[Notation and nomenclature]]
 
 #### Hardware topics
 
