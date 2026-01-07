@@ -4,10 +4,10 @@
 
 Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
-Z80 CPU (White Ceramic) | NMOS | 2.5 MHz | CerDIP-40 | :x:
-Z80 CPU (Plastic) | NMOS | 2.5 MHz | DIP-40 | :x:
-Z80A CPU (Ceramic) | NMOS | 4 MHz | CerDIP-40 | :x:
-Z80A CPU (Plastic) | NMOS | 4 MHz | DIP-40 | :x:
+Z80 CPU (White Ceramic) | MOS LSI | 2.5 MHz | CerDIP-40 | :x:
+Z80 CPU (Plastic) | MOS LSI | 2.5 MHz | DIP-40 | :x:
+Z80A CPU (Ceramic) | MOS LSI | 4 MHz | CerDIP-40 | :x:
+Z80A CPU (Plastic) | MOS LSI | 4 MHz | DIP-40 | :x:
 
 ### Later models
 
@@ -23,9 +23,9 @@ Z0840006PEC | | | | :x:
 Z0840006PSC | NMOS | 6.17 MHz | DIP-40 | :x:
 Z0840006PSD | NMOS | 6.17 MHz | DIP-40 | :x:
 Z0840006VEC | | | | :x:
-Z0840006VSC | | 6.17 MHz | LCC-44 | :x:
+Z0840006VSC | NMOS | 6.17 MHz | LCC-44 | :x:
 Z0840008PEC | | | | :x:
-Z0840008PSC | | 8 MHz | DIP-40 | :x:
+Z0840008PSC | NMOS | 8 MHz | DIP-40 | :x:
 Z0840008VEC | | | | :x:
 Z0840008VSC | | | | :x:
 Z8400CE | | | | :x:
@@ -34,11 +34,11 @@ Z8400CMB | | | | :x:
 Z8400CMJ | | | | :x:
 Z8400CS | | | | :x:
 Z8400DE | | | | :x:
-Z8400DS | NMOS | 2.5 MHz | CerDIP-40 | :x:
+Z8400DS | | 2.5 MHz | CerDIP-40 | :x:
 Z8400LM | | | | :x:
 Z8400LMB | | | | :x:
 Z8400PE | | | | :x:
-Z8400PS | NMOS | 2.5 MHz | DIP-40 | :x:
+Z8400PS | | 2.5 MHz | DIP-40 | :x:
 Z8400VS | | | | :x:
 Z8400ACE | | | | :x:
 Z8400ACM | | 4 MHz | CerDIP-40 | :x:
@@ -48,18 +48,18 @@ Z8400ACS | | 4 MHz | CerDIP-40 | :x:
 Z8400ACSH | | 4 MHz | CerDIP-40 | :x:
 Z8400ADE | | | | :x:
 Z8400ADS | | 4 MHz | CerDIP-40 | :x:
-Z8400ADSA | NMOS | 4 MHz | CerDIP-40 | :x:
-Z8400ADSH | NMOS | 4 MHz | CerDIP-40 | :x:
+Z8400ADSA | | 4 MHz | CerDIP-40 | :x:
+Z8400ADSH | | 4 MHz | CerDIP-40 | :x:
 Z8400ALM | | | | :x:
 Z8400ALMB | | | | :x:
 Z8400APE | | | | :x:
-Z8400APS | NMOS | 4 MHz | DIP-40 | :x:
+Z8400APS | | 4 MHz | DIP-40 | :x:
 Z8400AVS | | 4 MHz | LCC-44 | :x:
 Z8400BCS | | 6 MHz | CerDIP-40 | :x:
 Z8400BDE | | | | :x:
 Z8400BDS | | 6 MHz | CerDIP-40 | :x:
 Z8400BPE | | | | :x:
-Z8400BPS | NMOS | 6 MHz | DIP-40 | :white_check_mark:
+Z8400BPS | | 6 MHz | DIP-40 | :white_check_mark:
 Z8400BPSD | | 6 MHz | DIP-40 | :x:
 Z8400BVS | | | | :x:
 Z8400HPS | | 8 MHz | DIP-40 | :x:
@@ -69,7 +69,8 @@ Z84C0004FEC | | | | :x:
 Z84C0004FSC | | | | :x:
 Z84C0004PEC | CMOS | 4 MHz | DIP-40 | :x:
 Z84C0004PSC | CMOS | 4 MHz | DIP-40 | :x:
-
+Z84C0004VEC | | | | :x:
+Z84C0004VSC | CMOS | 4 MHz | LCC-44 | :x:
 
 
 
