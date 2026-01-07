@@ -38,6 +38,8 @@ Z8400AB1 | NMOS | 4 MHz | DIP-40 | :white_check_mark:
 Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
 Z84C00AB6 | CMOS | 4 MHz | DIP-40 | :white_check_mark:
+Z84C00BB6 | CMOS | 6 MHz | DIP-40 | :white_check_mark:
+Z84C00HB6 | CMOS | 8 MHz | DIP-40 | :x:
 
 ## Sharp
 
