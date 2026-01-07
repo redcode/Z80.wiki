@@ -6,8 +6,8 @@ Due to a bug, Z80 NMOS models from Zilog reset PF when an INT is accepted during
 
 * Zilog (1989-01). _"Z80 Family Data Book"_, pp. 412-413.
 * Roshchin, Ivan (1998). _"Undocumented Feature of the Z80 Processor"_.
-	* ~~https://zxpress.ru/article.php?id=7820~~
-	* http://code-zx.zxnet-archive.ru/id/123456
+	* https://zxpress.ru/article.php?id=7820
+	* ~~http://code-zx.zxnet-archive.ru/id/123456~~
 
 ## Zilog CMOS `out (c),0`
 
