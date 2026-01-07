@@ -4,6 +4,10 @@
 
 * [[Installation]]
 
+#### Library internals
+
+* [[Nomenclature]]
+
 #### Hardware topics
 
 * [[CPU bugs]]
