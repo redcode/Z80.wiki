@@ -67,6 +67,7 @@ Model | Technology | Frequency | Packaging | Have
 80-CPU | NMOS | | DIP-40 | :white_check_mark:
 UA880D | NMOS | | DIP-40 | :white_check_mark:
 UA880Z | NMOS | | DIP-40 | :white_check_mark:
+UB880D | NMOS | | DIP-40 | :white_check_mark:
 
 ## USSR
 
