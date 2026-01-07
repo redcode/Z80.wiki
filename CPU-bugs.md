@@ -1,5 +1,14 @@
 ## Zilog NMOS `ld a,{i|r}`
 
+Due to a bug, Z80 NMOS models from Zilog reset PF when an INT is accepted during the execution of the `ld a,{i|r}` instructions.
+
+### References
+
+* Zilog (1989-01). _"Z80 Family Data Book"_, pp. 412-413.
+* Roshchin, Ivan (1998). _"Undocumented Feature of the Z80 Processor"_.
+	* ~~https://zxpress.ru/article.php?id=7820~~
+	* http://code-zx.zxnet-archive.ru/id/123456
+
 ## Zilog CMOS `out (c),0`
 
 The `out (c),0` instruction behaves as `out (c),255` on Z80 CMOS models from Zilog.
