@@ -2,6 +2,10 @@
 
 Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
+Z80 CPU (White Ceramic) | NMOS | 2.5 MHz | CerDIP-40 | :x:
+Z80 CPU (Plastic) | NMOS | 2.5 MHz | DIP-40 | :x:
+Z80A CPU (Ceramic) | NMOS | 4 MHz | CerDIP-40 | :x:
+Z80A CPU (Plastic) | NMOS | 4 MHz | DIP-40 | :x:
 Z8400BPS | NMOS | 6 MHz | DIP-40 | :white_check_mark:
 Z0840004PSC | NMOS | 4 MHz | DIP-40 | :white_check_mark:
 
