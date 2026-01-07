@@ -33,6 +33,9 @@ Z8400AB1 | NMOS | 4 MHz | DIP-40 | :white_check_mark:
 
 ## SGS-Ates
 
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
+
 ## SGS-Thomson (ST)
 
 Model | Technology | Frequency | Packaging | Have
@@ -43,7 +46,13 @@ Z84C00HB6 | CMOS | 8 MHz | DIP-40 | :x:
 
 ## Sharp
 
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
+
 ## Rohm
+
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
 
 ## Toshiba
 
