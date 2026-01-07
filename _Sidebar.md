@@ -12,6 +12,7 @@
 * [[Machine cycles]]
 * [[MEMPTR]] (AKA WZ)
 * [[Special reset]]
+* [[Undocumented behaviors]]
 
 #### Tony Brewer's articles
 
