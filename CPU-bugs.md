@@ -18,3 +18,7 @@ This was first discovered by Simon Cooke, who [reported](https://groups.google.c
 ### References
 
 * https://sinclair.wiki.zxnet.co.uk/wiki/Z80
+
+## Special reset
+
+See Tony Brewer's [[article|Z80 CPU Bug]].
