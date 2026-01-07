@@ -10,7 +10,7 @@
 * [[CPU models]]
 * [[Interrupts]]
 * [[Machine cycles]]
-* [[MEMPTR]] (AKA WZ)
+* [[MEMPTR]]
 * [[Special reset]]
 * [[Undocumented behaviors]]
 * [[Undocumented instructions]]
