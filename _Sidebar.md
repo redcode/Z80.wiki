@@ -11,12 +11,13 @@
 
 #### Hardware topics
 
-* [[CPU bugs]]
+* [[Bugs]]
 * [[CPU models]]
 * [[Interrupts]]
 * [[Machine cycles]]
 * [[MEMPTR]]
 * [[Special reset]]
+* [[Traps]]
 * [[Undocumented behaviors]]
 * [[Undocumented instructions]]
 
