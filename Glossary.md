@@ -8,7 +8,7 @@ Abbreviation for "instruction".
 
 ## IRD
 
-Interrupt response data/vector, the 8-bit value read from de data bus during INTA M-cycles.
+Interrupt response data/vector, the 8-bit value read from de data bus during an INTA M-cycle.
 
 ## ISR
 
