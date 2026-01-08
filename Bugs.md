@@ -17,6 +17,6 @@ This was first discovered by [Simon Cooke](https://www.worldofsam.org/people/sim
 
 * https://sinclair.wiki.zxnet.co.uk/wiki/Z80
 
-## Special reset
+## Special RESET during the HALT state
 
 See Tony Brewer's [[article|Z80 CPU Bug]].
