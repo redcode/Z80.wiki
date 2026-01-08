@@ -10,13 +10,13 @@ Interrupt response data/vector.
 
 Interrupt service routine.
 
-## T-state
-
-A CPU clock cycle.
-
 ## MLAST
 
 The last M-cycle of an instruction.
+
+## T-state
+
+A CPU clock cycle.
 
 ## TLAST
 
