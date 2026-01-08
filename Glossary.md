@@ -2,6 +2,10 @@
 
 Abbreviation for "instruction".
 
+## INTA
+
+[[Maskable interrupt acknowledge|Machine-cycles#maskable-interrupt-acknowledge-inta]].
+
 ## IRD
 
 Interrupt response data/vector.
@@ -12,11 +16,15 @@ Interrupt service routine.
 
 ## M-cycle
 
-[[Machine cycle|Machine cycles]].
+[[Machine cycle|Machine cycles#]].
 
 ## MLAST
 
 The last [M-cycle](#m-cycle) of an instruction.
+
+## NMIA
+
+[[Non-maskable interrupt acknowledge|Machine-cycles#non-maskable-interrupt-acknowledge-nmia]].
 
 ## T-state
 
