@@ -138,6 +138,13 @@ Model | Technology | Frequency | Packaging | Have
 D780C-1 | NMOS | 4 MHz | DIP-40 | :x:
 D780C-2 | NMOS | 6 MHz | DIP-40 | :white_check_mark:
 
+## Rohm
+
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
+BU18400A-PS | | | | :x:
+BU18400B-PS | | | | :x:
+
 ## SGS
 
 Model | Technology | Frequency | Packaging | Have
@@ -158,11 +165,6 @@ Z84C00BB6 | CMOS | 6 MHz | DIP-40 | :white_check_mark:
 Z84C00HB6 | CMOS | 8 MHz | DIP-40 | :x:
 
 ## Sharp
-
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
-
-## Rohm
 
 Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
