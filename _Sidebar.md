@@ -13,6 +13,7 @@
 
 * [[Bugs]]
 * [[CPU models]]
+* [[HALT state]]
 * [[Interrupts]]
 * [[Machine cycles]]
 * [[MEMPTR]]
