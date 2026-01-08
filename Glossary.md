@@ -32,7 +32,7 @@ A CPU clock cycle.
 
 ## TLAST
 
-The last T-state of an instruction.
+The last [T-state](#t-state) of an instruction.
 
 ## VZ80R
 
