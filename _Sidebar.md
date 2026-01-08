@@ -18,7 +18,7 @@
 * [[Machine cycles]]
 * [[MEMPTR]]
 * [[Q]]
-* [[Special reset]]
+* [[Reset]]
 * [[Traps]]
 * [[Undocumented behaviors]]
 * [[Undocumented instructions]]
