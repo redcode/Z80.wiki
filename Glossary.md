@@ -14,6 +14,10 @@ Interrupt service routine.
 
 A CPU clock cycle.
 
+## MLAST
+
+The last M-cycle of an instruction.
+
 ## TLAST
 
 The last T-state of an instruction.
