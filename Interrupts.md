@@ -30,7 +30,7 @@ An instruction supplied via the data bus is executed. Its first byte is read dur
 
 ### Mode 1
 
-An internal `rst 38h` is executed. The interrupt response data (IRD) read from the data bus during the INT acknowledge cycle is ignored.
+An internal `rst 38h` is executed. The interrupt response data (IRD) read from the data bus during the INTA M-cycle is ignored.
 
 M-cycle | Type         | T-states
 ------: | ------------ | --------
