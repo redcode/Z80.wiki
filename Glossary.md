@@ -10,9 +10,13 @@ Interrupt response data/vector.
 
 Interrupt service routine.
 
+## M-cycle
+
+[[Machine cycle|Machine cycles]].
+
 ## MLAST
 
-The last M-cycle of an instruction.
+The last [M-cycle](#m-cycle) of an instruction.
 
 ## T-state
 
