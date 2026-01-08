@@ -4,8 +4,9 @@
 
 * [[Installation]]
 
-#### Library internals
+#### Terminology
 
+* [[Glossary]]
 * [[Notation and nomenclature]]
 
 #### Hardware topics
