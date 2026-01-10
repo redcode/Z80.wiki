@@ -127,10 +127,22 @@ Model | Technology | Frequency | Packaging | Have
 MK3880N | | 2.5 MHz | DIP-40 | :x:
 MK3880N-4 | | 4 MHz | DIP-40 | :x:
 MK3880N-4IRL | | 4 MHz (?) | DIP-40 | :white_check_mark:
+MK3880N-6 | | 6 MHz | DIP-40 | :x:
+MK3880N-10 | | | | :x:
+MK3880N-IRL | | 2.5 MHz | DIP-40 | :x:
 MK3880P | | 2.5 MHz | CerDIP-40 | :x:
 MK3880P-4 | | 4 MHz | CerDIP-40 | :x:
 MK3880P-10 | | 2.5 MHz | CerDIP-40 | :x:
 MK3880P-20 | | 2.5 MHz | CerDIP-40 | :x:
+MKB3880P-14 | | | | :x:
+MKB3880P-20 | | | | :x:
+MKB3880P-34 | | | | :x:
+MKB3880P-80 | | | | :x:
+MKB3880P-84 | | | | :x:
+MKI3880J-70 | | | | :x:
+MKI3880J-74 | | | | :x:
+MKI3880P-70 | | | | :x:
+MKI3880P-74 | | | | :x:
 
 ## NEC
 
