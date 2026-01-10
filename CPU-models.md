@@ -200,4 +200,6 @@ UB880D | NMOS | | DIP-40 | :white_check_mark:
 
 Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
+KM1582VM2 | | | | :x:
 KR1858VM1 | NMOS | 4 MHz | DIP-40 | :white_check_mark:
+
