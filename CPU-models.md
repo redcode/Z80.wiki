@@ -181,7 +181,7 @@ TMPZ84C00AP-6 | CMOS | 6 MHz | DIP-40 | :white_check_mark:
 Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
 80-CPU | NMOS | | DIP-40 | :white_check_mark:
-80A-CPU | NMOS | DIP-40 | :white_check_mark:
+80A-CPU | NMOS | | DIP-40 | :white_check_mark:
 UA880D | NMOS | | DIP-40 | :white_check_mark:
 UA880Z | NMOS | | DIP-40 | :white_check_mark:
 UB880D | NMOS | | DIP-40 | :white_check_mark:
