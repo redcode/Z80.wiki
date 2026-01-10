@@ -174,8 +174,17 @@ Model | Technology | Frequency | Packaging | Have
 
 Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
+TMPZ84C00P | | | | :x:
+TMPZ84C00AF | | | | :x:
+TMPZ84C00AF-6 | | | | :x:
+TMPZ84C00AM-6 | | | | :x:
+TMPZ84C00AM-8 | | | | :x:
+TMPZ84C00AP | | | | :x:
 TMPZ84C00AP-6 | CMOS | 6 MHz | DIP-40 | :white_check_mark:
 TMPZ84C00AP-8 | CMOS | 8 MHz | DIP-40 | :white_check_mark:
+TMPZ84C00AT-6 | | | | :x:
+TMPZ84C00AT-8 | | | | :x:
+TMPZ84C00P-3 | | | | :x:
 
 ## MME
 
