@@ -111,7 +111,10 @@ Z84C0110VEC | CMOS | 10 MHz | LCC-44 | :x:
 
 Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
+Z8400 | | | | :x:
+Z8400ADSD | | | | :x:
 Z8400APS | NMOS | 4 MHz | DIP-40 | :white_check_mark:
+Z8400BDSD | | | | :x:
 Z8400BPS | NMOS | 6 MHz | DIP-40 | :white_check_mark:
 
 ## Kawasaki
