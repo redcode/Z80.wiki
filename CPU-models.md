@@ -164,6 +164,16 @@ MKI3880P-74 | | | | :x:
 
 Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
+D70008A-6 | | | | :x:
+D70008A-8 | | | | :x:
+D70008AC-4 | | | | :x:
+D70008AC-6 | | | | :x:
+D70008AC-8 | | | | :x:
+D70008AG-4 | | | | :x:
+D70008AG-6 | | | | :x:
+D70008AL-6 | | | | :x:
+D70008C | | | | :x:
+D780C | | | | :x:
 D780C-1 | NMOS | 4 MHz | DIP-40 | :x:
 D780C-2 | NMOS | 6 MHz | DIP-40 | :white_check_mark:
 
@@ -179,6 +189,29 @@ BU18400B-PS | | | | :x:
 Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
 Z8400AB1 | NMOS | 4 MHz | DIP-40 | :white_check_mark:
+Z8400AB6 | | | | :x:
+Z8400AD1 | | | | :x:
+Z8400AD2 | | | | :x:
+Z8400AD6 | | | | :x:
+Z8400AF1 | | | | :x:
+Z8400AF6 | | | | :x:
+Z8400B1 | | | | :x:
+Z8400B6 | | | | :x:
+Z8400BB1 | | | | :x:
+Z8400BB6 | | | | :x:
+Z8400BC1 | | | | :x:
+Z8400BD1 | | | | :x:
+Z8400BD2 | | | | :x:
+Z8400BD6 | | | | :x:
+Z8400BF1 | | | | :x:
+Z8400BF6 | | | | :x:
+Z8400D1 | | | | :x:
+Z8400D2 | | | | :x:
+Z8400D6 | | | | :x:
+Z8400F1 | | | | :x:
+Z8400F6 | | | | :x:
+Z84C00AB6Y | | | | :x:
+Z84C00BB6Y | | | | :x:
 
 ## SGS-Ates
 
