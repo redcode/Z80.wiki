@@ -120,6 +120,22 @@ Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
 KL5C8400C | CMOS | 33 MHz | QFP-44 | :x:
 
+## Microelectronica București
+
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
+MMN80CPU | | | | :x:
+
+## MME
+
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
+80-CPU | NMOS | | DIP-40 | :white_check_mark:
+80A-CPU | NMOS | | DIP-40 | :white_check_mark:
+UA880D | NMOS | | DIP-40 | :white_check_mark:
+UA880Z | NMOS | | DIP-40 | :white_check_mark:
+UB880D | NMOS | | DIP-40 | :white_check_mark:
+
 ## Mostek
 
 Model | Technology | Frequency | Packaging | Have
@@ -197,16 +213,6 @@ TMPZ84C00AP-8 | CMOS | 8 MHz | DIP-40 | :white_check_mark:
 TMPZ84C00AT-6 | | | | :x:
 TMPZ84C00AT-8 | | | | :x:
 TMPZ84C00P-3 | | | | :x:
-
-## MME
-
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
-80-CPU | NMOS | | DIP-40 | :white_check_mark:
-80A-CPU | NMOS | | DIP-40 | :white_check_mark:
-UA880D | NMOS | | DIP-40 | :white_check_mark:
-UA880Z | NMOS | | DIP-40 | :white_check_mark:
-UB880D | NMOS | | DIP-40 | :white_check_mark:
 
 ## USSR
 
