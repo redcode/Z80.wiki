@@ -231,6 +231,25 @@ Z84C00HB6 | CMOS | 8 MHz | DIP-40 | :x:
 
 Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
+LH0080 | | | | :x:
+LH0080A | | | | :x:
+LH0080AH | | | | :x:
+LH0080AM | | | | :x:
+LH0080AU | | | | :x:
+LH0080B | | | | :x:
+LH0080BU | | | | :x:
+LH0080E | | | | :x:
+LH0080H | | | | :x:
+LH0080M | | | | :x:
+LH0080U | | | | :x:
+LH5080 | | | | :x:
+LH5080A | | | | :x:
+LH5080AL | | | | :x:
+LH5080ALM | | | | :x:
+LH5080AM | | | | :x:
+LH5080L | | | | :x:
+LH5080LM | | | | :x:
+LH5080M | | | | :x:
 
 ## Toshiba
 
