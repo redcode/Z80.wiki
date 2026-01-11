@@ -287,5 +287,6 @@ Model | Technology | Frequency | Packaging | Have | Die shots
 ----- | ---------- | --------- | --------- | ---- | ---------
 KR1858VM1 | NMOS | 4 MHz | DIP-40 | :white_check_mark: | [1](https://zeptobars.com/en/read/KR1858VM1-Z80-MME-Angstrem)
 KR1858VM3 | CMOS | | DIP-40 | :x: | [1](https://zeptobars.com/en/read/z80-cmos-KR1858VM3-transistor-integral-belarus)
-T34VM1 | NMOS | | CerDIP-40 | :x: | [1](https://zeptobars.com/en/read/t34vm1-z80-angstrem-mme)
+T34VM1 (White Ceramic) | NMOS | | CerDIP-40 | :x: | [1](https://zeptobars.com/en/read/t34vm1-z80-angstrem-mme)
+T34VM1 (Plastic) | NMOS | | DIP-40 | :x: |
 
