@@ -265,6 +265,12 @@ LH5080L | | | | :x:
 LH5080LM | | | | :x:
 LH5080M | | | | :x:
 
+## Thesys
+
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
+Z80H | NMOS | 8 MHz | DIP-40 | :x:
+
 ## Toshiba
 
 Model | Technology | Frequency | Packaging | Have
