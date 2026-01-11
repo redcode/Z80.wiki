@@ -123,7 +123,7 @@ Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
 KL5C8400C | CMOS | 33 MHz | QFP-44 | :x:
 
-## MME
+## MME (Funkwerk Erfurt (FWE) /  Mikroelektronik Erfurt (MME))
 
 Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
