@@ -135,9 +135,15 @@ Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
 80-CPU | NMOS | | DIP-40 | :white_check_mark:
 80A-CPU | NMOS | | DIP-40 | :white_check_mark:
+U880D | NMOS | | DIP-40 | :x:
+U880DC08 | NMOS | | DIP-40 | :x:
 UA880D | NMOS | | DIP-40 | :white_check_mark:
 UA880Z | NMOS | | DIP-40 | :white_check_mark:
 UB880D | NMOS | | DIP-40 | :white_check_mark:
+UB880D (S1) | NMOS | | DIP-40 | :x:
+UB880D (MEK 4) | NMOS | | DIP-40 | :x:
+UD880D | NMOS | | DIP-40 | :x:
+VB880D | NMOS | | DIP-40 | :x:
 
 ## Mostek
 
