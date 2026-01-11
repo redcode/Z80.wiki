@@ -123,27 +123,28 @@ Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
 KL5C8400C | CMOS | 33 MHz | QFP-44 | :x:
 
-## Microelectronica București
-
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
-MMN80CPU | | | | :x:
-
 ## MME
 
 Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
-80-CPU | NMOS | | DIP-40 | :white_check_mark:
-80A-CPU | NMOS | | DIP-40 | :white_check_mark:
-U880D | NMOS | | DIP-40 | :x:
-U880DC08 | NMOS | | DIP-40 | :x:
-UA880D | NMOS | | DIP-40 | :white_check_mark:
+80-CPU | NMOS | 2.5 MHz | DIP-40 | :white_check_mark:
+80A-CPU | NMOS | 4 MHz | DIP-40 | :white_check_mark:
+80H-CPU | | | | :x:
+U880D | NMOS | 2.5 MHz | DIP-40 | :x:
+U880DC08 | NMOS | 8 MHz | DIP-40 | :x:
+UA880D | NMOS | 4 MHz | DIP-40 | :white_check_mark:
 UA880Z | NMOS | | DIP-40 | :white_check_mark:
-UB880D | NMOS | | DIP-40 | :white_check_mark:
-UB880D (S1) | NMOS | | DIP-40 | :x:
+UB880D | NMOS | 2.5 MHz | DIP-40 | :white_check_mark:
+UB880D (S1) | NMOS | 1 MHz | DIP-40 | :x:
 UB880D (MEK 4) | NMOS | | DIP-40 | :x:
-UD880D | NMOS | | DIP-40 | :x:
-VB880D | NMOS | | DIP-40 | :x:
+UD880D | NMOS | 1 MHz | DIP-40 | :x:
+VB880D | NMOS | 2.5 MHz | DIP-40 | :x:
+
+## MMN (Microelectronica București)
+
+Model | Technology | Frequency | Packaging | Have
+----- | ---------- | --------- | --------- | ----
+80CPU | | | | :x:
 
 ## Mostek
 
