@@ -16,7 +16,7 @@ Interrupt response data/vector, the 8-bit value read by the CPU from de data bus
 
 ## M-cycle
 
-[[Machine cycle|Machine cycles#]].
+[[Machine cycle|Machine cycles]].
 
 ## MLAST
 
