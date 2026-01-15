@@ -11,8 +11,8 @@ Z80A CPU (Plastic) | MOS/LSI | 4 MHz | DIP-40 | :x:
 
 ### Later models
 
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
+Model | Technology | Frequency | Packaging | Have | Die shots
+----- | ---------- | --------- | --------- | ---- | ---------
 Z0840004DSE | | 4 MHz | CerDIP-40 | :x:
 Z0840004PEC | | | | :x:
 Z0840004PSC | NMOS | 4 MHz | DIP-40 | :white_check_mark:
@@ -83,7 +83,7 @@ Z84C0006PEG | | | | :x:
 Z84C0006PSC | CMOS | 6.17 MHz | DIP-40 | :x:
 Z84C0006VEC | CMOS | 6.17 MHz | LCC-44 | :x:
 Z84C0006VSC | CMOS | 6.17 MHz | LCC-44 | :x:
-Z84C0008FEC | CMOS | 8 MHz | QFP-44 | :x:
+Z84C0008FEC | CMOS | 8 MHz | QFP-44 | :x: | [1](https://ic.onidev.fr/map/Z84C0008FEC.html)
 Z84C0008FSC | | | | :x:
 Z84C0008PEC | CMOS | 8 MHz | DIP-40 | :x:
 Z84C0008PSC | | | | :x:
