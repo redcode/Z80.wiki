@@ -15,7 +15,7 @@ Model | Technology | Frequency | Packaging | Have | Die shots
 ----- | ---------- | --------- | --------- | ---- | ---------
 Z0840004DSE | | 4 MHz | CerDIP-40 | :x:
 Z0840004PEC | | | | :x:
-Z0840004PSC | NMOS | 4 MHz | DIP-40 | :white_check_mark:
+Z0840004PSC | NMOS | 4 MHz | DIP-40 | :white_check_mark: | [1](https://zeptobars.com/en/read/Zilog-Z80-Z0840004PSC)
 Z0840004VEC | | | | :x:
 Z0840004VSC | | 4 MHz | LCC-44 | :x:
 Z0840006DSE | | | | :x:
