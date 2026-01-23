@@ -157,7 +157,7 @@ MK3880N-4IRL | | 4 MHz (?) | DIP-40 | :white_check_mark:
 MK3880N-6 | | 6 MHz | DIP-40 | :x:
 MK3880N-10 | | | | :x:
 MK3880N-IRL | | 2.5 MHz | DIP-40 | :x:
-MK3880P | | 2.5 MHz | CerDIP-40 | :x:
+MK3880P | | 2.5 MHz | CerDIP-40 | :white_check_mark:
 MK3880P-4 | | 4 MHz | CerDIP-40 | :x:
 MK3880P-10 | | 2.5 MHz | CerDIP-40 | :x:
 MK3880P-20 | | 2.5 MHz | CerDIP-40 | :x:
@@ -187,7 +187,7 @@ D70008C | | | | :x:
 D780C | | | | :x:
 D780C-1 | NMOS | 4 MHz | DIP-40 | :x:
 D780C-2 | NMOS | 6 MHz | DIP-40 | :white_check_mark:
-D780D-1 | | | CerDIP-40 | :x:
+D780D-1 | | | CerDIP-40 | :white_check_mark:
 
 ## Rohm
 
