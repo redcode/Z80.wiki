@@ -41,6 +41,7 @@ Z8400PE | | | | :x:
 Z8400PS | | 2.5 MHz | DIP-40 | :x:
 Z8400VS | | | | :x:
 Z8400ACE | | | | :x:
+Z8400ACEA | | | | :x:
 Z8400ACM | | 4 MHz | CerDIP-40 | :x:
 Z8400ACMB | | | | :x:
 Z8400ACMJ | | | | :x:
