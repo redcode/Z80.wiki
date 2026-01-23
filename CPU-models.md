@@ -187,6 +187,7 @@ D70008C | | | | :x:
 D780C | | | | :x:
 D780C-1 | NMOS | 4 MHz | DIP-40 | :x:
 D780C-2 | NMOS | 6 MHz | DIP-40 | :white_check_mark:
+D780D-1 | | | CerDIP-40 | :x:
 
 ## Rohm
 
