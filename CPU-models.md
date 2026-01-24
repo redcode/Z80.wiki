@@ -14,6 +14,7 @@ Z80A CPU (Plastic) | MOS/LSI | 4 MHz | DIP-40 | :x:
 Model | Technology | Frequency | Packaging | Have | Die shots
 ----- | ---------- | --------- | --------- | ---- | ---------
 Z0840004DSE | | 4 MHz | CerDIP-40 | :x:
+Z0840004LMB | | | | :x:
 Z0840004PEC | | | | :x:
 Z0840004PSC | NMOS | 4 MHz | DIP-40 | :white_check_mark: | [1](https://zeptobars.com/en/read/Zilog-Z80-Z0840004PSC)
 Z0840004VEC | | | | :x:
