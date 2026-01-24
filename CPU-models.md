@@ -230,6 +230,7 @@ Z84C00BB6Y | | | | :x:
 Model | Technology | Frequency | Packaging | Have
 ----- | ---------- | --------- | --------- | ----
 Z80ACPUD1 | | | CerDIP-40 | :x:
+Z80CPUD1 | | | CerDIP-40 | :x:
 
 ## SGS-Thomson (ST)
 
