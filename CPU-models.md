@@ -2,8 +2,8 @@
 
 ### Early models
 
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
+Model | Technology | Frequency | Package | Have
+----- | ---------- | --------- | ------- | ----
 Z80 CPU (White Ceramic) | MOS/LSI | 2.5 MHz | CerDIP-40 | :x:
 Z80 CPU (Plastic) | MOS/LSI | 2.5 MHz | DIP-40 | :x:
 Z80A CPU (Ceramic) | MOS/LSI | 4 MHz | CerDIP-40 | :x:
@@ -11,8 +11,8 @@ Z80A CPU (Plastic) | MOS/LSI | 4 MHz | DIP-40 | :x:
 
 ### Later models
 
-Model | Technology | Frequency | Packaging | Have | Die shots
------ | ---------- | --------- | --------- | ---- | ---------
+Model | Technology | Frequency | Package | Have | Die shots
+----- | ---------- | --------- | ------- | ---- | ---------
 Z0840004DSE | | 4 MHz | CerDIP-40 | :x:
 Z0840004LMB | | | | :x:
 Z0840004PEC | | | | :x:
@@ -111,8 +111,8 @@ Z84C0110VEC | CMOS | 10 MHz | LCC-44 | :x:
 
 ## Goldstar
 
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
+Model | Technology | Frequency | Package | Have
+----- | ---------- | --------- | ------- | ----
 Z8400 | | | | :x:
 Z8400ADSD | | | | :x:
 Z8400APS | NMOS | 4 MHz | DIP-40 | :white_check_mark:
@@ -121,14 +121,14 @@ Z8400BPS | NMOS | 6 MHz | DIP-40 | :white_check_mark:
 
 ## Kawasaki
 
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
+Model | Technology | Frequency | Package | Have
+----- | ---------- | --------- | ------- | ----
 KL5C8400C | CMOS | 33 MHz | QFP-44 | :x:
 
 ## MME (Mikroelektronik Erfurt) / FWE (Funkwerk Erfurt)
 
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
+Model | Technology | Frequency | Package | Have
+----- | ---------- | --------- | ------- | ----
 80-CPU | NMOS | 2.5 MHz | DIP-40 | :white_check_mark:
 80A-CPU | NMOS | 4 MHz | DIP-40 | :white_check_mark:
 80H-CPU | | | | :x:
@@ -144,14 +144,14 @@ VB880D | NMOS | 2.5 MHz | DIP-40 | :x:
 
 ## MMN (Microelectronica București)
 
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
+Model | Technology | Frequency | Package | Have
+----- | ---------- | --------- | ------- | ----
 80CPU | | | | :x:
 
 ## Mostek
 
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
+Model | Technology | Frequency | Package | Have
+----- | ---------- | --------- | ------- | ----
 MK3880N | | 2.5 MHz | DIP-40 | :x:
 MK3880N-4 | | 4 MHz | DIP-40 | :x:
 MK3880N-4IRL | | 4 MHz (?) | DIP-40 | :white_check_mark:
@@ -174,8 +174,8 @@ MKI3880P-74 | | | | :x:
 
 ## NEC
 
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
+Model | Technology | Frequency | Package | Have
+----- | ---------- | --------- | ------- | ----
 D70008A-6 | | | | :x:
 D70008A-8 | | | | :x:
 D70008AC-4 | | | | :x:
@@ -192,15 +192,15 @@ D780D-1 | | | CerDIP-40 | :white_check_mark:
 
 ## Rohm
 
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
+Model | Technology | Frequency | Package | Have
+----- | ---------- | --------- | ------- | ----
 BU18400A-PS | | | | :x:
 BU18400B-PS | | | | :x:
 
 ## SGS
 
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
+Model | Technology | Frequency | Package | Have
+----- | ---------- | --------- | ------- | ----
 Z8400AB1 | NMOS | 4 MHz | DIP-40 | :white_check_mark:
 Z8400AB6 | | | | :x:
 Z8400AD1 | | | | :x:
@@ -228,15 +228,15 @@ Z84C00BB6Y | | | | :x:
 
 ## SGS-Ates
 
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
+Model | Technology | Frequency | Package | Have
+----- | ---------- | --------- | ------- | ----
 Z80ACPUD1 | | | CerDIP-40 | :x:
 Z80CPUD1 | | | CerDIP-40 | :x:
 
 ## SGS-Thomson (ST)
 
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
+Model | Technology | Frequency | Package | Have
+----- | ---------- | --------- | ------- | ----
 Z8400AB1 | | | | :x:
 Z8400BB1 | | | | :x:
 Z8400BB1X2 | | | | :x:
@@ -248,8 +248,8 @@ Z84C00HB6 | CMOS | 8 MHz | DIP-40 | :x:
 
 ## Sharp
 
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
+Model | Technology | Frequency | Package | Have
+----- | ---------- | --------- | ------- | ----
 LH0080 | | | | :x:
 LH0080A | | | | :x:
 LH0080AH | | | | :x:
@@ -272,14 +272,14 @@ LH5080M | | | | :x:
 
 ## Thesys
 
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
+Model | Technology | Frequency | Package | Have
+----- | ---------- | --------- | ------- | ----
 Z80H | NMOS | 8 MHz | DIP-40 | :x:
 
 ## Toshiba
 
-Model | Technology | Frequency | Packaging | Have
------ | ---------- | --------- | --------- | ----
+Model | Technology | Frequency | Package | Have
+----- | ---------- | --------- | ------- | ----
 TMPZ84C00P | | | | :x:
 TMPZ84C00AF | | | | :x:
 TMPZ84C00AF-6 | | | | :x:
@@ -294,8 +294,8 @@ TMPZ84C00P-3 | | | | :x:
 
 ## USSR
 
-Model | Technology | Frequency | Packaging | Have | Die shots
------ | ---------- | --------- | --------- | ---- | ---------
+Model | Technology | Frequency | Package | Have | Die shots
+----- | ---------- | --------- | ------- | ---- | ---------
 KR1858VM1 | NMOS | 4 MHz | DIP-40 | :white_check_mark: | [1](https://zeptobars.com/en/read/KR1858VM1-Z80-MME-Angstrem)
 KR1858VM3 | CMOS | | DIP-40 | :x: | [1](https://zeptobars.com/en/read/z80-cmos-KR1858VM3-transistor-integral-belarus)
 T34VM1 (White Ceramic) | NMOS | | CerDIP-40 | :x: | [1](https://zeptobars.com/en/read/t34vm1-z80-angstrem-mme)
