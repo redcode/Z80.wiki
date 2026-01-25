@@ -238,6 +238,7 @@ Z80CPUD1 | | | CerDIP-40 | :x:
 Model | Technology | Frequency | Package | Have
 ----- | ---------- | --------- | ------- | ----
 Z8400AB1 | | | | :x:
+Z8400B1 | | | | :x:
 Z8400BB1 | | | | :x:
 Z8400BB1X2 | | | | :x:
 Z8400HB1 | | | | :x:
