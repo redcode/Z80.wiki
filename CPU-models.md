@@ -153,11 +153,11 @@ Model | Technology | Frequency | Package | Have
 Model | Technology | Frequency | Package | Have
 ----- | ---------- | --------- | ------- | ----
 MK3880N | | 2.5 MHz | DIP-40 | :x:
-MK3880N-4 | | 4 MHz | DIP-40 | :x:
+MK3880N-4 | | 4 MHz | DIP-40 | :white_check_mark:
 MK3880N-4IRL | | 4 MHz (?) | DIP-40 | :white_check_mark:
 MK3880N-6 | | 6 MHz | DIP-40 | :x:
 MK3880N-10 | | | | :x:
-MK3880N-IRL | | 2.5 MHz | DIP-40 | :x:
+MK3880N-IRL | | 2.5 MHz | DIP-40 | :white_check_mark:
 MK3880P | | 2.5 MHz | CerDIP-40 | :white_check_mark:
 MK3880P-4 | | 4 MHz | CerDIP-40 | :x:
 MK3880P-10 | | 2.5 MHz | CerDIP-40 | :x:
@@ -238,7 +238,7 @@ Z80CPUD1 | | | CerDIP-40 | :x:
 Model | Technology | Frequency | Package | Have
 ----- | ---------- | --------- | ------- | ----
 Z8400AB1 | | | | :x:
-Z8400B1 | | | | :x:
+Z8400B1 | | | | :white_check_mark:
 Z8400BB1 | | | | :x:
 Z8400BB1X2 | | | | :x:
 Z8400HB1 | | | | :x:
