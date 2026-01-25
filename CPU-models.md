@@ -254,7 +254,7 @@ Model | Technology | Frequency | Package | Have
 LH0080 | | | | :x:
 LH0080A | | | | :x:
 LH0080AH | | | | :x:
-LH0080AM | | | | :x:
+LH0080AM | | | QFP-44 | :x:
 LH0080AU | | | | :x:
 LH0080B | | | | :x:
 LH0080BU | | | | :x:
