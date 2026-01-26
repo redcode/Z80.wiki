@@ -253,7 +253,7 @@ Z84C00HB6 | CMOS | 8 MHz | DIP-40 | :x:
 Model | Technology | Frequency | Package | Have
 ----- | ---------- | --------- | ------- | ----
 LH0080 | | | | :x:
-LH0080A | | | | :x:
+LH0080A | | | DIP-40 | :white_check_mark:
 LH0080AH | | | | :x:
 LH0080AM | | | QFP-44 | :x:
 LH0080AU | | | | :x:
