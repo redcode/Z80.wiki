@@ -231,6 +231,7 @@ Z84C00BB6Y | | | | :x:
 
 Model | Technology | Frequency | Package | Have
 ----- | ---------- | --------- | ------- | ----
+Z80ACPUB1 | | | DIP-40 | :x:
 Z80ACPUD1 | | | CerDIP-40 | :x:
 Z80CPUD1 | | | CerDIP-40 | :x:
 
