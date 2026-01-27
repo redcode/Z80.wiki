@@ -5,14 +5,19 @@
 Model | Technology | Frequency | Package | Have
 ----- | ---------- | --------- | ------- | ----
 Z80 CPU (White Ceramic) | MOS/LSI | 2.5 MHz | CerDIP-40 | :x:
+Z80 CPU (Purple Ceramic) | MOS/LSI | 2.5 MHz | CerDIP-40 | :x:
 Z80 CPU (Plastic) | MOS/LSI | 2.5 MHz | DIP-40 | :x:
+Z80 CPU (Plastic) | MOS/LSI | 2.5 MHz | DIP-40 | :x:
+Z80 CPU CC | | | DIP-40 | :x:
 Z80A CPU (Ceramic) | MOS/LSI | 4 MHz | CerDIP-40 | :x:
 Z80A CPU (Plastic) | MOS/LSI | 4 MHz | DIP-40 | :x:
+Z80B CPU (Ceramic) | | | CerDIP-40 | :x:
 
 ### Later models
 
 Model | Technology | Frequency | Package | Have | Die shots
 ----- | ---------- | --------- | ------- | ---- | ---------
+Z0840004CMB | | | CerDIP-40 | :x:
 Z0840004DSE | | 4 MHz | CerDIP-40 | :x:
 Z0840004LMB | | | | :x:
 Z0840004PEC | | | | :x:
@@ -47,7 +52,9 @@ Z8400ACM | | 4 MHz | CerDIP-40 | :x:
 Z8400ACMB | | | | :x:
 Z8400ACMJ | | | | :x:
 Z8400ACS | | 4 MHz | CerDIP-40 | :x:
+Z8400ACSA | | | | :x:
 Z8400ACSH | | 4 MHz | CerDIP-40 | :x:
+Z8400ACSK | | | | :x:
 Z8400ADE | | | | :x:
 Z8400ADS | | 4 MHz | CerDIP-40 | :x:
 Z8400ADSA | | 4 MHz | CerDIP-40 | :x:
@@ -67,14 +74,16 @@ Z8400BVS | | | | :x:
 Z8400HPS | | 8 MHz | DIP-40 | :x:
 Z8400HVS | | | | :x:
 Z84C00-4CE | | | | :x:
+Z84C00-4CM | CMOS | | CerDIP-40 | :x:
 Z84C00-4CS | | | | :x:
-Z84C00-4PE | | | | :x:
+Z84C00-4PE | CMOS | | DIP-40 | :x:
 Z84C00-4PS | | | | :x:
 Z84C0004DEE | | | | :x:
 Z84C0004FEC | | | | :x:
 Z84C0004FSC | | | | :x:
 Z84C0004PEC | CMOS | 4 MHz | DIP-40 | :x:
 Z84C0004PSC | CMOS | 4 MHz | DIP-40 | :x:
+Z84C0004PSD | CMOS | | DIP-40 | :x:
 Z84C0004VEC | | | | :x:
 Z84C0004VSC | CMOS | 4 MHz | LCC-44 | :x:
 Z84C0006DEE | | | | :x:
@@ -246,14 +255,17 @@ Z80CPUF1 | | | CerDIP-40 | :x:
 Model | Technology | Frequency | Package | Have
 ----- | ---------- | --------- | ------- | ----
 Z8400AB1 | | | | :x:
+Z8400AF1 | | | | :x:
 Z8400B1 | | | | :white_check_mark:
 Z8400BB1 | | | | :x:
 Z8400BB1X2 | | | | :x:
 Z8400HB1 | | | | :x:
 Z84C00AB6 | CMOS | 4 MHz | DIP-40 | :white_check_mark:
+Z84C00AB6Y | CMOS | | | :x:
 Z84C00BB6 | CMOS | 6 MHz | DIP-40 | :white_check_mark:
 Z84C00BB6Y | CMOS | | DIP-40 | :x:
 Z84C00HB6 | CMOS | 8 MHz | DIP-40 | :x:
+Z84C00HB6Y | CMOS | | | :x:
 
 ## Sharp
 
