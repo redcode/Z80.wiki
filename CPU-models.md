@@ -159,11 +159,13 @@ MK3880N-6 | | 6 MHz | DIP-40 | :x:
 MK3880N-10 | | | | :x:
 MK3880N-46 | | | DIP-40 | :x:
 MK3880N-IRL | | 2.5 MHz | DIP-40 | :white_check_mark:
-MK3880P | | 2.5 MHz | CerDIP-40 | :white_check_mark:
+MK3880P (Purple Ceramic) | | 2.5 MHz | CerDIP-40 | :white_check_mark:
 MK3880P (White Ceramic) | | 2.5 MHz | CerDIP-40 | :x:
-MK3880P-4 | | 4 MHz | CerDIP-40 | :x:
+MK3880P-4 (Purple Ceramic) | | 4 MHz | CerDIP-40 | :x:
+MK3880P-4 (White Ceramic) | | 4 MHz | CerDIP-40 | :x:
 MK3880P-10 | | 2.5 MHz | CerDIP-40 | :x:
 MK3880P-20 | | 2.5 MHz | CerDIP-40 | :x:
+MK3880P-40 | | | | :x:
 MKB3880P-14 | | | | :x:
 MKB3880P-20 | | | | :x:
 MKB3880P-34 | | | | :x:
