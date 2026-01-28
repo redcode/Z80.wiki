@@ -1,19 +1,5 @@
 Apart from the [[special reset]], which can be considered a pseudo interrupt, the Z80 provides two types of interrupts.
 
-## Non-maskable interrupt (NMI)
-
-The non-maskable interrupt takes priority over the maskable interrupt and cannot be disabled under software control. Its usual function is to provide immediate response to important signals.
-
-The Z80 CPU responds to an NMI request by pushing PC onto the stack and jumping to the ISR located at address `0066h`. The interrupt enable flip-flop #1 (IFF1) is reset to prevent any maskable interrupt from being accepted during the execution of this routine, which is usually exited by using a `reti` or `retn` instruction to restore the original state of IFF1.
-
-The Z80 CPU does not accept a second NMI during the NMI response. Therefore, it is not possible to chain two NMI responses in a row without executing at least one instruction between them.
-
-M-cycle | Type         | T-states
-------: | ------------ | --------
-1       | NMIA         | 5
-2       | Memory Write | 3
-3       | Memory Write | 3
-
 ## Maskable interrupt (INT)
 
 The maskable interrupt is enabled and disabled by using, respectively, the instructions `ei` and `di`, which control the state of the interrupt enable flip-flops (IFF1 and IFF2). The Z80 CPU does not accept this kind of interrupt during an `ei` instruction. This allows ISRs to return without the danger of being interrupted immediately after re-enabling interrupts if the /INT line is still active, which could cause a stack overflow.
@@ -53,3 +39,17 @@ M-cycle | Type         | T-states
 3       | Memory Write | 3
 4       | Memory Read  | 3
 5       | Memory Read  | 3
+
+## Non-maskable interrupt (NMI)
+
+The non-maskable interrupt takes priority over the maskable interrupt and cannot be disabled under software control. Its usual function is to provide immediate response to important signals.
+
+The Z80 CPU responds to an NMI request by pushing PC onto the stack and jumping to the ISR located at address `0066h`. The interrupt enable flip-flop #1 (IFF1) is reset to prevent any maskable interrupt from being accepted during the execution of this routine, which is usually exited by using a `reti` or `retn` instruction to restore the original state of IFF1.
+
+The Z80 CPU does not accept a second NMI during the NMI response. Therefore, it is not possible to chain two NMI responses in a row without executing at least one instruction between them.
+
+M-cycle | Type         | T-states
+------: | ------------ | --------
+1       | NMIA         | 5
+2       | Memory Write | 3
+3       | Memory Write | 3
