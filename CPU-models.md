@@ -46,7 +46,7 @@ Z8400LMB | | | | :x:
 Z8400PE | | | | :x:
 Z8400PS | | 2.5 MHz | DIP-40 | :x:
 Z8400VS | | | | :x:
-Z8400ACE | | | | :white_check_mark:
+Z8400ACE | | | CerDIP-40 | :white_check_mark:
 Z8400ACEA | | | CerDIP-40 | :x:
 Z8400ACM | | 4 MHz | CerDIP-40 | :x:
 Z8400ACMB | | | | :x:
