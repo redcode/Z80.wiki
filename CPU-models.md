@@ -255,14 +255,16 @@ Z80CPUF1 | | | CerDIP-40 | :x:
 
 Model | Technology | Frequency | Package | Have
 ----- | ---------- | --------- | ------- | ----
-Z8400AB1 | | | | :x:
-Z8400AF1 | | | | :x:
-Z8400B1 | | | | :white_check_mark:
-Z8400BB1 | | | | :x:
+Z8400AB1 | | | DIP-40 | :x:
+Z8400AF1 | | | CerDIP-40 | :x:
+Z8400B1 | | | DIP-40 | :white_check_mark:
+Z8400BB1 | | | DIP-40 | :x:
 Z8400BB1X2 | | | | :x:
-Z8400HB1 | | | | :x:
+Z8400BC1 | | | LCC-44 | :x:
+Z8400HB1 | | | DIP-40 | :x:
 Z84C00AB6 | CMOS | 4 MHz | DIP-40 | :white_check_mark:
 Z84C00AB6Y | CMOS | | | :x:
+Z84C00AC6 | CMOS | | LCC-44 | :x:
 Z84C00BB6 | CMOS | 6 MHz | DIP-40 | :white_check_mark:
 Z84C00BB6Y | CMOS | | DIP-40 | :x:
 Z84C00HB6 | CMOS | 8 MHz | DIP-40 | :x:
@@ -302,6 +304,8 @@ Z80H | NMOS | 8 MHz | DIP-40 | :x:
 
 Model | Technology | Frequency | Package | Have
 ----- | ---------- | --------- | ------- | ----
+T84C00AM-6 | | | SSOP-40 | :x:
+T84C00AM-8 | | | SSOP-40 | :x:
 TMPZ84C00P | | | | :x:
 TMPZ84C00AF | | | | :x:
 TMPZ84C00AF-6 | | | | :x:
@@ -311,7 +315,7 @@ TMPZ84C00AP | | | | :x:
 TMPZ84C00AP-6 | CMOS | 6 MHz | DIP-40 | :white_check_mark:
 TMPZ84C00AP-8 | CMOS | 8 MHz | DIP-40 | :white_check_mark:
 TMPZ84C00AT-6 | | | | :x:
-TMPZ84C00AT-8 | | | | :x:
+TMPZ84C00AT-8 | | | LCC-44 | :x:
 TMPZ84C00P-3 | | | | :x:
 
 ## USSR
