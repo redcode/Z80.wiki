@@ -19,11 +19,12 @@ Model | Technology | Frequency | Package | Have | Die shots
 ----- | ---------- | --------- | ------- | ---- | ---------
 Z0840004CMB | | | CerDIP-40 | :x:
 Z0840004DSE | | 4 MHz | CerDIP-40 | :x:
-Z0840004LMB | | | | :x:
+Z0840004LMB | | | CerLCC-44 | :x:
 Z0840004PEC | | | | :x:
 Z0840004PSC | NMOS | 4 MHz | DIP-40 | :white_check_mark: | [1](https://zeptobars.com/en/read/Zilog-Z80-Z0840004PSC)
 Z0840004VEC | | | | :x:
 Z0840004VSC | | 4 MHz | LCC-44 | :x:
+Z0840006DEE | | | CerDIP-40 | :x:
 Z0840006DSE | | | | :x:
 Z0840006PEC | | | | :x:
 Z0840006PSC | NMOS | 6.17 MHz | DIP-40 | :x:
@@ -78,13 +79,14 @@ Z84C00-4CM | CMOS | | CerDIP-40 | :x:
 Z84C00-4CS | | | | :x:
 Z84C00-4PE | CMOS | | DIP-40 | :x:
 Z84C00-4PS | | | | :x:
+Z84C0002PSD | | | DIP-40 | :x:
 Z84C0004DEE | | | | :x:
 Z84C0004FEC | | | | :x:
 Z84C0004FSC | | | | :x:
 Z84C0004PEC | CMOS | 4 MHz | DIP-40 | :x:
 Z84C0004PSC | CMOS | 4 MHz | DIP-40 | :x:
 Z84C0004PSD | CMOS | | DIP-40 | :x:
-Z84C0004VEC | | | | :x:
+Z84C0004VEC | CMOS | | LLC-44 | :x:
 Z84C0004VSC | CMOS | 4 MHz | LCC-44 | :x:
 Z84C0006DEE | | | | :x:
 Z84C0006FEC | CMOS | 6.17 MHz | QFP-44 | :x:
@@ -97,14 +99,15 @@ Z84C0006VSC | CMOS | 6.17 MHz | LCC-44 | :x:
 Z84C0008FEC | CMOS | 8 MHz | QFP-44 | :x: | [1](https://ic.onidev.fr/map/Z84C0008FEC.html)
 Z84C0008FSC | | | | :x:
 Z84C0008PEC | CMOS | 8 MHz | DIP-40 | :x:
-Z84C0008PSC | | | | :x:
+Z84C0008PSC | | | DIP-40 | :x:
 Z84C0008VEC | CMOS | 8 MHz | LCC-44 | :x:
 Z84C0008VSC | CMOS | 8 MHz | LCC-44 | :x:
 Z84C0010FEC | CMOS | 10 MHz | QFP-44 | :x:
 Z84C0010FSC | | | | :x:
 Z84C0010PEC | CMOS | 10 MHz | DIP-40 | :x:
+Z84C0010PEG | | | DIP-40 | :x:
 Z84C0010PSC | | | | :x:
-Z84C0010VEC | | | | :x:
+Z84C0010VEC | CMOS | | LCC-44 | :x:
 Z84C0010VSC | | | | :x:
 Z84C0020FEC | CMOS | 20 MHz | QFP-44 | :x:
 Z84C0020FSC | | | | :x:
@@ -112,6 +115,7 @@ Z84C0020PEC | CMOS | 20 MHz | DIP-40 | :x:
 Z84C0020PSC | | | | :x:
 Z84C0020VEC | CMOS | 20 MHz | LCC-44 | :x:
 Z84C0020VSC | | | | :x:
+Z84C004PE | | | | :x:
 Z84C00CE | | | | :x:
 Z84C00CS | | | | :x:
 Z84C00PE | | | | :x:
