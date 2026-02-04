@@ -122,6 +122,17 @@ Z84C00PE | | | | :x:
 Z84C00PS | | | | :x:
 Z84C0110VEC | CMOS | 10 MHz | LCC-44 | :x:
 
+### Low power series
+
+Model | Technology | Frequency | Package | Have
+----- | ---------- | --------- | ------- | ----
+Z83001CS | | | | :x:
+Z83001PS | | | DIP-40 | :x:
+Z83002CS | | | | :x:
+Z83002PS | | | DIP-40 | :x:
+Z83003CS | | | | :x:
+Z83003PS | | | DIP-40 | :x:
+
 ## Goldstar
 
 Model | Technology | Frequency | Package | Have
