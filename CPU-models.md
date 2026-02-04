@@ -122,7 +122,7 @@ Z84C00PE | | | | :x:
 Z84C00PS | | | | :x:
 Z84C0110VEC | CMOS | 10 MHz | LCC-44 | :x:
 
-### Low power series
+### Low-power series
 
 Model | Technology | Frequency | Package | Have
 ----- | ---------- | --------- | ------- | ----
