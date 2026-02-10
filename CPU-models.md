@@ -231,6 +231,7 @@ BU18400B-PS | | | | :x:
 Model | Technology | Frequency | Package | Have
 ----- | ---------- | --------- | ------- | ----
 Z80ACPUB1 | | | | :x:
+Z80CPUB1 | | | | :x:
 Z8400AB1 | NMOS | 4 MHz | DIP-40 | :white_check_mark:
 Z8400AB6 | | | | :x:
 Z8400AD1 | | | | :x:
