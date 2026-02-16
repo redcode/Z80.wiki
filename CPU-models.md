@@ -272,6 +272,7 @@ Z80CPUF1 | | | CerDIP-40 | :x:
 Model | Technology | Frequency | Package | Have
 ----- | ---------- | --------- | ------- | ----
 Z8400AB1 | | | DIP-40 | :x:
+Z8400AD6 | | | CerDIP-40 | :x:
 Z8400AF1 | | | CerDIP-40 | :x:
 Z8400B1 | | | DIP-40 | :white_check_mark:
 Z8400BB1 | | | DIP-40 | :x:
