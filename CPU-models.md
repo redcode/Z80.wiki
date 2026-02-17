@@ -4,7 +4,7 @@
 
 Model | Technology | Frequency | Package | Have
 ----- | ---------- | --------- | ------- | ----
-Z80 CPU (White Ceramic) | MOS/LSI | 2.5 MHz | CerDIP-40 | :x:
+Z80 CPU (White Ceramic) | MOS/LSI | 2.5 MHz | CerDIP-40 | :white_check_mark:
 Z80 CPU (Purple Ceramic) | MOS/LSI | 2.5 MHz | CerDIP-40 | :x:
 Z80 CPU (Plastic) | MOS/LSI | 2.5 MHz | DIP-40 | :x:
 Z80 CPU (Plastic) | MOS/LSI | 2.5 MHz | DIP-40 | :x:
