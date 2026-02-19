@@ -191,6 +191,7 @@ MK3880P-4 (White Ceramic) | | 4 MHz | CerDIP-40 | :x:
 MK3880P-10 | | 2.5 MHz | CerDIP-40 | :x:
 MK3880P-20 | | 2.5 MHz | CerDIP-40 | :x:
 MK3880P-40 | | | | :x:
+MK3880P-44 | | | CerDIP-40 | :x:
 MKB3880P-14 | | | | :x:
 MKB3880P-20 | | | | :x:
 MKB3880P-34 | | | | :x:
