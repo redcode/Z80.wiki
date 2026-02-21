@@ -4,14 +4,14 @@
 
 Model | Technology | Frequency | Package | Have
 ----- | ---------- | --------- | ------- | ----
-Z80 CPU (White Ceramic) | MOS/LSI | 2.5 MHz | CerDIP-40 | :white_check_mark:
-Z80 CPU (Purple Ceramic) | MOS/LSI | 2.5 MHz | CerDIP-40 | :x:
-Z80 CPU (Plastic) | MOS/LSI | 2.5 MHz | DIP-40 | :x:
-Z80 CPU (Plastic) | MOS/LSI | 2.5 MHz | DIP-40 | :x:
-Z80 CPU CC | | | DIP-40 | :x:
-Z80A CPU (Ceramic) | MOS/LSI | 4 MHz | CerDIP-40 | :x:
-Z80A CPU (Plastic) | MOS/LSI | 4 MHz | DIP-40 | :x:
-Z80B CPU (Ceramic) | | | CerDIP-40 | :x:
+Z80 CPU (White Ceramic) | NMOS | 2.5 MHz | CerDIP-40 | :white_check_mark:
+Z80 CPU (Purple Ceramic) | NMOS | 2.5 MHz | CerDIP-40 | :x:
+Z80 CPU (Plastic) | NMOS | 2.5 MHz | DIP-40 | :x:
+Z80 CPU (Plastic) | NMOS | 2.5 MHz | DIP-40 | :x:
+Z80 CPU CC | NMOS | | DIP-40 | :x:
+Z80A CPU (Ceramic) | NMOS | 4 MHz | CerDIP-40 | :x:
+Z80A CPU (Plastic) | NMOS | 4 MHz | DIP-40 | :x:
+Z80B CPU (Ceramic) | NMOS | | CerDIP-40 | :x:
 
 ### Later models
 
