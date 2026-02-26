@@ -30,7 +30,7 @@ M-cycle | Type         | T-states
 An indirect call is executed. The pointer to the ISR is loaded from the memory address formed by taking the I register as the most significant byte, and the interrupt response vector (IRD) read from the data bus as the least significant byte.
 
 > [!NOTE]
-> Zilog's official documentation states that the least significant bit of the interrupt response vector _"must be a zero"_, since the address formed _"is used to get two adjacent bytes to form a complete 16-bit service routine starting address and the addresses must always start in even locations"_. However, Sean Young's confirmed that there is no such limitation; the CPU fetches the ISR pointer from the specified location regardless of the value of bit 0 of the IRD.
+> Zilog's official documentation states that the least significant bit of the interrupt response vector _"must be a zero"_, since the address formed _"is used to get two adjacent bytes to form a complete 16-bit service routine starting address and the addresses must always start in even locations"_. However, Sean Young's tests found that there is no such limitation; the CPU fetches the ISR pointer from the specified location regardless of the value of bit 0 of the IRD.
 
 M-cycle | Type         | T-states
 ------- | ------------ | --------
