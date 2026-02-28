@@ -1,6 +1,6 @@
 Although not mentioned in [[Zilog databooks|Technical literature#documents]] the Z80 CPU supports two types of reset: normal and special. A [[normal reset|Reset]] disables the [[maskable interrupt|Interrupts#maskable-interrupt-int]], selects [[interrupt mode 0|Interrupts#mode-0]], zeroes registers I & R and zeroes the program counter (PC). A special reset zeroes PC only. Zilog literature states that /RESET must be active for at least three clock cycles (3T) before being accepted. Tests with short reset pulses 1T or 2T long have shown that this is not true and the reason for Zilog saying otherwise is explained later.
 
-## What is the special reset?????
+## What is the special reset?
 
 [U.S. Patent No. 4,486,827](https://zxe.io/depot/documents/patents/US4486827.pdf) describes the Z80 special reset and the abstract is succinct:
 
