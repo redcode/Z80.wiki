@@ -18,6 +18,7 @@
 ### ZX Spectrum
 
 * [[CPD-Test]]
+* [[DD SCF Test]]
 * [[ED777F]]
 * [[FDDD]]
 * [[FDDD2]]
