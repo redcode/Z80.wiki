@@ -26,6 +26,19 @@
 	</tr>
 	<tr>
 		<td>v4.1</td>
+		<td>2026-06-03</td>
+		<td>
+			<a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/6042ebdad1a4ece44fa0ff7feee5bbd1d122dd54">GitHub commit</a>
+		</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v4.1%20%282026-06-03%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%206042ebdad1a4ece44fa0ff7feee5bbd1d122dd54%5D%5Be%5D.tar.xz">tar.xz</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/archive/6042ebdad1a4ece44fa0ff7feee5bbd1d122dd54.zip">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
+		</td>
+	</tr>
+	<tr>
+		<td>v4.1</td>
 		<td>2023-05-21</td>
 		<td>
 			<a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/a388a6111f5a286b5e1c2173c681c5636b607193">GitHub commit</a>,
