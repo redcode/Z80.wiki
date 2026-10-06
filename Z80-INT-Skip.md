@@ -11,6 +11,20 @@
 		<th>Download</th>
 	<tr>
 	<tr>
+		<td>v5.0</td>
+		<td>2026-10-05</td>
+		<td>
+			<a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/8adcbc8384b2311fb6d36d424478aef583d5c307">GitHub commit</a>,
+			<a href="https://discord.com/channels/654774470652723220/689220116801650811/1556780107325116526">Discord post</a>
+		</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v5.0%20%282026-10-05%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%208adcbc8384b2311fb6d36d424478aef583d5c307%5D%5Be%5D.tar.xz">tar.xz</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/archive/8adcbc8384b2311fb6d36d424478aef583d5c307.zip">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
+		</td>
+	</tr>
+	<tr>
 		<td>v4.1</td>
 		<td>2023-05-21</td>
 		<td>
