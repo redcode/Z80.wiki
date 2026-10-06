@@ -20,7 +20,7 @@
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v5.0%20%282026-10-05%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%208adcbc8384b2311fb6d36d424478aef583d5c307%5D%5Be%5D.tar.xz">tar.xz</a>
 			<sub><sup>(hosted)</sup></sub> -
-			<a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/archive/8adcbc8384b2311fb6d36d424478aef583d5c307.zip">zip</a>
+			<a href="https://codeload.github.com/MrKWatkins/ZXSpectrumNextTests/zip/8adcbc8384b2311fb6d36d424478aef583d5c307">zip</a>
 			<sub><sup>(GitHub)</sup></sub>
 		</td>
 	</tr>
@@ -33,7 +33,7 @@
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20INT%20Skip%20v4.1%20%282026-06-03%29%28Helcmanovsky%2C%20Peter%29%5BGitHub%206042ebdad1a4ece44fa0ff7feee5bbd1d122dd54%5D%5Be%5D.tar.xz">tar.xz</a>
 			<sub><sup>(hosted)</sup></sub> -
-			<a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/archive/6042ebdad1a4ece44fa0ff7feee5bbd1d122dd54.zip">zip</a>
+			<a href="https://codeload.github.com/MrKWatkins/ZXSpectrumNextTests/zip/6042ebdad1a4ece44fa0ff7feee5bbd1d122dd54">zip</a>
 			<sub><sup>(GitHub)</sup></sub>
 		</td>
 	</tr>
