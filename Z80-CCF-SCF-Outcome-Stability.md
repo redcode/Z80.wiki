@@ -17,7 +17,7 @@
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Z80%20CCF-SCF%20Outcome%20Stability%20v1.1%20%282026-06-03%29%28Helcmanovsky,%20Peter%29%5BGitHub%206042ebdad1a4ece44fa0ff7feee5bbd1d122dd54%5D%5Be%5D.tar.xz">tar.xz</a>
 			<sub><sup>(hosted)</sup></sub> -
-			<a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/archive/6042ebdad1a4ece44fa0ff7feee5bbd1d122dd54.zip">zip</a>
+			<a href="https://codeload.github.com/MrKWatkins/ZXSpectrumNextTests/zip/6042ebdad1a4ece44fa0ff7feee5bbd1d122dd54">zip</a>
 			<sub><sup>(GitHub)</sup></sub>
 		</td>
 	</tr>
