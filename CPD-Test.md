@@ -35,10 +35,10 @@
 	</tr>
 	<tr>
 		<td>v0.66b</td>
-		<td>2025-04-04</td>
+		<td>2025-04-05</td>
 		<td><a href="https://zx-pk.ru/threads/36139-cpd-test-dlya-proverki-izmeneniya-registra-memptr-instruktsiyami-proverte-na-reale-plz.html?p=1212588#post1212588">Forum post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/CPD-Test%20v0.66b%20%282025-04-04%29%28Sapach,%20Michael%29%5B%21%5D.zip">zip</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/CPD-Test%20v0.66b%20%282025-04-05%29%28Sapach,%20Michael%29%5B%21%5D.zip">zip</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://zx-pk.ru/attachment.php?attachmentid=82152&d=1743846448">zip</a>
 			<sub><sup>(forum post)</sup></sub>
