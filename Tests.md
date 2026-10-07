@@ -37,6 +37,7 @@
 * [[Super HALT Invaders Test]]
 * [[Test CCF]]
 * [[Test SCF]]
+* [[Test SCF 9]]
 * [[TSTR]] &nbsp;[:earth_africa:](http://www.formauri.es/personal/pgimeno/spec/spec.html)
 * [[Z80 Block Flags Test]] &nbsp;[:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 * [[Z80 CCF/SCF Outcome Stability]] &nbsp;[:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
