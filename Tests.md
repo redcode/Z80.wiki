@@ -51,6 +51,7 @@
 * [[Z80 Processor Type Detection]] &nbsp;[:earth_africa:](https://torinak.com/~jb/zx/)
 * [[Z80 RETN INT Acceptance Test]]
 * [[Z80 Test Suite]]
+* [[Z80 Speed Test]]
 * [[Z80 XCF Flavor]] &nbsp;[:octocat:](https://github.com/redcode/Z80_XCF_Flavor)
 * [[Zilog Z80 CPU Test Suite]] &nbsp;[:octocat:](https://github.com/raxoft/z80test)
 
