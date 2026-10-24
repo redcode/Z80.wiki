@@ -37,6 +37,7 @@ emerge emulation-libs/z80
 ### <sub><img src="https://zxe.io/software/Z80/assets/images/homebrew-icon.svg" height="24" width="16"></sub> Homebrew
 
 ```shell
+brew trust redcode/zxe
 brew install redcode/zxe/z80
 ```
 
