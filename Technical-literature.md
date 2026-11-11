@@ -83,6 +83,7 @@
 | Z80-CPU Z80A-CPU Product Specification | | 1978-03 | Zilog | [pdf](https://zxe.io/depot/documents/technical/Zilog/Z80-CPU%20Z80A-CPU%20Product%20Specification%20%281978-03%29%28Zilog%29%28%2303-0027-02%29%28en%29.pdf) |
 | Z80-CPU Z80A-CPU Technical Manual | | 1977 | Zilog | [pdf](https://zxe.io/depot/documents/technical/Zilog/Z80-CPU%20Z80A-CPU%20Technical%20Manual%20%281977%29%28Zilog%29%28%2303-0029-01%29%28en%29.pdf) |
 | Zilog Data Book | | 197x | Zilog | [pdf](https://zxe.io/depot/documents/technical/Zilog/Zilog%20Data%20Book%20%28197x%29%28Zilog%29%28en%29.pdf) |
+| Zilog Oral History Panel on the Founding of the Company and the Development of the Z80 Microprocessor | | 2007 | Computer History Museum | [pdf](https://zxe.io/depot/documents/technical/Computer%20History%20Museum/Zilog%20Oral%20History%20Panel%20on%20the%20Founding%20of%20the%20Company%20and%20the%20Development%20of%20the%20Z80%20Microprocessor%20%282007%29%28Computer%20History%20Museum%29%28%23X4023.2007%29%28en%29%5B%21%5D.pdf)
 | Zilog Z80 CPU Specifications | | 1997-09-21 | Young, Sean | [doc](https://zxe.io/depot/documents/technical/Young,%20Sean/Zilog%20Z80%20CPU%20Specifications%20%281997-09-21%29%28Young,%20Sean%29%28en%29%5B%21%5D.doc) |
 | Zilog Z80 Instructions Sorted by Opcode | v0.2 | 1998-09 | Young, Sean | [txt](https://zxe.io/depot/documents/technical/Young,%20Sean/Zilog%20Z80%20Instructions%20Sorted%20by%20Opcode%20v0.2%20%281998-09%29%28Young,%20Sean%29%28en%29%5B%21%5D.txt) |
 
