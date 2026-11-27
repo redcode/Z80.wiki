@@ -112,6 +112,12 @@
 
 ## Description
 
+_HALT2INT_ tests whether an emulator implements the `halt` instruction and the HALT state correctly. It was written to demonstrate, on real hardware, that Tony Brewer's description of HALT in his article on the [[special reset|Z80 Special Reset]] is accurate: after `halt` the program counter has already been incremented, so the CPU repeatedly reads the opcode that follows this instruction and, when an interrupt is accepted, the incremented PC is pushed onto the stack unchanged.
+
+The test uses memory contention as a probe to reveal which opcode is actually fetched during the HALT state. The ZX Spectrum's ULA pauses the CPU while it reads contended memory during screen drawing, and each pause reduces the number of R-register increments. If `halt` simply decremented the program counter so that it re-executed itself, as was long believed, then a `halt` in contended memory would be stalled on every HALT cycle and R would advance far fewer times than a `halt` in uncontended memory. Since Brewer's description is correct, the CPU instead fetches the opcode after `halt`, so the contention follows that following address. The program places `halt` at addresses that straddle the contended and uncontended areas (16384, 32767, 32768, 49151, 49152 and 65535) and counts the R increments; the exact number of contended fetches shows which address is being read.
+
+To carry this out it synchronizes to the frame start, sets R so that it is zero when the `halt` is reached, executes the `halt` at a precise point in the frame, and reads R after the interrupt. Repeating this at several points in the frame (12000, 14335, 14336, 14335+227 and 57239) also exposes the contended-memory (ULA) timings and distinguishes the "early" (first contended cycle T-state 14335) and "late" (14336) ZX Spectrum 48K ULA variants. A separate build covers the 128K and +2 machines.
+
 ## Expected results
 
 ### ZX Spectrum 48K
