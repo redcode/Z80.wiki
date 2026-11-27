@@ -102,6 +102,20 @@
 
 ## Description
 
+_Zilog Z80 CPU Test Suite_ performs an exhaustive computation with every Z80 instruction and compares the results with values obtained on a real ZX Spectrum 48K with a Zilog Z80 CPU. Each instruction is run over a machine state (the registers A, F, BC, DE, HL, IX, IY, SP and a memory word) and the results are accumulated with a CRC.
+
+It is distributed as several programs:
+
+- **`z80full`** — Checks all the flags and registers.
+- **`z80doc`** — Checks all the registers, but only the documented flags.
+- **`z80flags`** — Checks all the flags and ignores the registers.
+- **`z80docflags`** — Checks only the documented flags and ignores the registers.
+- **`z80ccf`** — Checks all the flags after executing `ccf` after each instruction.
+- **`z80ccfscr`** — Visualizes the behavior of the flags after `ccf`.
+- **`z80memptr`** — Checks all the flags after executing `bit N,(hl)` after each instruction.
+
+The first four are the standard tests. `scf` and `ccf` require special treatment because their flags depend on whether the previous instruction modified them; `z80ccf` exercises this after every instruction, and `z80ccfscr` detects the bus drift that makes some CPUs behave non-deterministically. `z80memptr` uses `bit N,(hl)` to expose MEMPTR problems, though its vectors are not designed to stress-test MEMPTR exhaustively.
+
 ## Expected results
 
 <table>
