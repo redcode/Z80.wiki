@@ -51,6 +51,10 @@
 </table>
 
 
+## Description
+
+The *Z80 Instruction Set Exerciser* is a pair of CP/M programs, `zexall` and `zexdoc`, distributed with Frank Cringle's Yaze emulator. Each one cycles every instruction through a sequence of machine states (a 2-byte memory operand together with the IY, IX, HL, DE, BC, AF and SP registers), executes the instruction under test, and accumulates a 32-bit CRC over the resulting state, comparing it with a value obtained on a real Z80. The two programs differ only in the flag bits they check: `zexdoc` restricts itself to the documented flags, whereas `zexall` checks all of them.
+
 ## Expected results
 
 ```
